@@ -93,9 +93,38 @@ def qiso():
             "facts": package["facts"]}
 
 
+def sim3():
+    # Role card, Global Relief's own messages and notes (specific), and documents both sides can see.
+    private = ("Private Message", "Message from", "Message re", "Internal Meeting", "Identity Documents", "Admission and Prioritization")
+    paths = sorted((PACKS / "sim3").glob("*.docx"))
+    category = lambda p: "role_card" if p.stem.startswith("Role Card") else "specific" if p.stem.startswith(private) else "shared"
+    sources = [source(i, p.stem, docx_text(p), category(p)) for i, p in enumerate(paths)]
+    return {"id": "sim3", "title": "Simulation 3 (Global Relief)", "sources": [s for s in sources if s["text"].strip()],
+            "parties": {"us": "Global Relief", "opponent": "Red Cross Alpha"}}
+
+
+def sim4():
+    # The role card addresses the AAF; the other side is the leader of a village that did not relocate
+    # (named as the extractor names them: "AAF" and "Mr. H's village").
+    paths = sorted((PACKS / "sim4").glob("*.docx"))
+    category = lambda p: "role_card" if "Role_Card" in p.stem else "shared"
+    sources = [source(i, p.stem, docx_text(p), category(p)) for i, p in enumerate(paths)]
+    return {"id": "sim4", "title": "Simulation 4 (Gamma measles)", "sources": [s for s in sources if s["text"].strip()],
+            "parties": {"us": "Alpha Armed Forces", "opponent": "Mr. H's village"}}
+
+
+def sim5():
+    # The Qiso documents extracted fresh; categories and parties as in the live-test workspace.
+    paths = sorted((PACKS / "sim5").glob("*.docx"))
+    category = lambda p: "role_card" if p.stem.startswith("Rolecard") else "shared"
+    sources = [source(i, p.stem, docx_text(p), category(p)) for i, p in enumerate(paths)]
+    return {"id": "sim5", "title": "Simulation 5 (Qiso)", "sources": [s for s in sources if s["text"].strip()],
+            "parties": {"us": "Officer of the Border Authority of Sitwan", "opponent": "Mayor of Qiso"}}
+
+
 # Party names use the extractor's own wording ("Camp Commander", initials CC); the builder
 # treats a subject that matches neither party as a third party.
-PACK_LOADERS = {"sim1": sim1, "sim2": sim2, "qiso": qiso}
+PACK_LOADERS = {"sim1": sim1, "sim2": sim2, "qiso": qiso, "sim3": sim3, "sim4": sim4, "sim5": sim5}
 
 
 # ---------- spend ----------

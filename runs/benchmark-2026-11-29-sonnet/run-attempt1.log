@@ -1,0 +1,22 @@
+sim1: 26 sources, needs intake
+sim2: 17 sources, needs intake
+sim3: 16 sources, needs intake
+sim4: 12 sources, needs intake
+sim5: 28 sources, needs intake
+== sim1
+  spend so far $0.00 (cap $75.00) before intake
+Traceback (most recent call last):
+  File "/Users/vedantsandhu/Desktop/Fall2026/COMPSCI2822R/Perturbation-Robust-Negotiation-Advisor/scripts/benchmark_sims.py", line 311, in <module>
+    main()
+    ~~~~^^
+  File "/Users/vedantsandhu/Desktop/Fall2026/COMPSCI2822R/Perturbation-Robust-Negotiation-Advisor/scripts/benchmark_sims.py", line 263, in main
+    package, rec["intake"] = intake(service, pack)
+                             ~~~~~~^^^^^^^^^^^^^^^
+  File "/Users/vedantsandhu/Desktop/Fall2026/COMPSCI2822R/Perturbation-Robust-Negotiation-Advisor/scripts/benchmark_sims.py", line 156, in intake
+    result = service.parse({"id": pack["id"], "sources": pack["sources"], "requireDetailedBrief": True})
+  File "/Users/vedantsandhu/Desktop/Fall2026/COMPSCI2822R/Perturbation-Robust-Negotiation-Advisor/backend/inference.py", line 621, in parse
+    case, case_hit, case_key = self.artifact('case', inputs, CASE_SCHEMA, validate_case, package.get('replicate', 0))
+                               ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/vedantsandhu/Desktop/Fall2026/COMPSCI2822R/Perturbation-Robust-Negotiation-Advisor/backend/inference.py", line 285, in artifact
+    raise InferenceError(f'{exc} The paid response is saved locally. Repeating this request rechecks it without another model call; automatic paid retries are disabled.') from None
+backend.inference.InferenceError: Brief advice has no supporting evidence. The paid response is saved locally. Repeating this request rechecks it without another model call; automatic paid retries are disabled.
