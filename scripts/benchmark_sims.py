@@ -215,6 +215,19 @@ def noise_through_builder(package, base, variants, cfg):
     return rows
 
 
+def model_build(package, cfg, folder):
+    """The model-based builder and the solver within red lines, on the extracted facts."""
+    from negotiator.game import sentence_test as st
+    built = st.build(package["facts"], package, {}, cfg, cfg["seed"])
+    (folder / "model_build.json").write_text(json.dumps(
+        {k: built[k] for k in ("actions", "game", "strategies", "rejected")}, ensure_ascii=False, indent=1))
+    goals = built["game"]["goals"]
+    return {"actions": len(built["actions"]), "actions_us": sum(a["owner"] == "us" for a in built["actions"]),
+            "goals": len(goals), "forbidden": len(built["game"].get("forbiddenActions", [])),
+            "plans": len(built["strategies"]), "rejected": len(built["rejected"]),
+            "top": [{k: s.get(k) for k in ("title", "opening", "worstScore", "meanScore")} for s in built["strategies"][:3]]}
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--out", required=True)
@@ -222,6 +235,7 @@ def main():
     ap.add_argument("--cap", type=float, default=30.0, help="stop before a stage once gateway spend reaches this (USD)")
     ap.add_argument("--skip", nargs="*", default=[], choices=["fact", "doc"])
     ap.add_argument("--builder-ref", help="git ref whose game_builder.py and solver.py to use (default: working tree)")
+    ap.add_argument("--model-build", action="store_true", help="also build the game with the model builder (negotiator/game)")
     ap.add_argument("--yes", action="store_true", help="make the paid calls")
     args = ap.parse_args()
     load_env(ROOT / ".env")
@@ -254,6 +268,10 @@ def main():
         (folder / "baseline.json").write_text(json.dumps(base, ensure_ascii=False, indent=1))
         rec["order"] = order_shuffles(package, base)
         print(f"  baseline {rec['baseline']['actions']} actions; order {rec['order']}", flush=True)
+        if args.model_build:
+            budget.check("model build")
+            rec["model_build"] = model_build(package, cfg, folder)
+            print(f"  model build {rec['model_build']}", flush=True)
         if "fact" not in args.skip:
             budget.check("fact-level job")
             state = run_job(engines, package, "perturbation")
