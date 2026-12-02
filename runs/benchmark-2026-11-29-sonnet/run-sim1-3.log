@@ -1,0 +1,45 @@
+sim1: 26 sources, needs intake
+sim2: 17 sources, needs intake
+sim3: 16 sources, needs intake
+sim4: 12 sources, needs intake
+sim5: 28 sources, needs intake
+== sim1
+  spend so far $0.00 (cap $75.00) before intake
+  baseline 12 actions; order {'shuffles': 20, 'game_changed': 20, 'plan_changed': 20}
+  spend so far $1.06 (cap $75.00) before fact-level job
+W1129 19:09:17.540000 93103 .venv/lib/python3.14/site-packages/torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 6892.94it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+/Users/vedantsandhu/Desktop/Fall2026/COMPSCI2822R/Perturbation-Robust-Negotiation-Advisor/.venv/lib/python3.14/site-packages/torch/jit/_script.py:1485: FutureWarning: `torch.jit.script` is not supported in Python 3.14+ and may break. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]Loading weights: 100%|██████████| 202/202 [00:00<00:00, 8090.69it/s]
+  fact job {'perturbed_facts': 12, 'baseline_action_facts': 12, 'candidates': 63, 'accepted': 63, 'levels': {'light': 21, 'moderate': 21, 'heavy': 21}, 'outcomes': {'stable': 63}}; B4 {'readings': 63, 'outcomes': {'stable': 63}}
+  spend so far $1.24 (cap $75.00) before document-level job
+  doc job {'comparison': {'same-text': {'stable': 6, 'sensitive': 0, 'changed': 0}, 'reworded': {'stable': 6, 'sensitive': 0, 'changed': 0}}, 'extractions': {'baseline': 2, 'same-text': 6, 'reworded': 6}, 'candidates': 30}
+== sim2
+  spend so far $2.24 (cap $75.00) before intake
+  baseline 10 actions; order {'shuffles': 20, 'game_changed': 0, 'plan_changed': 0}
+  spend so far $2.85 (cap $75.00) before fact-level job
+  fact job {'perturbed_facts': 12, 'baseline_action_facts': 10, 'candidates': 55, 'accepted': 51, 'levels': {'light': 19, 'moderate': 17, 'heavy': 15}, 'outcomes': {'stable': 51, 'rejected': 4}}; B4 {'readings': 51, 'outcomes': {'stable': 51}}
+  spend so far $3.00 (cap $75.00) before document-level job
+  doc job {'comparison': {'same-text': {'stable': 0, 'sensitive': 3, 'changed': 0}, 'reworded': {'stable': 0, 'sensitive': 3, 'changed': 0}}, 'extractions': {'baseline': 2, 'same-text': 3, 'reworded': 3}, 'candidates': 27}
+== sim3
+  spend so far $4.01 (cap $75.00) before intake
+  baseline 9 actions; order {'shuffles': 20, 'game_changed': 11, 'plan_changed': 11}
+  spend so far $4.69 (cap $75.00) before fact-level job
+  fact job {'perturbed_facts': 12, 'baseline_action_facts': 9, 'candidates': 68, 'accepted': 63, 'levels': {'light': 21, 'moderate': 24, 'heavy': 18}, 'outcomes': {'stable': 61, 'rejected': 5, 'changed': 2}}; B4 {'readings': 63, 'outcomes': {'stable': 63}}
+  spend so far $4.86 (cap $75.00) before document-level job
+  doc job {'comparison': {'same-text': {'stable': 3, 'sensitive': 0, 'changed': 2}, 'reworded': {'stable': 3, 'sensitive': 0, 'changed': 2}}, 'extractions': {'baseline': 2, 'same-text': 5, 'reworded': 5}, 'candidates': 29}
+== sim4
+  spend so far $6.19 (cap $75.00) before intake
+Traceback (most recent call last):
+  File "/Users/vedantsandhu/Desktop/Fall2026/COMPSCI2822R/Perturbation-Robust-Negotiation-Advisor/scripts/benchmark_sims.py", line 311, in <module>
+    main()
+    ~~~~^^
+  File "/Users/vedantsandhu/Desktop/Fall2026/COMPSCI2822R/Perturbation-Robust-Negotiation-Advisor/scripts/benchmark_sims.py", line 265, in main
+    base = build_peer_game(package)
+  File "/Users/vedantsandhu/Desktop/Fall2026/COMPSCI2822R/Perturbation-Robust-Negotiation-Advisor/backend/engines.py", line 38, in build_peer_game
+    built = build_game(package)
+  File "/Users/vedantsandhu/Desktop/Fall2026/COMPSCI2822R/Perturbation-Robust-Negotiation-Advisor/game_builder.py", line 48, in build_game
+    raise ValueError("No facts could be turned into commitments. Add a claim about what a side can provide or must deliver.")
+ValueError: No facts could be turned into commitments. Add a claim about what a side can provide or must deliver.

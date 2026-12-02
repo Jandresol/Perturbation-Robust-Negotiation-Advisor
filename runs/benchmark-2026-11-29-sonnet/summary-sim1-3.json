@@ -1,0 +1,242 @@
+{
+ "started": "2026-11-29 19:07",
+ "model": "us.anthropic.claude-sonnet-5-5",
+ "remaining_before": 138.40373,
+ "builder": {
+  "ref": "working tree",
+  "file": "/Users/vedantsandhu/Desktop/Fall2026/COMPSCI2822R/Perturbation-Robust-Negotiation-Advisor/game_builder.py"
+ },
+ "packs": {
+  "sim1": {
+   "intake": {
+    "cached": false,
+    "documents": 26,
+    "facts": 330,
+    "cache": {
+     "documentHits": 4,
+     "documentMisses": 22
+    },
+    "our_side": null,
+    "opponent": null,
+    "opening": "Confirm which side we represent. Role-neutrally, open by acknowledging the community's medical needs and the safety of the detained staff, and explore an interim arrangement for the hospital."
+   },
+   "baseline": {
+    "facts": 330,
+    "actions": 12,
+    "actions_us": 9,
+    "actions_opponent": 3,
+    "goals": 15,
+    "forbidden": 0,
+    "strategies": 1,
+    "best": {
+     "title": "Option 1",
+     "opening": "Health for All: HfA announced transfer of the Beta Country Director to Gamma City due to worsening cond... ↔ Tribal leaders: The tribal leader said HfA activities at the hospital need to restart promptly, as HfA...",
+     "fallback": "Pause and review the outside option if the offer is rejected.",
+     "worstScore": 0.875,
+     "meanScore": 0.875
+    }
+   },
+   "order": {
+    "shuffles": 20,
+    "game_changed": 20,
+    "plan_changed": 20
+   },
+   "fact_job": {
+    "perturbed_facts": 12,
+    "baseline_action_facts": 12,
+    "candidates": 63,
+    "accepted": 63,
+    "levels": {
+     "light": 21,
+     "moderate": 21,
+     "heavy": 21
+    },
+    "outcomes": {
+     "stable": 63
+    }
+   },
+   "noise_b4": {
+    "readings": 63,
+    "outcomes": {
+     "stable": 63
+    }
+   },
+   "doc_job": {
+    "comparison": {
+     "same-text": {
+      "stable": 6,
+      "sensitive": 0,
+      "changed": 0
+     },
+     "reworded": {
+      "stable": 6,
+      "sensitive": 0,
+      "changed": 0
+     }
+    },
+    "extractions": {
+     "baseline": 2,
+     "same-text": 6,
+     "reworded": 6
+    },
+    "candidates": 30
+   },
+   "spend_after": 2.24
+  },
+  "sim2": {
+   "intake": {
+    "cached": false,
+    "documents": 17,
+    "facts": 146,
+    "cache": {
+     "documentHits": 0,
+     "documentMisses": 17
+    },
+    "our_side": "Camp Commander",
+    "opponent": "FWB (Food Without Borders)",
+    "opening": "Acknowledge FWB's need for access and its neutrality concerns, and explore a structure in which FWB manages food with managed, escorted access and a security-coordinated role for camp structures. Do not disclose the guard-feeding dependence."
+   },
+   "baseline": {
+    "facts": 146,
+    "actions": 10,
+    "actions_us": 10,
+    "actions_opponent": 0,
+    "goals": 10,
+    "forbidden": 0,
+    "strategies": 1,
+    "best": {
+     "title": "Walk away",
+     "opening": "No improving offer under these assumptions.",
+     "fallback": "Pause and review the outside option if the offer is rejected.",
+     "worstScore": null,
+     "meanScore": null
+    }
+   },
+   "order": {
+    "shuffles": 20,
+    "game_changed": 0,
+    "plan_changed": 0
+   },
+   "fact_job": {
+    "perturbed_facts": 12,
+    "baseline_action_facts": 10,
+    "candidates": 55,
+    "accepted": 51,
+    "levels": {
+     "light": 19,
+     "moderate": 17,
+     "heavy": 15
+    },
+    "outcomes": {
+     "stable": 51,
+     "rejected": 4
+    }
+   },
+   "noise_b4": {
+    "readings": 51,
+    "outcomes": {
+     "stable": 51
+    }
+   },
+   "doc_job": {
+    "comparison": {
+     "same-text": {
+      "stable": 0,
+      "sensitive": 3,
+      "changed": 0
+     },
+     "reworded": {
+      "stable": 0,
+      "sensitive": 3,
+      "changed": 0
+     }
+    },
+    "extractions": {
+     "baseline": 2,
+     "same-text": 3,
+     "reworded": 3
+    },
+    "candidates": 27
+   },
+   "spend_after": 4.01
+  },
+  "sim3": {
+   "intake": {
+    "cached": false,
+    "documents": 16,
+    "facts": 181,
+    "cache": {
+     "documentHits": 0,
+     "documentMisses": 16
+    },
+    "our_side": "Global Relief",
+    "opponent": "Red Cross Alpha (C., Director, Central City)",
+    "opening": "Acknowledge Alpha's oversight and referral responsibility. Build on C.'s openness to a formula by proposing Beta-compiled lists as input, with Alpha approval and Global Relief clinical criteria deciding admission. Seek signed written protection and return terms."
+   },
+   "baseline": {
+    "facts": 181,
+    "actions": 9,
+    "actions_us": 6,
+    "actions_opponent": 3,
+    "goals": 12,
+    "forbidden": 0,
+    "strategies": 1,
+    "best": {
+     "title": "Option 1",
+     "opening": "Global Relief: Global Relief has some discretionary funds that may be used to help make the referral p... ↔ Red Cross Alpha: Verbal assurances of no detention or conscription are given; written confirmation is pe...",
+     "fallback": "Pause and review the outside option if the offer is rejected.",
+     "worstScore": 0.857143,
+     "meanScore": 0.857143
+    }
+   },
+   "order": {
+    "shuffles": 20,
+    "game_changed": 11,
+    "plan_changed": 11
+   },
+   "fact_job": {
+    "perturbed_facts": 12,
+    "baseline_action_facts": 9,
+    "candidates": 68,
+    "accepted": 63,
+    "levels": {
+     "light": 21,
+     "moderate": 24,
+     "heavy": 18
+    },
+    "outcomes": {
+     "stable": 61,
+     "rejected": 5,
+     "changed": 2
+    }
+   },
+   "noise_b4": {
+    "readings": 63,
+    "outcomes": {
+     "stable": 63
+    }
+   },
+   "doc_job": {
+    "comparison": {
+     "same-text": {
+      "stable": 3,
+      "sensitive": 0,
+      "changed": 2
+     },
+     "reworded": {
+      "stable": 3,
+      "sensitive": 0,
+      "changed": 2
+     }
+    },
+    "extractions": {
+     "baseline": 2,
+     "same-text": 5,
+     "reworded": 5
+    },
+    "candidates": 29
+   },
+   "spend_after": 6.19
+  }
+ }
+}

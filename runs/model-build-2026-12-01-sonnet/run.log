@@ -1,0 +1,363 @@
+sim1: 26 sources, needs intake
+sim2: 17 sources, needs intake
+sim3: 16 sources, needs intake
+sim4: 12 sources, needs intake
+sim5: 28 sources, needs intake
+== sim1
+  spend so far $0.00 (cap $30.00) before intake
+  baseline 12 actions; order {'shuffles': 20, 'game_changed': 20, 'plan_changed': 20}
+  spend so far $0.01 (cap $30.00) before model build
+W1201 17:14:44.570000 48103 .venv/lib/python3.14/site-packages/torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+  model build {'actions': 12, 'actions_us': 6, 'goals': 19, 'forbidden': 0, 'plans': 3, 'rejected': 0, 'top': [{'title': 'Option 2', 'opening': "Health for All: Negotiate respectfully and continuously with tribal leaders through the council's office, and consult them before further decisions; Defer redeployment to Gamma until after release and talks, with a staged, phased scale-down ↔ Tribal leaders: Accept compensation for guards' families and hospital salaries through funded arrangement; Accept a compromise allowing minimal continued medical activity at Beta Town hospital rather than full closure", 'worstScore': 0.635333, 'meanScore': 0.720074}, {'title': 'Option 3', 'opening': "Health for All: Negotiate respectfully and continuously with tribal leaders through the council's office, and consult them before further decisions; Defer redeployment to Gamma until after release and talks, with a staged, phased scale-down ↔ Tribal leaders: Accept compensation for guards' families and hospital salaries through funded arrangement; Accept a compromise allowing minimal continued medical activity at Beta Town hospital rather than full closure", 'worstScore': 0.624667, 'meanScore': 0.718889}, {'title': 'Option 1', 'opening': "Health for All: Negotiate respectfully and continuously with tribal leaders through the council's office, and consult them before further decisions; Defer redeployment to Gamma until after release and talks, with a staged, phased scale-down ↔ Tribal leaders: Accept compensation for guards' families and hospital salaries through funded arrangement; Accept a compromise allowing minimal continued medical activity at Beta Town hospital rather than full closure", 'worstScore': 0.475333, 'meanScore': 0.673926}]}
+== sim2
+  spend so far $2.29 (cap $30.00) before intake
+  baseline 10 actions; order {'shuffles': 20, 'game_changed': 0, 'plan_changed': 0}
+  spend so far $2.29 (cap $30.00) before model build
+  model build {'actions': 12, 'actions_us': 6, 'goals': 25, 'forbidden': 0, 'plans': 5, 'rejected': 0, 'top': [{'title': 'Option 9', 'opening': "Camp Commander: Pressure the Ministries of Health and Defense for rations and funds for guards, fuel, sewage and transport; Communicate the militia's position and camp conditions or restrictions to FWB ↔ Food Without Borders: Give guards and militia a defined, paid role in distribution under FWB supervision; Deliver food aid into the camp on an ongoing basis", 'worstScore': 0.352941, 'meanScore': 0.56732}, {'title': 'Option 4', 'opening': "Camp Commander: Pressure the Ministries of Health and Defense for rations and funds for guards, fuel, sewage and transport; Communicate the militia's position and camp conditions or restrictions to FWB ↔ Food Without Borders: Give guards and militia a defined, paid role in distribution under FWB supervision; Deliver food aid into the camp on an ongoing basis", 'worstScore': 0.352941, 'meanScore': 0.565359}, {'title': 'Option 2', 'opening': "Camp Commander: Allow FWB to use its own representatives or local assistants in distribution, prioritizing local actors; Communicate the militia's position and camp conditions or restrictions to FWB ↔ Food Without Borders: Deliver food aid into the camp on an ongoing basis; Provide food or support to guards and their families through a separate channel", 'worstScore': 0.352941, 'meanScore': 0.563834}]}
+== sim3
+  spend so far $3.30 (cap $30.00) before intake
+  baseline 9 actions; order {'shuffles': 20, 'game_changed': 11, 'plan_changed': 11}
+  spend so far $3.30 (cap $30.00) before model build
+  model build {'actions': 12, 'actions_us': 6, 'goals': 17, 'forbidden': 0, 'plans': 5, 'rejected': 0, 'top': [{'title': 'Option 4', 'opening': 'Global Relief: Work through Red Cross Alpha as referral partner and submit the arrangement for its HQ review; Communicate regularly with Northville and Eastlake bodies and publicly state neutrality ↔ Red Cross Alpha: Allow a relative to accompany child patients, with alternative proof of kinship accepted; Provide escort and transport between the crossing and the clinic on fixed appointments, returning via the same crossing', 'worstScore': 0.2, 'meanScore': 0.421481}, {'title': 'Option 5', 'opening': 'Global Relief: Work through Red Cross Alpha as referral partner and submit the arrangement for its HQ review; Complete capacity estimate and commit to a defined number of referral slots without displacing waiting patients ↔ Red Cross Alpha: Allow a relative to accompany child patients, with alternative proof of kinship accepted; Follow up with the Security Committee on clinic admission criteria and accept clinical need as the basis for priority', 'worstScore': 0.2, 'meanScore': 0.413185}, {'title': 'Option 8', 'opening': 'Global Relief: Work through Red Cross Alpha as referral partner and submit the arrangement for its HQ review; Communicate regularly with Northville and Eastlake bodies and publicly state neutrality ↔ Red Cross Alpha: Allow a relative to accompany child patients, with alternative proof of kinship accepted; Provide escort and transport between the crossing and the clinic on fixed appointments, returning via the same crossing', 'worstScore': 0.2, 'meanScore': 0.409778}]}
+== sim4
+  spend so far $4.52 (cap $30.00) before intake
+  baseline 5 actions; order {'shuffles': 20, 'game_changed': 0, 'plan_changed': 0}
+  spend so far $4.52 (cap $30.00) before model build
+  model build {'actions': 12, 'actions_us': 6, 'goals': 23, 'forbidden': 0, 'plans': 5, 'rejected': 0, 'top': [{'title': 'Option 5', 'opening': 'Alpha Armed Forces: Respect non-identification of villages, families and volunteers and limit data use', 'worstScore': 0.48, 'meanScore': 0.48}, {'title': 'Option 1', 'opening': "Alpha Armed Forces: Keep AAF oversight through monitoring or screening of teams and convoys at checkpoints; Respect non-identification of villages, families and volunteers and limit data use ↔ Mr. H's village: Allow AAF access and verification of the village's neutrality while remaining an independent community on its own land; Accept AAF approval, 72-hour advance movement plans and armed escort for vaccination and aid movements into the village", 'worstScore': 0.44, 'meanScore': 0.576296}, {'title': 'Option 4', 'opening': "Alpha Armed Forces: Respect non-identification of villages, families and volunteers and limit data use; Lift the suspension of humanitarian movement outside the perimeter and fast-track review of vaccination movement plans ↔ Mr. H's village: Inform villagers of the relocation directive and assist orderly relocation to Gamma Town of those who choose to go; Use village vigilance to watch for danger and keep villagers close to home when unsafe or during team visits", 'worstScore': 0.44, 'meanScore': 0.567407}]}
+== sim5
+  spend so far $5.48 (cap $30.00) before intake
+  baseline 7 actions; order {'shuffles': 20, 'game_changed': 0, 'plan_changed': 0}
+  spend so far $5.48 (cap $30.00) before model build
+  model build {'actions': 12, 'actions_us': 6, 'goals': 25, 'forbidden': 0, 'plans': 4, 'rejected': 1, 'top': [{'title': 'Option 1', 'opening': 'Officer of the Border Authority of Sitwan: Maintain headcounts, fencing, staffing and exit controls at RDFs to account for whereabouts; Provide vaccination, shelter, food, clothing, healthcare and schooling at RDFs per the Refugee Facility Requirements ↔ Mayor of Qiso: Allow churches and NGOs to continue emergency aid while directing police to act on vigilante flyers and patrols; Provide situation reports within 48 hours of arrival and daily thereafter', 'worstScore': 0.178571, 'meanScore': 0.522619}, {'title': 'Option 2', 'opening': 'Officer of the Border Authority of Sitwan: Arrange registration and Department of Defense buses to transfer detainees from Qiso to RDFs with sufficient space within two weeks of arrival; Register seasonal agricultural workers with harvest permits for the permit duration only ↔ Mayor of Qiso: Allow churches and NGOs to continue emergency aid while directing police to act on vigilante flyers and patrols; Provide situation reports within 48 hours of arrival and daily thereafter', 'worstScore': 0.178571, 'meanScore': 0.508995}, {'title': 'Option 9', 'opening': 'Officer of the Border Authority of Sitwan: Maintain headcounts, fencing, staffing and exit controls at RDFs to account for whereabouts; Register seasonal agricultural workers with harvest permits for the permit duration only ↔ Mayor of Qiso: Provide situation reports within 48 hours of arrival and daily thereafter; Have local police gather Chiasans and hold them in the municipal stadium, preventing departure, pending registration and transfer', 'worstScore': 0.178571, 'meanScore': 0.48545}]}
+{
+ "started": "2026-12-01 17:14",
+ "model": "us.anthropic.claude-sonnet-5-5",
+ "remaining_before": 248.51141,
+ "builder": {
+  "ref": "working tree",
+  "file": "/Users/vedantsandhu/Desktop/Fall2026/COMPSCI2822R/Perturbation-Robust-Negotiation-Advisor/game_builder.py"
+ },
+ "packs": {
+  "sim1": {
+   "intake": {
+    "cached": false,
+    "documents": 26,
+    "facts": 330,
+    "cache": {
+     "documentHits": 26,
+     "documentMisses": 0
+    },
+    "our_side": null,
+    "opponent": null,
+    "opening": "Confirm which side we represent. Role-neutrally, open by acknowledging the community's medical needs and the safety of the detained staff, and explore an interim arrangement for the hospital."
+   },
+   "baseline": {
+    "facts": 330,
+    "actions": 12,
+    "actions_us": 9,
+    "actions_opponent": 3,
+    "goals": 15,
+    "forbidden": 0,
+    "strategies": 1,
+    "best": {
+     "title": "Option 1",
+     "opening": "Health for All: HfA announced transfer of the Beta Country Director to Gamma City due to worsening cond... \u2194 Tribal leaders: The tribal leader said HfA activities at the hospital need to restart promptly, as HfA...",
+     "fallback": "Pause and review the outside option if the offer is rejected.",
+     "worstScore": 0.875,
+     "meanScore": 0.875
+    }
+   },
+   "order": {
+    "shuffles": 20,
+    "game_changed": 20,
+    "plan_changed": 20
+   },
+   "model_build": {
+    "actions": 12,
+    "actions_us": 6,
+    "goals": 19,
+    "forbidden": 0,
+    "plans": 3,
+    "rejected": 0,
+    "top": [
+     {
+      "title": "Option 2",
+      "opening": "Health for All: Negotiate respectfully and continuously with tribal leaders through the council's office, and consult them before further decisions; Defer redeployment to Gamma until after release and talks, with a staged, phased scale-down \u2194 Tribal leaders: Accept compensation for guards' families and hospital salaries through funded arrangement; Accept a compromise allowing minimal continued medical activity at Beta Town hospital rather than full closure",
+      "worstScore": 0.635333,
+      "meanScore": 0.720074
+     },
+     {
+      "title": "Option 3",
+      "opening": "Health for All: Negotiate respectfully and continuously with tribal leaders through the council's office, and consult them before further decisions; Defer redeployment to Gamma until after release and talks, with a staged, phased scale-down \u2194 Tribal leaders: Accept compensation for guards' families and hospital salaries through funded arrangement; Accept a compromise allowing minimal continued medical activity at Beta Town hospital rather than full closure",
+      "worstScore": 0.624667,
+      "meanScore": 0.718889
+     },
+     {
+      "title": "Option 1",
+      "opening": "Health for All: Negotiate respectfully and continuously with tribal leaders through the council's office, and consult them before further decisions; Defer redeployment to Gamma until after release and talks, with a staged, phased scale-down \u2194 Tribal leaders: Accept compensation for guards' families and hospital salaries through funded arrangement; Accept a compromise allowing minimal continued medical activity at Beta Town hospital rather than full closure",
+      "worstScore": 0.475333,
+      "meanScore": 0.673926
+     }
+    ]
+   },
+   "spend_after": 2.29
+  },
+  "sim2": {
+   "intake": {
+    "cached": false,
+    "documents": 17,
+    "facts": 146,
+    "cache": {
+     "documentHits": 17,
+     "documentMisses": 0
+    },
+    "our_side": "Camp Commander",
+    "opponent": "FWB (Food Without Borders)",
+    "opening": "Acknowledge FWB's need for access and its neutrality concerns, and explore a structure in which FWB manages food with managed, escorted access and a security-coordinated role for camp structures. Do not disclose the guard-feeding dependence."
+   },
+   "baseline": {
+    "facts": 146,
+    "actions": 10,
+    "actions_us": 10,
+    "actions_opponent": 0,
+    "goals": 10,
+    "forbidden": 0,
+    "strategies": 1,
+    "best": {
+     "title": "Walk away",
+     "opening": "No improving offer under these assumptions.",
+     "fallback": "Pause and review the outside option if the offer is rejected.",
+     "worstScore": null,
+     "meanScore": null
+    }
+   },
+   "order": {
+    "shuffles": 20,
+    "game_changed": 0,
+    "plan_changed": 0
+   },
+   "model_build": {
+    "actions": 12,
+    "actions_us": 6,
+    "goals": 25,
+    "forbidden": 0,
+    "plans": 5,
+    "rejected": 0,
+    "top": [
+     {
+      "title": "Option 9",
+      "opening": "Camp Commander: Pressure the Ministries of Health and Defense for rations and funds for guards, fuel, sewage and transport; Communicate the militia's position and camp conditions or restrictions to FWB \u2194 Food Without Borders: Give guards and militia a defined, paid role in distribution under FWB supervision; Deliver food aid into the camp on an ongoing basis",
+      "worstScore": 0.352941,
+      "meanScore": 0.56732
+     },
+     {
+      "title": "Option 4",
+      "opening": "Camp Commander: Pressure the Ministries of Health and Defense for rations and funds for guards, fuel, sewage and transport; Communicate the militia's position and camp conditions or restrictions to FWB \u2194 Food Without Borders: Give guards and militia a defined, paid role in distribution under FWB supervision; Deliver food aid into the camp on an ongoing basis",
+      "worstScore": 0.352941,
+      "meanScore": 0.565359
+     },
+     {
+      "title": "Option 2",
+      "opening": "Camp Commander: Allow FWB to use its own representatives or local assistants in distribution, prioritizing local actors; Communicate the militia's position and camp conditions or restrictions to FWB \u2194 Food Without Borders: Deliver food aid into the camp on an ongoing basis; Provide food or support to guards and their families through a separate channel",
+      "worstScore": 0.352941,
+      "meanScore": 0.563834
+     }
+    ]
+   },
+   "spend_after": 3.3
+  },
+  "sim3": {
+   "intake": {
+    "cached": false,
+    "documents": 16,
+    "facts": 181,
+    "cache": {
+     "documentHits": 16,
+     "documentMisses": 0
+    },
+    "our_side": "Global Relief",
+    "opponent": "Red Cross Alpha (C., Director, Central City)",
+    "opening": "Acknowledge Alpha's oversight and referral responsibility. Build on C.'s openness to a formula by proposing Beta-compiled lists as input, with Alpha approval and Global Relief clinical criteria deciding admission. Seek signed written protection and return terms."
+   },
+   "baseline": {
+    "facts": 181,
+    "actions": 9,
+    "actions_us": 6,
+    "actions_opponent": 3,
+    "goals": 12,
+    "forbidden": 0,
+    "strategies": 1,
+    "best": {
+     "title": "Option 1",
+     "opening": "Global Relief: Global Relief has some discretionary funds that may be used to help make the referral p... \u2194 Red Cross Alpha: Verbal assurances of no detention or conscription are given; written confirmation is pe...",
+     "fallback": "Pause and review the outside option if the offer is rejected.",
+     "worstScore": 0.857143,
+     "meanScore": 0.857143
+    }
+   },
+   "order": {
+    "shuffles": 20,
+    "game_changed": 11,
+    "plan_changed": 11
+   },
+   "model_build": {
+    "actions": 12,
+    "actions_us": 6,
+    "goals": 17,
+    "forbidden": 0,
+    "plans": 5,
+    "rejected": 0,
+    "top": [
+     {
+      "title": "Option 4",
+      "opening": "Global Relief: Work through Red Cross Alpha as referral partner and submit the arrangement for its HQ review; Communicate regularly with Northville and Eastlake bodies and publicly state neutrality \u2194 Red Cross Alpha: Allow a relative to accompany child patients, with alternative proof of kinship accepted; Provide escort and transport between the crossing and the clinic on fixed appointments, returning via the same crossing",
+      "worstScore": 0.2,
+      "meanScore": 0.421481
+     },
+     {
+      "title": "Option 5",
+      "opening": "Global Relief: Work through Red Cross Alpha as referral partner and submit the arrangement for its HQ review; Complete capacity estimate and commit to a defined number of referral slots without displacing waiting patients \u2194 Red Cross Alpha: Allow a relative to accompany child patients, with alternative proof of kinship accepted; Follow up with the Security Committee on clinic admission criteria and accept clinical need as the basis for priority",
+      "worstScore": 0.2,
+      "meanScore": 0.413185
+     },
+     {
+      "title": "Option 8",
+      "opening": "Global Relief: Work through Red Cross Alpha as referral partner and submit the arrangement for its HQ review; Communicate regularly with Northville and Eastlake bodies and publicly state neutrality \u2194 Red Cross Alpha: Allow a relative to accompany child patients, with alternative proof of kinship accepted; Provide escort and transport between the crossing and the clinic on fixed appointments, returning via the same crossing",
+      "worstScore": 0.2,
+      "meanScore": 0.409778
+     }
+    ]
+   },
+   "spend_after": 4.52
+  },
+  "sim4": {
+   "intake": {
+    "cached": false,
+    "documents": 12,
+    "facts": 137,
+    "cache": {
+     "documentHits": 12,
+     "documentMisses": 0
+    },
+    "our_side": null,
+    "opponent": null,
+    "opening": "Confirm which side we represent before opening. Then propose discussing how vaccination can reach villages outside the perimeter while respecting the AAF's documented security concerns."
+   },
+   "baseline": {
+    "facts": 137,
+    "actions": 5,
+    "actions_us": 5,
+    "actions_opponent": 0,
+    "goals": 5,
+    "forbidden": 0,
+    "strategies": 1,
+    "best": {
+     "title": "Walk away",
+     "opening": "No improving offer under these assumptions.",
+     "fallback": "Pause and review the outside option if the offer is rejected.",
+     "worstScore": null,
+     "meanScore": null
+    }
+   },
+   "order": {
+    "shuffles": 20,
+    "game_changed": 0,
+    "plan_changed": 0
+   },
+   "model_build": {
+    "actions": 12,
+    "actions_us": 6,
+    "goals": 23,
+    "forbidden": 0,
+    "plans": 5,
+    "rejected": 0,
+    "top": [
+     {
+      "title": "Option 5",
+      "opening": "Alpha Armed Forces: Respect non-identification of villages, families and volunteers and limit data use",
+      "worstScore": 0.48,
+      "meanScore": 0.48
+     },
+     {
+      "title": "Option 1",
+      "opening": "Alpha Armed Forces: Keep AAF oversight through monitoring or screening of teams and convoys at checkpoints; Respect non-identification of villages, families and volunteers and limit data use \u2194 Mr. H's village: Allow AAF access and verification of the village's neutrality while remaining an independent community on its own land; Accept AAF approval, 72-hour advance movement plans and armed escort for vaccination and aid movements into the village",
+      "worstScore": 0.44,
+      "meanScore": 0.576296
+     },
+     {
+      "title": "Option 4",
+      "opening": "Alpha Armed Forces: Respect non-identification of villages, families and volunteers and limit data use; Lift the suspension of humanitarian movement outside the perimeter and fast-track review of vaccination movement plans \u2194 Mr. H's village: Inform villagers of the relocation directive and assist orderly relocation to Gamma Town of those who choose to go; Use village vigilance to watch for danger and keep villagers close to home when unsafe or during team visits",
+      "worstScore": 0.44,
+      "meanScore": 0.567407
+     }
+    ]
+   },
+   "spend_after": 5.48
+  },
+  "sim5": {
+   "intake": {
+    "cached": false,
+    "documents": 28,
+    "facts": 389,
+    "cache": {
+     "documentHits": 28,
+     "documentMisses": 0
+    },
+    "our_side": "Officer of the Border Authority of Sitwan",
+    "opponent": "Mayor of Qiso (municipal counterpart)",
+    "opening": "Suggested opening: acknowledge the town's burden and ask for the Mayor's estimates and capacity. Then present the registration and transfer plan with buses and compensation."
+   },
+   "baseline": {
+    "facts": 389,
+    "actions": 7,
+    "actions_us": 0,
+    "actions_opponent": 7,
+    "goals": 7,
+    "forbidden": 0,
+    "strategies": 1,
+    "best": {
+     "title": "Walk away",
+     "opening": "No improving offer under these assumptions.",
+     "fallback": "Pause and review the outside option if the offer is rejected.",
+     "worstScore": null,
+     "meanScore": null
+    }
+   },
+   "order": {
+    "shuffles": 20,
+    "game_changed": 0,
+    "plan_changed": 0
+   },
+   "model_build": {
+    "actions": 12,
+    "actions_us": 6,
+    "goals": 25,
+    "forbidden": 0,
+    "plans": 4,
+    "rejected": 1,
+    "top": [
+     {
+      "title": "Option 1",
+      "opening": "Officer of the Border Authority of Sitwan: Maintain headcounts, fencing, staffing and exit controls at RDFs to account for whereabouts; Provide vaccination, shelter, food, clothing, healthcare and schooling at RDFs per the Refugee Facility Requirements \u2194 Mayor of Qiso: Allow churches and NGOs to continue emergency aid while directing police to act on vigilante flyers and patrols; Provide situation reports within 48 hours of arrival and daily thereafter",
+      "worstScore": 0.178571,
+      "meanScore": 0.522619
+     },
+     {
+      "title": "Option 2",
+      "opening": "Officer of the Border Authority of Sitwan: Arrange registration and Department of Defense buses to transfer detainees from Qiso to RDFs with sufficient space within two weeks of arrival; Register seasonal agricultural workers with harvest permits for the permit duration only \u2194 Mayor of Qiso: Allow churches and NGOs to continue emergency aid while directing police to act on vigilante flyers and patrols; Provide situation reports within 48 hours of arrival and daily thereafter",
+      "worstScore": 0.178571,
+      "meanScore": 0.508995
+     },
+     {
+      "title": "Option 9",
+      "opening": "Officer of the Border Authority of Sitwan: Maintain headcounts, fencing, staffing and exit controls at RDFs to account for whereabouts; Register seasonal agricultural workers with harvest permits for the permit duration only \u2194 Mayor of Qiso: Provide situation reports within 48 hours of arrival and daily thereafter; Have local police gather Chiasans and hold them in the municipal stadium, preventing departure, pending registration and transfer",
+      "worstScore": 0.178571,
+      "meanScore": 0.48545
+     }
+    ]
+   },
+   "spend_after": 7.37
+  }
+ },
+ "spent": 7.37
+}

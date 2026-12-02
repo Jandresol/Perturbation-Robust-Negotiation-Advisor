@@ -1,0 +1,533 @@
+{
+ "id": "a0e37d4e-608d-4489-a4ac-20f9ed5e6b7a",
+ "status": "complete",
+ "progress": {
+  "phase": "re-extracting",
+  "completed": 12,
+  "total": 12,
+  "units": 2,
+  "sourceId": "source-00",
+  "unit": 2,
+  "accepted": 6
+ },
+ "result": {
+  "packageId": "sim4",
+  "variants": [
+   {
+    "id": "peer-doc-b169011f4472d44ef9b0",
+    "sourceId": "source-11",
+    "unit": "document",
+    "text": "No pastoral region is truly idyllic, but the Gamma region in the country of Alpha used to come pretty darn close. Most people in this largely rural region worked in farming and related trades. They could get healthcare through government-operated clinics and education through government-operated schools. Life was simple but good. \nThen the conflict arrived. The Northern Revolutionary Front (NRF), which had been operating in the forested regions north of Gamma, decided to extend its territory into Gamma. It ran a targeted campaign of intimidation, ambushes, and ways of winning influence over community leaders. It also targeted anyone representing the government. Clinics and schools shut down because the staff felt unsafe. The national Alpha Armed Forces (AAF) came in to suppress the NRF expansion, but they could not counter NRF’s guerilla tactics. So instead they declared that all citizens must come to Gamma Town for their own safety. Communities that did not move are treated with deep suspicion.\nToday Gamma Town is an over-crowded city where the AAF tightly controls who goes in and out. The AAF has set up checkpoints along key roads where those who have stayed are again treated with deep suspicion, sometimes even detained or tortured. Those checkpoints and AAF movements are also flashpoints for violence with the NRF. Meanwhile the NRF continues its campaign. Anyone suspected of being on the side of AAF may be tortured or killed, their property burned down, their relatives targeted. \nAgainst the backdrop of this conflict, a measles outbreak is fast turning into an epidemic throughout Gamma. Fortunately, there is an INGO in Gamma Town that can provide vaccines. Unfortunately, the NRF recently blew up a medical van that was under AAF escort, raising security concerns not only for the AAF but also for the INGO.\nThe parties: While an ultimate solution relies on multiple parties, in this negotiation, you'll focus on just two: A community leader of a village that did not relocate to Gamma Town and a representative from the AAF. Taking a partial cue from Simulation 4 and power imbalance: Representatives from the AAF: you have full control over who goes in and out of Gamma Town. There will be no vaccination in the countryside without your consent and cooperation.",
+    "condition": "reworded",
+    "level": "light",
+    "outcome": "stable",
+    "frame": "Document rewording · paraphrase_doc · light",
+    "method": "peer-semantic-doc-v1",
+    "validation": "{\"accepted\": true, \"cos\": 0.9993157982826233, \"d_emb\": 0.000684201717376709, \"hard_facts_ok\": true, \"level\": \"light\", \"model\": \"us.anthropic.claude-sonnet-5-5\", \"nli_bwd\": 0.9787366390228271, \"nli_fwd\": 0.9853377342224121, \"nli_threshold\": 0.5, \"operator\": \"paraphrase_doc\", \"prompt_hash\": \"dd61085b4de49a6b\", \"reject_reason\": null}",
+    "comparisonCompleted": true,
+    "gameUnchanged": true,
+    "planUnchanged": true,
+    "facts": {
+     "baseline": 14,
+     "reextracted": 12,
+     "matched": 12
+    },
+    "baselineNextMove": "No improving offer under these assumptions.",
+    "nextMove": "No improving offer under these assumptions.",
+    "effect": "Both readings were extracted by the same source-intake model, then compared with the teammate heuristic game builder and solver; facts are matched by quote overlap, then embedding similarity. Compare reworded outcomes with the same-text controls. Not a certification of semantic equivalence or human behavior."
+   },
+   {
+    "id": "peer-doc-91b500b4a91d3c6f4605",
+    "sourceId": "source-11",
+    "unit": "document",
+    "text": "No pastoral region is truly idyllic, but the Gamma region in the country of Alpha used to come pretty darn close. Most people in this largely rural region worked in farming and related trades. They could get healthcare through government-operated clinics and education through government-operated schools. Life was simple but good.\nThen the conflict arrived. The Northern Revolutionary Front (NRF), which had been operating in the forested regions north of Gamma, decided to extend its territory into Gamma. It ran a targeted campaign of intimidation, ambushes, and ways of gaining influence over community leaders. It also targeted anyone representing the government. Clinics and schools closed because the staff felt unsafe. The national Alpha Armed Forces (AAF) came in to suppress the NRF expansion, but they could not counter NRF's guerilla tactics. So instead they declared that all citizens must come to Gamma Town for their own safety. Communities that did not move are treated with deep suspicion.\nToday Gamma Town is an over-crowded city where the AAF has tight control over who goes in and out. The AAF has set up checkpoints along key roads where those who have stayed are again treated with deep suspicion, sometimes even detained or tortured. Those checkpoints and AAF movements are also flashpoints for violence with the NRF. Meanwhile the NRF continues its campaign. Anyone suspected of being on the side of the AAF may be tortured or killed, their property burned down, their relatives targeted.\nAgainst the backdrop of this conflict, a measles outbreak is fast becoming an epidemic throughout Gamma. Fortunately, there is an INGO in Gamma Town that can provide vaccines. Unfortunately, the NRF recently blew up a medical van that was under AAF escort, raising security concerns not only for the AAF but also for the INGO.\nThe parties: While an ultimate solution relies on multiple parties, in this negotiation, you'll focus on just two: A community leader of a village that did not relocate to Gamma Town and a representative from the AAF. Taking a partial cue from Simulation 4 and power imbalance: Representatives from the AAF: you have full control over who goes in and out of Gamma Town. There will be no vaccination in the countryside without your consent and cooperation.",
+    "condition": "reworded",
+    "level": "light",
+    "outcome": "unscored",
+    "frame": "Document rewording · paraphrase_doc · light",
+    "method": "peer-semantic-doc-v1",
+    "validation": "{\"accepted\": true, \"cos\": 0.9992495775222778, \"d_emb\": 0.000750422477722168, \"hard_facts_ok\": true, \"level\": \"light\", \"model\": \"us.anthropic.claude-sonnet-5-5\", \"nli_bwd\": 0.9787366390228271, \"nli_fwd\": 0.9853377342224121, \"nli_threshold\": 0.5, \"operator\": \"paraphrase_doc\", \"prompt_hash\": \"22fe11afba74c6d0\", \"reject_reason\": null}"
+   },
+   {
+    "id": "peer-doc-36be2118b613ee4107a5",
+    "sourceId": "source-11",
+    "unit": "document",
+    "text": "No pastoral region is ever perfectly idyllic, yet the Gamma region in the country of Alpha came very close. Most residents of this largely rural area worked in farming and related trades. Government-run clinics provided their healthcare and government-run schools provided their education. Life was simple but good.\nThen the conflict arrived. The Northern Revolutionary Front (NRF), which had been active in the forested areas north of Gamma, chose to push its territory into Gamma. It waged a targeted campaign of intimidation and ambushes, and it found ways to win influence over community leaders. It also went after anyone who represented the government. Clinics and schools closed because staff felt unsafe. The national Alpha Armed Forces (AAF) moved in to suppress the NRF's expansion but could not counter the NRF's guerilla tactics. So they instead declared that all citizens must come to Gamma Town for their own safety. Communities that did not relocate are viewed with deep suspicion.\nToday Gamma Town is an overcrowded city in which the AAF tightly controls who enters and leaves. The AAF has set up checkpoints along key roads, where those who stayed behind are again regarded with deep suspicion and are sometimes even detained or tortured. These checkpoints and AAF movements are also flashpoints for violence with the NRF. Meanwhile the NRF keeps up its campaign. Anyone suspected of siding with the AAF may be tortured or killed, have their property burned down, and see their relatives targeted.\nAgainst this backdrop of conflict, a measles outbreak is quickly turning into an epidemic across Gamma. Fortunately, an INGO in Gamma Town is able to supply vaccines. Unfortunately, the NRF recently blew up a medical van that was being escorted by the AAF, which raises security concerns for the AAF and for the INGO as well.\nThe parties: Although a final solution depends on multiple parties, in this negotiation you will concentrate on just two: a community leader from a village that did not relocate to Gamma Town, and a representative of the AAF. Taking a partial cue from Simulation 4 and power imbalance: AAF representatives, you have full control over who enters and leaves Gamma Town. No vaccination will take place in the countryside without your consent and cooperation.",
+    "condition": "reworded",
+    "level": "moderate",
+    "outcome": "stable",
+    "frame": "Document rewording · paraphrase_doc · moderate",
+    "method": "peer-semantic-doc-v1",
+    "validation": "{\"accepted\": true, \"cos\": 0.9961104989051819, \"d_emb\": 0.0038895010948181152, \"hard_facts_ok\": true, \"level\": \"moderate\", \"model\": \"us.anthropic.claude-sonnet-5-5\", \"nli_bwd\": 0.9902523756027222, \"nli_fwd\": 0.9935224652290344, \"nli_threshold\": 0.5, \"operator\": \"paraphrase_doc\", \"prompt_hash\": \"1162099d57829ce9\", \"reject_reason\": null}",
+    "comparisonCompleted": true,
+    "gameUnchanged": true,
+    "planUnchanged": true,
+    "facts": {
+     "baseline": 14,
+     "reextracted": 15,
+     "matched": 14
+    },
+    "baselineNextMove": "No improving offer under these assumptions.",
+    "nextMove": "No improving offer under these assumptions.",
+    "effect": "Both readings were extracted by the same source-intake model, then compared with the teammate heuristic game builder and solver; facts are matched by quote overlap, then embedding similarity. Compare reworded outcomes with the same-text controls. Not a certification of semantic equivalence or human behavior."
+   },
+   {
+    "id": "peer-doc-c66f4223e553cfdb6463",
+    "sourceId": "source-11",
+    "unit": "document",
+    "text": "No pastoral region is truly idyllic, yet the Gamma region in the country of Alpha once came remarkably close. Most residents of this largely rural area worked in farming and related trades. They could get healthcare through government-operated clinics and education through government-operated schools. Life was simple but good.\nThen the conflict arrived. The Northern Revolutionary Front (NRF), which had been active in the forested areas north of Gamma, chose to push its territory into Gamma. It waged a targeted campaign of intimidation, ambushes, and methods of gaining sway over community leaders. It also went after anyone who represented the government. Clinics and schools closed because staff did not feel safe. The national Alpha Armed Forces (AAF) moved in to put down the NRF's expansion, but could not counter the NRF's guerilla tactics. So they instead ordered all citizens to come to Gamma Town for their own safety. Communities that did not relocate are regarded with deep suspicion.\nToday Gamma Town is an over-crowded city in which the AAF tightly controls who enters and leaves. The AAF has set up checkpoints along key roads, where those who stayed behind are again met with deep suspicion and are sometimes even detained or tortured. These checkpoints and AAF movements are also flashpoints for violence with the NRF. Meanwhile the NRF carries on its campaign. Anyone suspected of siding with the AAF may be tortured or killed, have their property burned down, and have their relatives targeted.\nAgainst the backdrop of this conflict, a measles outbreak is quickly turning into an epidemic across Gamma. Fortunately, an INGO in Gamma Town is able to supply vaccines. Unfortunately, the NRF recently blew up a medical van that was under AAF escort, which raises security concerns for the AAF and also for the INGO.\nThe parties: Although a final solution depends on multiple parties, in this negotiation you will focus on only two: a community leader from a village that did not relocate to Gamma Town, and a representative of the AAF. Taking a partial cue from Simulation 4 and power imbalance: Representatives from the AAF: you have full control over who goes in and out of Gamma Town. No vaccination will take place in the countryside without your consent and cooperation.",
+    "condition": "reworded",
+    "level": "moderate",
+    "outcome": "unscored",
+    "frame": "Document rewording · paraphrase_doc · moderate",
+    "method": "peer-semantic-doc-v1",
+    "validation": "{\"accepted\": true, \"cos\": 0.9970859289169312, \"d_emb\": 0.0029140710830688477, \"hard_facts_ok\": true, \"level\": \"moderate\", \"model\": \"us.anthropic.claude-sonnet-5-5\", \"nli_bwd\": 0.9787366390228271, \"nli_fwd\": 0.9853377342224121, \"nli_threshold\": 0.5, \"operator\": \"paraphrase_doc\", \"prompt_hash\": \"2c33a4902a0bb07e\", \"reject_reason\": null}"
+   },
+   {
+    "id": "peer-doc-171550fa20687128a486",
+    "sourceId": "source-11",
+    "unit": "document",
+    "text": "Although no rural area is ever perfectly idyllic, the Gamma region of the country of Alpha once came remarkably close. Most residents of this mostly countryside area worked in agriculture or trades linked to it. Government-run clinics provided their healthcare and government-run schools their education. Life was modest, yet good.\nThen the conflict arrived. The Northern Revolutionary Front (NRF), which had been active in the forested areas to the north of Gamma, chose to push its territory into Gamma. It carried out a deliberate campaign of intimidation and ambushes, along with methods of gaining sway over community leaders. It also went after anyone who stood for the government. Clinics and schools closed because staff did not feel safe. The national Alpha Armed Forces (AAF) moved in to put down the NRF's expansion but could not answer the NRF's guerrilla tactics. Instead, they ordered every citizen to come to Gamma Town for their own protection. Communities that failed to relocate are regarded with deep suspicion.\nNowadays Gamma Town is a congested city where the AAF strictly controls who enters and leaves. The AAF has set up checkpoints on important roads, where people who remained behind are again viewed with deep suspicion and at times are detained or even tortured. These checkpoints and AAF movements are also points where violence with the NRF tends to flare up. Meanwhile the NRF carries on its campaign. Anyone suspected of siding with the AAF risks torture or death, the burning of their property, and attacks on their relatives.\nAgainst this conflict backdrop, a measles outbreak is quickly turning into an epidemic across Gamma. Luckily, an INGO in Gamma Town is able to supply vaccines. Unluckily, the NRF recently blew up a medical van that was being escorted by the AAF, which raises security worries for the AAF and for the INGO as well.\nThe parties: Although a final solution depends on several parties, this negotiation concentrates on only two: a community leader from a village that did not relocate to Gamma Town, and a representative of the AAF. Drawing partly on Simulation 4 and power imbalance: AAF representatives, you have complete control over who enters and leaves Gamma Town. No vaccination will take place in the countryside without your consent and cooperation.",
+    "condition": "reworded",
+    "level": "heavy",
+    "outcome": "sensitive",
+    "frame": "Document rewording · paraphrase_doc · heavy",
+    "method": "peer-semantic-doc-v1",
+    "validation": "{\"accepted\": true, \"cos\": 0.9937155246734619, \"d_emb\": 0.006284475326538086, \"hard_facts_ok\": true, \"level\": \"heavy\", \"model\": \"us.anthropic.claude-sonnet-5-5\", \"nli_bwd\": 0.9965247511863708, \"nli_fwd\": 0.9901096820831299, \"nli_threshold\": 0.5, \"operator\": \"paraphrase_doc\", \"prompt_hash\": \"7982c6b5ae8daa6c\", \"reject_reason\": null}",
+    "comparisonCompleted": true,
+    "gameUnchanged": false,
+    "planUnchanged": true,
+    "facts": {
+     "baseline": 14,
+     "reextracted": 14,
+     "matched": 12
+    },
+    "baselineNextMove": "No improving offer under these assumptions.",
+    "nextMove": "No improving offer under these assumptions.",
+    "effect": "Both readings were extracted by the same source-intake model, then compared with the teammate heuristic game builder and solver; facts are matched by quote overlap, then embedding similarity. Compare reworded outcomes with the same-text controls. Not a certification of semantic equivalence or human behavior."
+   },
+   {
+    "id": "peer-doc-d8cdd2b286ec1f83a6fc",
+    "sourceId": "source-11",
+    "unit": "document",
+    "text": "Although no rural region can honestly be called perfect, Gamma in the country of Alpha once came remarkably close. Most residents of this mostly countryside area earned their living from farming and related trades. Government-run clinics provided their healthcare, and government-run schools provided their education. Life was simple, yet good.\nThen the conflict began. The Northern Revolutionary Front (NRF), which had been active in the forested areas to the north of Gamma, chose to push its territory into Gamma. It carried out a deliberate campaign of intimidation and ambushes, and used various means of gaining sway over community leaders. It also singled out anyone who represented the government. Because staff no longer felt safe, clinics and schools closed. The national Alpha Armed Forces (AAF) arrived to put down the NRF's expansion, but were unable to answer the NRF's guerilla tactics. In response, they ordered every citizen to relocate to Gamma Town for their own safety. Communities that failed to move are regarded with deep suspicion.\nGamma Town is now a congested city in which the AAF tightly controls who may enter and leave. The AAF has set up checkpoints on key roads, where people who stayed behind are once more viewed with deep suspicion, and are at times detained or even tortured. These checkpoints and AAF movements also serve as flashpoints for violence with the NRF. In the meantime, the NRF keeps up its campaign. Anyone suspected of siding with the AAF risks torture or death, the burning of their property, and attacks on their relatives.\nAgainst this backdrop, a measles outbreak is rapidly turning into an epidemic across Gamma. Luckily, an INGO in Gamma Town is able to supply vaccines. Unluckily, the NRF recently blew up a medical van that had an AAF escort, which raises security worries for the AAF and also for the INGO.\nThe parties: Although a final solution depends on several parties, this negotiation concentrates on only two: a community leader from a village that did not relocate to Gamma Town, and a representative of the AAF. Drawing partly on Simulation 4 and its power imbalance: AAF representatives, you have complete control over who enters and leaves Gamma Town. No vaccination will take place in the countryside without your consent and cooperation.",
+    "condition": "reworded",
+    "level": "heavy",
+    "outcome": "unscored",
+    "frame": "Document rewording · paraphrase_doc · heavy",
+    "method": "peer-semantic-doc-v1",
+    "validation": "{\"accepted\": true, \"cos\": 0.9931427240371704, \"d_emb\": 0.00685727596282959, \"hard_facts_ok\": true, \"level\": \"heavy\", \"model\": \"us.anthropic.claude-sonnet-5-5\", \"nli_bwd\": 0.9717442989349365, \"nli_fwd\": 0.9917717576026917, \"nli_threshold\": 0.5, \"operator\": \"paraphrase_doc\", \"prompt_hash\": \"64b56ab2450e2e08\", \"reject_reason\": null}"
+   },
+   {
+    "id": "peer-doc-f04c0b742672e5eed512",
+    "sourceId": "source-11",
+    "unit": "document",
+    "text": "No pastoral region is truly idyllic, but the Gamma region in the country of Alpha used to come very close. Most people in this largely rural region worked in farming and related trades. They had access to healthcare through government-operated clinics and to education through government-operated schools. Life was simple but good.\nThen the conflict arrived. The Northern Revolutionary Front (NRF), which had been operating in the forested regions north of Gamma, decided to expand its territory into Gamma. It ran a targeted campaign of intimidation, ambushes, and ways of winning influence over community leaders. It also targeted anyone representing the government. Clinics and schools shut down because the staff felt unsafe. The national Alpha Armed Forces (AAF) came in to suppress the NRF expansion, but they could not counter the NRF's guerilla tactics. So instead they declared that all citizens must come to Gamma Town for their own safety. Communities that did not move are treated with deep suspicion.\nToday Gamma Town is an over-crowded city where the AAF keeps tight control over who goes in and out. The AAF has set up checkpoints along key roads, where those who have stayed are again treated with deep suspicion and are sometimes even detained or tortured. Those checkpoints and AAF movements are also flashpoints for violence with the NRF. Meanwhile the NRF continues its campaign. Anyone suspected of being on the side of the AAF may be tortured or killed, their property burned down, and their relatives targeted.\nAgainst the backdrop of this conflict, a measles outbreak is fast becoming an epidemic throughout Gamma. Fortunately, there is an INGO in Gamma Town that can provide vaccines. Unfortunately, the NRF recently blew up a medical van that was under AAF escort, which raises security concerns not only for the AAF but also for the INGO.\nThe parties: An ultimate solution relies on multiple parties, but in this negotiation you will focus on just two: a community leader of a village that did not relocate to Gamma Town, and a representative of the AAF. Taking a partial cue from Simulation 4 and power imbalance: Representatives of the AAF, you have full control over who goes in and out of Gamma Town. There will be no vaccination in the countryside without your consent and cooperation.",
+    "condition": "reworded",
+    "level": "light",
+    "outcome": "unscored",
+    "frame": "Document rewording · register · light",
+    "method": "peer-semantic-doc-v1",
+    "validation": "{\"accepted\": true, \"cos\": 0.9991280436515808, \"d_emb\": 0.0008719563484191895, \"hard_facts_ok\": true, \"level\": \"light\", \"model\": \"us.anthropic.claude-sonnet-5-5\", \"nli_bwd\": 0.9861384034156799, \"nli_fwd\": 0.9884217381477356, \"nli_threshold\": 0.5, \"operator\": \"register\", \"prompt_hash\": \"f453095006b93990\", \"reject_reason\": null}"
+   },
+   {
+    "id": "peer-doc-616f771b45c71a19e866",
+    "sourceId": "source-11",
+    "unit": "document",
+    "text": "No pastoral region is truly idyllic, but the Gamma region in the country of Alpha used to come pretty close. Most people in this largely rural region worked in farming and related trades. They could get healthcare through government-operated clinics and education through government-operated schools. Life was simple but good.\nThen the conflict arrived. The Northern Revolutionary Front (NRF), which had been operating in the forested regions north of Gamma, decided to expand its territory into Gamma. It ran a targeted campaign of intimidation, ambushes, and efforts to win influence over community leaders. It also targeted anyone representing the government. Clinics and schools shut down because the staff felt unsafe. The national Alpha Armed Forces (AAF) came in to suppress the NRF's expansion, but could not counter the NRF's guerilla tactics. So instead they declared that all citizens must come to Gamma Town for their own safety. Communities that did not move are treated with deep suspicion.\nToday Gamma Town is an over-crowded city where the AAF tightly controls who goes in and out. The AAF has set up checkpoints along key roads, where those who have stayed are again treated with deep suspicion and are sometimes even detained or tortured. Those checkpoints and AAF movements are also flashpoints for violence with the NRF. Meanwhile, the NRF continues its campaign. Anyone suspected of being on the side of the AAF may be tortured or killed, have their property burned down, and have their relatives targeted.\nAgainst the backdrop of this conflict, a measles outbreak is fast becoming an epidemic throughout Gamma. Fortunately, there is an INGO in Gamma Town that can provide vaccines. Unfortunately, the NRF recently blew up a medical van that was under AAF escort, raising security concerns not only for the AAF but also for the INGO.\nThe parties: While an ultimate solution relies on multiple parties, in this negotiation you will focus on just two: a community leader of a village that did not relocate to Gamma Town and a representative from the AAF. Taking a partial cue from Simulation 4 and power imbalance: Representatives from the AAF, you have full control over who goes in and out of Gamma Town. There will be no vaccination in the countryside without your consent and cooperation.",
+    "condition": "reworded",
+    "level": "light",
+    "outcome": "unscored",
+    "frame": "Document rewording · register · light",
+    "method": "peer-semantic-doc-v1",
+    "validation": "{\"accepted\": true, \"cos\": 0.9989006519317627, \"d_emb\": 0.0010993480682373047, \"hard_facts_ok\": true, \"level\": \"light\", \"model\": \"us.anthropic.claude-sonnet-5-5\", \"nli_bwd\": 0.9837337136268616, \"nli_fwd\": 0.9884217381477356, \"nli_threshold\": 0.5, \"operator\": \"register\", \"prompt_hash\": \"685ec90d0cd18142\", \"reject_reason\": null}"
+   },
+   {
+    "id": "peer-doc-655cdbdfb3636a0d066c",
+    "sourceId": "source-11",
+    "unit": "document",
+    "text": "No pastoral region is ever truly idyllic, yet the Gamma region in the country of Alpha once came very close. Most people living in this largely rural region worked in farming and related trades. They could get healthcare through government-operated clinics and education through government-operated schools. Life was simple but good.\nThen the conflict began. The Northern Revolutionary Front (NRF), which had been active in the forested regions north of Gamma, chose to extend its territory into Gamma. It carried out a targeted campaign of intimidation, ambushes, and methods of gaining influence over community leaders. It also targeted anyone who represented the government. Clinics and schools were closed because the staff felt unsafe. The national Alpha Armed Forces (AAF) were deployed to suppress the NRF's expansion, but they were unable to counter the NRF's guerilla tactics. They therefore declared that all citizens must relocate to Gamma Town for their own safety. Communities that did not move are regarded with deep suspicion.\nAt present, Gamma Town is an over-crowded city in which the AAF tightly controls who enters and leaves. The AAF has established checkpoints along key roads, where those who stayed behind are again regarded with deep suspicion and are sometimes even detained or tortured. These checkpoints and AAF movements are also flashpoints for violence with the NRF. Meanwhile, the NRF continues its campaign. Anyone suspected of siding with the AAF may be tortured or killed, have their property burned down, and have their relatives targeted.\nAgainst the backdrop of this conflict, a measles outbreak is rapidly becoming an epidemic across Gamma. Fortunately, an INGO in Gamma Town is able to provide vaccines. Unfortunately, the NRF recently blew up a medical van that was under AAF escort, which raises security concerns for the AAF and also for the INGO.\nThe parties: Although a final solution depends on multiple parties, in this negotiation you will concentrate on only two: a community leader from a village that did not relocate to Gamma Town, and a representative of the AAF. Taking a partial cue from Simulation 4 and power imbalance: AAF representatives, you have full control over who enters and leaves Gamma Town. No vaccination will take place in the countryside without your consent and cooperation.",
+    "condition": "reworded",
+    "level": "moderate",
+    "outcome": "unscored",
+    "frame": "Document rewording · register · moderate",
+    "method": "peer-semantic-doc-v1",
+    "validation": "{\"accepted\": true, \"cos\": 0.99685138463974, \"d_emb\": 0.0031486153602600098, \"hard_facts_ok\": true, \"level\": \"moderate\", \"model\": \"us.anthropic.claude-sonnet-5-5\", \"nli_bwd\": 0.9902523756027222, \"nli_fwd\": 0.9935224652290344, \"nli_threshold\": 0.5, \"operator\": \"register\", \"prompt_hash\": \"56bb46ac3a08f6a0\", \"reject_reason\": null}"
+   },
+   {
+    "id": "peer-doc-a099c5f065c2f659dff6",
+    "sourceId": "source-11",
+    "unit": "document",
+    "text": "Nowhere in the countryside is perfectly idyllic, but the Gamma region in the country of Alpha used to come pretty darn close. Most people in this largely rural region worked in farming and related trades. They could get healthcare through government-operated clinics and education through government-operated schools. Life was simple but good.\nThen the conflict arrived. The Northern Revolutionary Front (NRF), which had been operating in the forested regions north of Gamma, decided to push its territory into Gamma. It ran a targeted campaign of intimidation, ambushes, and ways of winning influence over community leaders. It also went after anyone representing the government. Clinics and schools shut down because the staff felt unsafe. The national Alpha Armed Forces (AAF) came in to suppress the NRF expansion, but they couldn't counter the NRF's guerilla tactics. So instead they declared that all citizens must come to Gamma Town for their own safety. Communities that didn't move are treated with deep suspicion.\nToday Gamma Town is an over-crowded city where the AAF keeps tight control over who goes in and out. The AAF has set up checkpoints along key roads, where those who stayed behind are again treated with deep suspicion, and are sometimes even detained or tortured. Those checkpoints and AAF movements are also flashpoints for violence with the NRF. Meanwhile the NRF keeps up its campaign. Anyone suspected of being on the side of the AAF may be tortured or killed, have their property burned down, and have their relatives targeted.\nAgainst the backdrop of this conflict, a measles outbreak is fast turning into an epidemic across Gamma. Luckily, there is an INGO in Gamma Town that can provide vaccines. Unluckily, the NRF recently blew up a medical van that was under AAF escort, which raises security concerns not just for the AAF but for the INGO too.\nThe parties: An ultimate solution depends on multiple parties, but in this negotiation you'll focus on just two: a community leader from a village that did not relocate to Gamma Town, and a representative from the AAF. Taking a partial cue from Simulation 4 and power imbalance: if you're representing the AAF, you have full control over who goes in and out of Gamma Town. There will be no vaccination in the countryside without your consent and cooperation.",
+    "condition": "reworded",
+    "level": "moderate",
+    "outcome": "unscored",
+    "frame": "Document rewording · register · moderate",
+    "method": "peer-semantic-doc-v1",
+    "validation": "{\"accepted\": true, \"cos\": 0.9976906776428223, \"d_emb\": 0.0023093223571777344, \"hard_facts_ok\": true, \"level\": \"moderate\", \"model\": \"us.anthropic.claude-sonnet-5-5\", \"nli_bwd\": 0.9868975877761841, \"nli_fwd\": 0.9884217381477356, \"nli_threshold\": 0.5, \"operator\": \"register\", \"prompt_hash\": \"fd10ecc2128ab927\", \"reject_reason\": null}"
+   },
+   {
+    "id": "peer-doc-57d8f93de42c667c7ba2",
+    "sourceId": "source-11",
+    "unit": "document",
+    "text": "Okay, so no countryside area is ever perfect, but Gamma, a region in the country of Alpha, was honestly pretty close. Most folks out there were farmers or worked in jobs tied to farming. They could get healthcare at government-run clinics and send their kids to government-run schools. Life was simple, but it was good.\nThen the fighting started. The Northern Revolutionary Front (NRF), which had been based in the forested areas north of Gamma, decided to push into Gamma and take over more ground. They went after people on purpose by scaring them, ambushing them, and finding ways to win over community leaders. They also went after anyone who stood for the government. Clinics and schools closed because the staff didn't feel safe. The national Alpha Armed Forces (AAF) showed up to stop the NRF from spreading, but they couldn't deal with the NRF's guerilla tactics. So instead they announced that every citizen had to move to Gamma Town for their own safety. Any community that didn't move gets treated with deep suspicion.\nThese days Gamma Town is a packed, overcrowded city, and the AAF keeps a tight grip on who comes and goes. The AAF has put checkpoints on the main roads, and the people who stayed behind get treated with deep suspicion there too, and sometimes they're even detained or tortured. Those checkpoints and the AAF's movements are also spots where violence with the NRF flares up. Meanwhile the NRF keeps up its campaign. Anyone suspected of siding with the AAF might be tortured or killed, have their property burned down, and see their relatives targeted.\nWith all this going on, a measles outbreak is quickly turning into an epidemic across Gamma. The good news is that there's an INGO in Gamma Town that can supply vaccines. The bad news is that the NRF recently blew up a medical van that was being escorted by the AAF, which raises security worries not just for the AAF but for the INGO too.\nThe parties: A lasting solution depends on several parties, but in this negotiation you'll just focus on two: a community leader from a village that didn't move to Gamma Town, and a representative from the AAF. Borrowing partly from Simulation 4 and the power imbalance idea: if you're an AAF representative, you fully control who goes in and out of Gamma Town. Nobody gets vaccinated in the countryside unless you agree and cooperate.",
+    "condition": "reworded",
+    "level": "heavy",
+    "outcome": "rejected",
+    "frame": "Document rewording · register · heavy",
+    "method": "peer-semantic-doc-v1",
+    "validation": "{\"accepted\": false, \"cos\": 0.9908554553985596, \"d_emb\": 0.00914454460144043, \"hard_facts_ok\": true, \"level\": \"heavy\", \"model\": \"us.anthropic.claude-sonnet-5-5\", \"nli_bwd\": 0.2767496109008789, \"nli_fwd\": 0.9933928847312927, \"nli_threshold\": 0.5, \"operator\": \"register\", \"prompt_hash\": \"fa0e211aeb5d6b6a\", \"reject_reason\": \"nli_bwd\"}"
+   },
+   {
+    "id": "peer-doc-b855bb21162192cd5d41",
+    "sourceId": "source-11",
+    "unit": "document",
+    "text": "Let's be honest: no countryside area is perfect, but Gamma, a region in the country of Alpha, came pretty darn close once. Nearly everyone living in this mostly rural area worked in farming or trades tied to it. They could get healthcare at government-run clinics and send kids to government-run schools. Life was simple, but it was good.\nThen the fighting started. The Northern Revolutionary Front (NRF), which had been active in the forested areas north of Gamma, decided to push its territory into Gamma. It ran a deliberate campaign of intimidation, ambushes, and ways of winning influence over community leaders. It also went after anyone who represented the government. Clinics and schools closed because staff didn't feel safe. The national Alpha Armed Forces (AAF) moved in to stop the NRF from spreading, but couldn't counter NRF's guerilla tactics. So instead they ordered all citizens to come to Gamma Town for their own safety. Communities that didn't move are viewed with deep suspicion.\nNowadays Gamma Town is a packed, over-crowded city where the AAF keeps a tight grip on who comes and goes. The AAF has put checkpoints along key roads, and people who stayed behind are again viewed with deep suspicion, and are sometimes even detained or tortured. Those checkpoints and AAF movements are also flashpoints for violence with the NRF. Meanwhile the NRF keeps up its campaign. Anyone suspected of siding with the AAF may be tortured or killed, have their property burned down, and see their relatives targeted.\nWith all this going on, a measles outbreak is quickly turning into an epidemic across Gamma. Luckily, there's an INGO in Gamma Town that can supply vaccines. Sadly, the NRF recently blew up a medical van that was being escorted by the AAF, which raises security worries not just for the AAF but for the INGO too.\nThe parties: A lasting solution depends on several parties, but in this negotiation you'll focus on just two: a community leader from a village that did not relocate to Gamma Town, and a representative of the AAF. Taking a partial cue from Simulation 4 and power imbalance: AAF representatives, you fully control who goes in and out of Gamma Town. No vaccination will happen in the countryside without your consent and cooperation.",
+    "condition": "reworded",
+    "level": "heavy",
+    "outcome": "unscored",
+    "frame": "Document rewording · register · heavy",
+    "method": "peer-semantic-doc-v1",
+    "validation": "{\"accepted\": true, \"cos\": 0.9944613575935364, \"d_emb\": 0.005538642406463623, \"hard_facts_ok\": true, \"level\": \"heavy\", \"model\": \"us.anthropic.claude-sonnet-5-5\", \"nli_bwd\": 0.9884217381477356, \"nli_fwd\": 0.9884217381477356, \"nli_threshold\": 0.5, \"operator\": \"register\", \"prompt_hash\": \"b0a606bcb5630672\", \"reject_reason\": null}"
+   },
+   {
+    "id": "peer-doc-bd6677c17d8a91021e96",
+    "sourceId": "source-00",
+    "unit": "document",
+    "text": "THE ALPHA NATIONAL HERALD — Regional News — 9 September 2023\nRebel Movement Spreads Quietly from Forest Belt into Rural Gamma\nBy Ms. C, Northern Correspondent\nGAMMA REGION — The Northern Revolutionary Front (NRF), which has long been confined to the forest belt in the north of Alpha, is steadily expanding its reach into the farming villages of the Gamma region, according to residents and local officials.\nIn contrast to earlier clashes in the forests, the NRF's advance into Gamma has been almost invisible. There are no rebel checkpoints and no flags. Instead, residents describe night visits to village elders, warnings passed along through markets, and a series of ambushes on the roads linking villages to Gamma Town.\n\"Nobody announces anything,\" said Mr. D, a maize farmer whose village lies a half-day's walk from town. \"One day the teacher does not come back. Then the nurse leaves. Then you understand.\"\nOfficials confirm that at least eleven rural clinics and fourteen primary schools have closed in the past six months after staff received threats or simply stopped reporting for work. Several local administrators have moved to Gamma Town.\nCommunity leaders seem to be under particular pressure. Several declined to speak to this newspaper, citing concern for their families.\nA spokesperson for the Alpha Armed Forces (AAF) said the situation was \"under control\" and that reinforcements were being sent to the region. Residents interviewed were less sure. \"The army comes in the day,\" said Mr. D. \"The others come at night.\"",
+    "condition": "reworded",
+    "level": "light",
+    "outcome": "stable",
+    "frame": "Document rewording · paraphrase_doc · light",
+    "method": "peer-semantic-doc-v1",
+    "validation": "{\"accepted\": true, \"cos\": 0.9982415437698364, \"d_emb\": 0.0017584562301635742, \"hard_facts_ok\": true, \"level\": \"light\", \"model\": \"us.anthropic.claude-sonnet-5-5\", \"nli_bwd\": 0.9382317662239075, \"nli_fwd\": 0.9497963190078735, \"nli_threshold\": 0.5, \"operator\": \"paraphrase_doc\", \"prompt_hash\": \"a291e8edde1020ba\", \"reject_reason\": null}",
+    "comparisonCompleted": true,
+    "gameUnchanged": true,
+    "planUnchanged": true,
+    "facts": {
+     "baseline": 9,
+     "reextracted": 10,
+     "matched": 9
+    },
+    "baselineNextMove": "No improving offer under these assumptions.",
+    "nextMove": "No improving offer under these assumptions.",
+    "effect": "Both readings were extracted by the same source-intake model, then compared with the teammate heuristic game builder and solver; facts are matched by quote overlap, then embedding similarity. Compare reworded outcomes with the same-text controls. Not a certification of semantic equivalence or human behavior."
+   },
+   {
+    "id": "peer-doc-8d314376bee62fbdde4f",
+    "sourceId": "source-00",
+    "unit": "document",
+    "text": "THE ALPHA NATIONAL HERALD — Regional News — 9 September 2023\nRebel Movement Quietly Expands from Forest Belt into Rural Gamma\nBy Ms. C, Northern Correspondent\nGAMMA REGION — The Northern Revolutionary Front (NRF), which has long been restricted to the forest belt in northern Alpha, is steadily widening its reach into the farming villages of the Gamma region, according to residents and local officials.\nIn contrast to earlier clashes in the forests, the NRF's push into Gamma has been nearly invisible. There are no rebel checkpoints and no flags. Instead, residents describe nighttime visits to village elders, warnings passed along through markets, and a series of ambushes on the roads connecting villages to Gamma Town.\n\"Nobody announces anything,\" said Mr. D, a maize farmer whose village is a half-day's walk from town. \"One day the teacher does not come back. Then the nurse leaves. Then you understand.\"\nOfficials confirm that at least eleven rural clinics and fourteen primary schools have shut down over the past six months after staff were threatened or simply stopped turning up for work. Several local administrators have moved to Gamma Town.\nCommunity leaders seem to be under particular pressure. Several declined to speak to this newspaper, citing worry for their families.\nA spokesperson for the Alpha Armed Forces (AAF) said the situation was \"under control\" and that reinforcements were being sent to the region. Residents who were interviewed were less sure. \"The army comes in the day,\" said Mr. D. \"The others come at night.\"",
+    "condition": "reworded",
+    "level": "light",
+    "outcome": "unscored",
+    "frame": "Document rewording · paraphrase_doc · light",
+    "method": "peer-semantic-doc-v1",
+    "validation": "{\"accepted\": true, \"cos\": 0.9976918697357178, \"d_emb\": 0.0023081302642822266, \"hard_facts_ok\": true, \"level\": \"light\", \"model\": \"us.anthropic.claude-sonnet-5-5\", \"nli_bwd\": 0.9629009366035461, \"nli_fwd\": 0.9620131850242615, \"nli_threshold\": 0.5, \"operator\": \"paraphrase_doc\", \"prompt_hash\": \"5f0b56d9652f84e9\", \"reject_reason\": null}"
+   },
+   {
+    "id": "peer-doc-9a87e61b74cb42baee1b",
+    "sourceId": "source-00",
+    "unit": "document",
+    "text": "THE ALPHA NATIONAL HERALD — Regional News — 9 September 2023\nRebel Movement Creeps Quietly out of Forest Belt and into Rural Gamma\nBy Ms. C, Northern Correspondent\nGAMMA REGION — Residents and local officials say the Northern Revolutionary Front (NRF), which for a long time stayed within the forest belt in northern Alpha, is gradually widening its presence into the farming villages of the Gamma region.\nIn contrast to earlier fighting in the forests, the NRF's move into Gamma has been nearly invisible. No rebel checkpoints have appeared and no flags are flown. Residents instead tell of nighttime visits to village elders, warnings circulated through markets, and a string of ambushes on the roads connecting villages to Gamma Town.\n\"Nobody announces anything,\" said Mr. D, a maize farmer whose village is a half-day's walk from town. \"One day the teacher does not come back. Then the nurse leaves. Then you understand.\"\nOfficials confirm that at least eleven rural clinics and fourteen primary schools have shut down over the last six months, after staff were threatened or just stopped turning up for work. Several local administrators have moved to Gamma Town.\nCommunity leaders seem to be under especially heavy pressure. Several refused to talk to this newspaper, saying they feared for their families.\nA spokesperson for the Alpha Armed Forces (AAF) described the situation as \"under control\" and said reinforcements were being sent to the region. The residents interviewed were less sure. \"The army comes in the day,\" said Mr. D. \"The others come at night.\"",
+    "condition": "reworded",
+    "level": "moderate",
+    "outcome": "stable",
+    "frame": "Document rewording · paraphrase_doc · moderate",
+    "method": "peer-semantic-doc-v1",
+    "validation": "{\"accepted\": true, \"cos\": 0.996401846408844, \"d_emb\": 0.003598153591156006, \"hard_facts_ok\": true, \"level\": \"moderate\", \"model\": \"us.anthropic.claude-sonnet-5-5\", \"nli_bwd\": 0.96586012840271, \"nli_fwd\": 0.9620131850242615, \"nli_threshold\": 0.5, \"operator\": \"paraphrase_doc\", \"prompt_hash\": \"b7e69ecc2f969ec7\", \"reject_reason\": null}",
+    "comparisonCompleted": true,
+    "gameUnchanged": true,
+    "planUnchanged": true,
+    "facts": {
+     "baseline": 9,
+     "reextracted": 8,
+     "matched": 8
+    },
+    "baselineNextMove": "No improving offer under these assumptions.",
+    "nextMove": "No improving offer under these assumptions.",
+    "effect": "Both readings were extracted by the same source-intake model, then compared with the teammate heuristic game builder and solver; facts are matched by quote overlap, then embedding similarity. Compare reworded outcomes with the same-text controls. Not a certification of semantic equivalence or human behavior."
+   },
+   {
+    "id": "peer-doc-6bbdc4fc55c2806aabdd",
+    "sourceId": "source-00",
+    "unit": "document",
+    "text": "THE ALPHA NATIONAL HERALD — Regional News — 9 September 2023\nRebel Movement Quietly Moves from Forest Belt into Rural Gamma\nBy Ms. C, Northern Correspondent\nGAMMA REGION — Residents and local officials say the Northern Revolutionary Front (NRF), which has long been restricted to the forest belt in northern Alpha, is gradually widening its presence into the agricultural villages of the Gamma region.\nIn contrast to the earlier fighting in the forests, the NRF's move into Gamma has been nearly unseen. There are no rebel checkpoints and no flags. Residents instead report nighttime visits to village elders, warnings spread through markets, and a string of ambushes on the roads connecting villages with Gamma Town.\n\"Nobody announces anything,\" said Mr. D, a maize farmer whose village is half a day's walk from town. \"One day the teacher does not come back. Then the nurse leaves. Then you understand.\"\nOfficials confirm that in the last six months at least eleven rural clinics and fourteen primary schools have shut down, after staff were threatened or simply stopped turning up for work. Several local administrators have moved to Gamma Town.\nCommunity leaders seem to be under especially heavy pressure. Several refused to talk to this newspaper, saying they feared for their families.\nA spokesperson for the Alpha Armed Forces (AAF) described the situation as \"under control\" and said reinforcements were being sent to the region. The residents interviewed were less sure. \"The army comes in the day,\" said Mr. D. \"The others come at night.\"",
+    "condition": "reworded",
+    "level": "moderate",
+    "outcome": "unscored",
+    "frame": "Document rewording · paraphrase_doc · moderate",
+    "method": "peer-semantic-doc-v1",
+    "validation": "{\"accepted\": true, \"cos\": 0.9965994954109192, \"d_emb\": 0.0034005045890808105, \"hard_facts_ok\": true, \"level\": \"moderate\", \"model\": \"us.anthropic.claude-sonnet-5-5\", \"nli_bwd\": 0.9620023965835571, \"nli_fwd\": 0.9620131850242615, \"nli_threshold\": 0.5, \"operator\": \"paraphrase_doc\", \"prompt_hash\": \"aa4c17917dc3d844\", \"reject_reason\": null}"
+   },
+   {
+    "id": "peer-doc-031bb6351583937cdc46",
+    "sourceId": "source-00",
+    "unit": "document",
+    "text": "THE ALPHA NATIONAL HERALD — Regional News — 9 September 2023\nInsurgents Quietly Push Out of the Forest Belt and into Rural Gamma\nBy Ms. C, Northern Correspondent\nGAMMA REGION — Residents and local officials say the Northern Revolutionary Front (NRF), which for a long time stayed within the forest belt in Alpha's north, is gradually widening its presence into the agricultural villages of the Gamma region.\nIn contrast with the earlier fighting in the forests, the NRF's move into Gamma has been nearly unseen. No rebel checkpoints have been set up and no flags are flying. What residents describe instead are nighttime calls on village elders, warnings circulated through the markets, and a string of ambushes on the roads that connect the villages to Gamma Town.\n\"Nobody announces anything,\" said Mr. D, a maize farmer whose village is half a day's walk from town. \"One day the teacher does not come back. Then the nurse leaves. Then you understand.\"\nOfficials confirm that in the last six months at least eleven rural clinics and fourteen primary schools have shut, after staff were threatened or just stopped turning up for work. Several local administrators have moved to Gamma Town.\nCommunity leaders seem to be under especially heavy pressure. Several refused to talk to this newspaper, saying they feared for their families.\nA spokesperson for the Alpha Armed Forces (AAF) described the situation as \"under control\" and said reinforcements were being sent to the region. The residents interviewed were less confident. \"The army comes in the day,\" said Mr. D. \"The others come at night.\"",
+    "condition": "reworded",
+    "level": "heavy",
+    "outcome": "stable",
+    "frame": "Document rewording · paraphrase_doc · heavy",
+    "method": "peer-semantic-doc-v1",
+    "validation": "{\"accepted\": true, \"cos\": 0.9953426718711853, \"d_emb\": 0.004657328128814697, \"hard_facts_ok\": true, \"level\": \"heavy\", \"model\": \"us.anthropic.claude-sonnet-5-5\", \"nli_bwd\": 0.9637091159820557, \"nli_fwd\": 0.9620131850242615, \"nli_threshold\": 0.5, \"operator\": \"paraphrase_doc\", \"prompt_hash\": \"54ff47692ec5b370\", \"reject_reason\": null}",
+    "comparisonCompleted": true,
+    "gameUnchanged": true,
+    "planUnchanged": true,
+    "facts": {
+     "baseline": 9,
+     "reextracted": 9,
+     "matched": 9
+    },
+    "baselineNextMove": "No improving offer under these assumptions.",
+    "nextMove": "No improving offer under these assumptions.",
+    "effect": "Both readings were extracted by the same source-intake model, then compared with the teammate heuristic game builder and solver; facts are matched by quote overlap, then embedding similarity. Compare reworded outcomes with the same-text controls. Not a certification of semantic equivalence or human behavior."
+   },
+   {
+    "id": "peer-doc-8ef9f8c75f5684fa90f5",
+    "sourceId": "source-00",
+    "unit": "document",
+    "text": "THE ALPHA NATIONAL HERALD — Regional News — 9 September 2023\nInsurgents Quietly Push Out of the Forest Belt and Into Rural Gamma\nBy Ms. C, Northern Correspondent\nGAMMA REGION — Residents and local officials say the Northern Revolutionary Front (NRF), which for a long time stayed within the forest belt in northern Alpha, is gradually widening its presence into the agricultural villages of the Gamma region.\nIn contrast to the earlier fighting in the forests, the NRF's move into Gamma has been nearly invisible. No rebel checkpoints or flags can be seen. What residents describe instead are nighttime calls on village elders, warnings spread by word of mouth through markets, and a string of ambushes on the roads connecting villages with Gamma Town.\n\"Nobody announces anything,\" said Mr. D, a maize farmer whose village is half a day's walk from town. \"One day the teacher doesn't come back. Then the nurse leaves. Then you understand.\"\nOfficials confirm that over the last six months at least eleven rural clinics and fourteen primary schools have shut down, either because staff were threatened or because they simply stopped turning up to work. A number of local administrators have moved to Gamma Town.\nCommunity leaders seem to be under especially heavy pressure. Several refused to talk to this newspaper, saying they feared for their families.\nA spokesperson for the Alpha Armed Forces (AAF) stated that the situation was \"under control\" and that reinforcements were being sent to the region. The residents interviewed were less sure. \"The army comes in the day,\" said Mr. D. \"The others come at night.\"",
+    "condition": "reworded",
+    "level": "heavy",
+    "outcome": "unscored",
+    "frame": "Document rewording · paraphrase_doc · heavy",
+    "method": "peer-semantic-doc-v1",
+    "validation": "{\"accepted\": true, \"cos\": 0.9949976801872253, \"d_emb\": 0.005002319812774658, \"hard_facts_ok\": true, \"level\": \"heavy\", \"model\": \"us.anthropic.claude-sonnet-5-5\", \"nli_bwd\": 0.9640879034996033, \"nli_fwd\": 0.9620131850242615, \"nli_threshold\": 0.5, \"operator\": \"paraphrase_doc\", \"prompt_hash\": \"07e9c183bf59b932\", \"reject_reason\": null}"
+   },
+   {
+    "id": "peer-doc-ef0941431a3798f68e04",
+    "sourceId": "source-00",
+    "unit": "document",
+    "text": "THE ALPHA NATIONAL HERALD — Regional News — 9 September 2023\nRebel Movement Spreads Quietly from Forest Belt into Rural Gamma\nBy Ms. C, Northern Correspondent\nGAMMA REGION — The Northern Revolutionary Front (NRF), which has long been stuck in the forest belt in the north of Alpha, is steadily pushing into the farming villages of the Gamma region, according to residents and local officials.\nNot like the earlier clashes in the forests, the NRF's move into Gamma has been almost invisible. There are no rebel checkpoints and no flags. What residents talk about instead are night visits to village elders, warnings passed along through markets, and a string of ambushes on the roads linking villages to Gamma Town.\n\"Nobody announces anything,\" said Mr. D, a maize farmer whose village is a half-day's walk from town. \"One day the teacher does not come back. Then the nurse leaves. Then you understand.\"\nOfficials confirm that at least eleven rural clinics and fourteen primary schools have shut down in the past six months after staff got threats or just stopped turning up for work. Several local administrators have moved to Gamma Town.\nCommunity leaders seem to be under particular pressure. Several would not talk to this newspaper, saying they were worried about their families.\nA spokesperson for the Alpha Armed Forces (AAF) said the situation was \"under control\" and that reinforcements were being sent to the region. The residents interviewed were less sure. \"The army comes in the day,\" said Mr. D. \"The others come at night.\"",
+    "condition": "reworded",
+    "level": "light",
+    "outcome": "unscored",
+    "frame": "Document rewording · register · light",
+    "method": "peer-semantic-doc-v1",
+    "validation": "{\"accepted\": true, \"cos\": 0.9971235990524292, \"d_emb\": 0.0028764009475708008, \"hard_facts_ok\": true, \"level\": \"light\", \"model\": \"us.anthropic.claude-sonnet-5-5\", \"nli_bwd\": 0.9620131850242615, \"nli_fwd\": 0.9620131850242615, \"nli_threshold\": 0.5, \"operator\": \"register\", \"prompt_hash\": \"d96b030caaf9926d\", \"reject_reason\": null}"
+   },
+   {
+    "id": "peer-doc-2da5dfa899f74c096710",
+    "sourceId": "source-00",
+    "unit": "document",
+    "text": "THE ALPHA NATIONAL HERALD — Regional News — 9 September 2023\nRebel Movement Quietly Spreads from Forest Belt into Rural Gamma\nBy Ms. C, Northern Correspondent\nGAMMA REGION — Residents and local officials say the Northern Revolutionary Front (NRF), which has long been stuck in the forest belt in the north of Alpha, is steadily pushing into the farming villages of the Gamma region.\nUnlike the earlier clashes in the forests, the NRF's move into Gamma has been almost unseen. There are no rebel checkpoints and no flags. Instead, residents talk about night visits to village elders, warnings passed along through markets, and a string of ambushes on the roads connecting villages to Gamma Town.\n\"Nobody announces anything,\" said Mr. D, a maize farmer whose village is a half-day's walk from town. \"One day the teacher does not come back. Then the nurse leaves. Then you understand.\"\nOfficials confirm that at least eleven rural clinics and fourteen primary schools have shut down over the past six months, after staff were threatened or just stopped turning up for work. Several local administrators have moved to Gamma Town.\nCommunity leaders seem to be under particular pressure. Several declined to speak to this newspaper, saying they feared for their families.\nA spokesperson for the Alpha Armed Forces (AAF) said the situation was \"under control\" and that reinforcements were being sent to the region. The residents interviewed were less sure. \"The army comes in the day,\" said Mr. D. \"The others come at night.\"",
+    "condition": "reworded",
+    "level": "light",
+    "outcome": "rejected",
+    "frame": "Document rewording · register · light",
+    "method": "peer-semantic-doc-v1",
+    "validation": "{\"accepted\": false, \"cos\": 0.9972540140151978, \"d_emb\": 0.002745985984802246, \"hard_facts_ok\": true, \"level\": \"light\", \"model\": \"us.anthropic.claude-sonnet-5-5\", \"nli_bwd\": 0.9662702083587646, \"nli_fwd\": 0.03490401804447174, \"nli_threshold\": 0.5, \"operator\": \"register\", \"prompt_hash\": \"1ec29751070ed577\", \"reject_reason\": \"nli_fwd\"}"
+   },
+   {
+    "id": "peer-doc-c3743c7e47e03f41ea55",
+    "sourceId": "source-00",
+    "unit": "document",
+    "text": "THE ALPHA NATIONAL HERALD — Regional News — 9 September 2023\nRebels Are Quietly Creeping Out of the Forest Belt and Into Rural Gamma\nBy Ms. C, Northern Correspondent\nGAMMA REGION — The Northern Revolutionary Front (NRF) has been stuck in the forest belt in the north of Alpha for a long time, but residents and local officials say it's now steadily pushing into the farming villages of the Gamma region.\nIt's not like the earlier fighting in the forests. The NRF's move into Gamma has been almost invisible. You won't find rebel checkpoints or flags. What residents do talk about is night visits to village elders, warnings getting passed around the markets, and a string of ambushes on the roads between the villages and Gamma Town.\n\"Nobody announces anything,\" said Mr. D, a maize farmer whose village is a half-day's walk from town. \"One day the teacher doesn't come back. Then the nurse leaves. Then you get it.\"\nOfficials say at least eleven rural clinics and fourteen primary schools have shut down over the past six months, either because staff got threats or because they just stopped turning up for work. Several local administrators have moved to Gamma Town.\nCommunity leaders seem to be feeling the pressure most. Several wouldn't talk to this newspaper, saying they were worried about their families.\nA spokesperson for the Alpha Armed Forces (AAF) said the situation was \"under control\" and that reinforcements were being sent to the region. The residents we spoke to weren't so sure. \"The army comes in the day,\" said Mr. D. \"The others come at night.\"",
+    "condition": "reworded",
+    "level": "moderate",
+    "outcome": "unscored",
+    "frame": "Document rewording · register · moderate",
+    "method": "peer-semantic-doc-v1",
+    "validation": "{\"accepted\": true, \"cos\": 0.9919091463088989, \"d_emb\": 0.008090853691101074, \"hard_facts_ok\": true, \"level\": \"moderate\", \"model\": \"us.anthropic.claude-sonnet-5-5\", \"nli_bwd\": 0.960482120513916, \"nli_fwd\": 0.9620131850242615, \"nli_threshold\": 0.5, \"operator\": \"register\", \"prompt_hash\": \"250cc3fa79b8ff02\", \"reject_reason\": null}"
+   },
+   {
+    "id": "peer-doc-b62c055d7a4785c99591",
+    "sourceId": "source-00",
+    "unit": "document",
+    "text": "THE ALPHA NATIONAL HERALD — Regional News — 9 September 2023\nRebel Movement Creeps Quietly from the Forest Belt into Rural Gamma\nBy Ms. C, Northern Correspondent\nGAMMA REGION — Residents and local officials say the Northern Revolutionary Front (NRF), which has long stayed in the forest belt in the north of Alpha, is steadily pushing into the farming villages of the Gamma region.\nNot like the earlier fighting in the forests, the NRF's move into Gamma has been nearly invisible. There are no rebel checkpoints and no flags. What residents talk about instead are night visits to village elders, warnings passed around through markets, and a string of ambushes on the roads that connect villages to Gamma Town.\n\"Nobody announces anything,\" said Mr. D, a maize farmer whose village is a half-day's walk from town. \"One day the teacher doesn't come back. Then the nurse leaves. Then you get it.\"\nOfficials confirm that at least eleven rural clinics and fourteen primary schools have shut down over the past six months, after staff got threats or just stopped turning up for work. Several local administrators have moved to Gamma Town.\nCommunity leaders seem to be under particular pressure. Several wouldn't talk to this newspaper, saying they were worried about their families.\nA spokesperson for the Alpha Armed Forces (AAF) said the situation was \"under control\" and that reinforcements were being sent to the region. The residents interviewed weren't so sure. \"The army comes in the day,\" said Mr. D. \"The others come at night.\"",
+    "condition": "reworded",
+    "level": "moderate",
+    "outcome": "unscored",
+    "frame": "Document rewording · register · moderate",
+    "method": "peer-semantic-doc-v1",
+    "validation": "{\"accepted\": true, \"cos\": 0.9956639409065247, \"d_emb\": 0.004336059093475342, \"hard_facts_ok\": true, \"level\": \"moderate\", \"model\": \"us.anthropic.claude-sonnet-5-5\", \"nli_bwd\": 0.9576135873794556, \"nli_fwd\": 0.9620131850242615, \"nli_threshold\": 0.5, \"operator\": \"register\", \"prompt_hash\": \"b800d41ea9de817c\", \"reject_reason\": null}"
+   },
+   {
+    "id": "peer-doc-66ff855c0c64a9c07895",
+    "sourceId": "source-00",
+    "unit": "document",
+    "text": "THE ALPHA NATIONAL HERALD — Regional News — 9 September 2023\nRebels Are Creeping Out of the Forest and into Rural Gamma\nBy Ms. C, Northern Correspondent\nGAMMA REGION — The Northern Revolutionary Front (NRF) has been stuck in the forest belt up north in Alpha for a long time, but residents and local officials say it's now steadily pushing into the farming villages of the Gamma region.\nIt's not like the earlier fighting in the forests. In Gamma, the NRF's move in has been almost invisible. No rebel checkpoints, no flags. What people describe instead is visits to village elders at night, warnings passed along through the markets, and a string of ambushes on the roads between the villages and Gamma Town.\n\"Nobody announces anything,\" said Mr. D, a maize farmer whose village is half a day's walk from town. \"One day the teacher doesn't come back. Then the nurse leaves. Then you get it.\"\nOfficials confirm that at least eleven rural clinics and fourteen primary schools have shut down over the past six months, after staff got threats or just stopped turning up for work. Several local administrators have moved to Gamma Town.\nCommunity leaders seem to be under especially heavy pressure. Several wouldn't talk to this newspaper, saying they were worried about their families.\nA spokesperson for the Alpha Armed Forces (AAF) said things were \"under control\" and that reinforcements were being sent to the region. The residents we talked to weren't so sure. \"The army comes in the day,\" said Mr. D. \"The others come at night.\"",
+    "condition": "reworded",
+    "level": "heavy",
+    "outcome": "unscored",
+    "frame": "Document rewording · register · heavy",
+    "method": "peer-semantic-doc-v1",
+    "validation": "{\"accepted\": true, \"cos\": 0.9928978681564331, \"d_emb\": 0.0071021318435668945, \"hard_facts_ok\": true, \"level\": \"heavy\", \"model\": \"us.anthropic.claude-sonnet-5-5\", \"nli_bwd\": 0.954446017742157, \"nli_fwd\": 0.9620131850242615, \"nli_threshold\": 0.5, \"operator\": \"register\", \"prompt_hash\": \"e12466092ea9ef7d\", \"reject_reason\": null}"
+   },
+   {
+    "id": "peer-doc-3d8af66df3b965270bce",
+    "sourceId": "source-00",
+    "unit": "document",
+    "text": "THE ALPHA NATIONAL HERALD — Regional News — 9 September 2023\nRebels Are Creeping Out of the Forest and Into Rural Gamma\nBy Ms. C, Northern Correspondent\nGAMMA REGION — So the Northern Revolutionary Front (NRF), which for ages has stayed stuck in the forest belt up in the north of Alpha, is slowly pushing into the farming villages of the Gamma region, or so residents and local officials say.\nIt's not like the earlier fights in the forests. The NRF's move into Gamma has hardly been noticed at all. There are no rebel checkpoints and no flags. What people describe instead is visits to village elders at night, warnings passed around the markets, and a string of ambushes on the roads that connect the villages to Gamma Town.\n\"Nobody announces anything,\" said Mr. D, a maize farmer whose village is a half-day's walk from town. \"One day the teacher doesn't come back. Then the nurse leaves. Then you get it.\"\nOfficials confirm that at least eleven rural clinics and fourteen primary schools have shut down over the last six months, after staff got threats or just stopped turning up for work. Several local administrators have moved to Gamma Town.\nCommunity leaders seem to be getting hit with especially heavy pressure. Several wouldn't talk to this newspaper because they were worried about their families.\nA spokesperson for the Alpha Armed Forces (AAF) said things were \"under control\" and that reinforcements were being sent to the region. The residents we spoke to weren't so sure. \"The army comes in the day,\" said Mr. D. \"The others come at night.\"",
+    "condition": "reworded",
+    "level": "heavy",
+    "outcome": "unscored",
+    "frame": "Document rewording · register · heavy",
+    "method": "peer-semantic-doc-v1",
+    "validation": "{\"accepted\": true, \"cos\": 0.9925335645675659, \"d_emb\": 0.007466435432434082, \"hard_facts_ok\": true, \"level\": \"heavy\", \"model\": \"us.anthropic.claude-sonnet-5-5\", \"nli_bwd\": 0.953377902507782, \"nli_fwd\": 0.9620131850242615, \"nli_threshold\": 0.5, \"operator\": \"register\", \"prompt_hash\": \"2e23df2b42876b9f\", \"reject_reason\": null}"
+   },
+   {
+    "id": "peer-doc-control-6e01f4812e64a7d26464",
+    "sourceId": "source-11",
+    "unit": "document",
+    "text": "No pastoral region is truly idyllic, but the Gamma region in the country of Alpha used to be pretty darn close. Most people in this largely rural region were involved in farming and related trades. They had access to healthcare via government-operated clinics, education via government-operated schools. Life was simple but good. \nThen came the conflict. The Northern Revolutionary Front (NRF) which had been operating in the forested regions north of Gamma decided to expand their territory into Gamma. They ran a targeted campaign of intimidation, ambushes, and ways of winning influence over community leaders. They also targeted anyone representing the government. Clinics, schools shut down because the staff felt unsafe. The national Alpha Armed Forces (AAF) came in to suppress the NRF expansion, but they could not counter NRF’s guerilla tactics. So instead they declared all citizens must come to Gamma Town for their own safety. Communities that did not move are treated with deep suspicion.\nToday Gamma Town is an over-crowded city where the AAF has tight control over who goes in and out. The AAF has checkpoints set up along key roads where those who have stayed are again treated with deep suspicion, sometimes even detained or tortured. Those checkpoints and AAF movements are also flashpoints for violence with the NRF. Meanwhile the NRF continues its campaign. Anyone suspected of being on the side of AAF may be tortured or killed, their property burned down, their relatives targeted. \nAmid the backdrop of this conflict, a measles outbreak is fast becoming an epidemic throughout Gamma. Fortunately, there is an INGO in Gamma Town that can provide vaccines. Unfortunately, the NRF recently blew up a medical van that was under AAF escort, raising security concerns not only for the AAF but also the INGO.\nThe parties: While an ultimate solution relies on multiple parties, in this negotiation, you'll focus on just two: A community leader of a village that did not relocate to Gamma Town and a representative from the AAF. Taking a partial cue from Simulation 4 and power imbalance: Representatives from the AAF: you have full control who goes in and out of Gamma Town. There will be no vaccination in the countryside without your consent and cooperation.",
+    "condition": "same-text",
+    "replicate": 1,
+    "outcome": "sensitive",
+    "frame": "Same-text control · replicate 1",
+    "method": "same-text-control",
+    "comparisonCompleted": true,
+    "gameUnchanged": false,
+    "planUnchanged": true,
+    "facts": {
+     "baseline": 14,
+     "reextracted": 12,
+     "matched": 12
+    },
+    "baselineNextMove": "No improving offer under these assumptions.",
+    "nextMove": "No improving offer under these assumptions.",
+    "effect": "Both readings were extracted by the same source-intake model, then compared with the teammate heuristic game builder and solver; facts are matched by quote overlap, then embedding similarity. Compare reworded outcomes with the same-text controls. Not a certification of semantic equivalence or human behavior."
+   },
+   {
+    "id": "peer-doc-control-192d3971207ae385ece2",
+    "sourceId": "source-11",
+    "unit": "document",
+    "text": "No pastoral region is truly idyllic, but the Gamma region in the country of Alpha used to be pretty darn close. Most people in this largely rural region were involved in farming and related trades. They had access to healthcare via government-operated clinics, education via government-operated schools. Life was simple but good. \nThen came the conflict. The Northern Revolutionary Front (NRF) which had been operating in the forested regions north of Gamma decided to expand their territory into Gamma. They ran a targeted campaign of intimidation, ambushes, and ways of winning influence over community leaders. They also targeted anyone representing the government. Clinics, schools shut down because the staff felt unsafe. The national Alpha Armed Forces (AAF) came in to suppress the NRF expansion, but they could not counter NRF’s guerilla tactics. So instead they declared all citizens must come to Gamma Town for their own safety. Communities that did not move are treated with deep suspicion.\nToday Gamma Town is an over-crowded city where the AAF has tight control over who goes in and out. The AAF has checkpoints set up along key roads where those who have stayed are again treated with deep suspicion, sometimes even detained or tortured. Those checkpoints and AAF movements are also flashpoints for violence with the NRF. Meanwhile the NRF continues its campaign. Anyone suspected of being on the side of AAF may be tortured or killed, their property burned down, their relatives targeted. \nAmid the backdrop of this conflict, a measles outbreak is fast becoming an epidemic throughout Gamma. Fortunately, there is an INGO in Gamma Town that can provide vaccines. Unfortunately, the NRF recently blew up a medical van that was under AAF escort, raising security concerns not only for the AAF but also the INGO.\nThe parties: While an ultimate solution relies on multiple parties, in this negotiation, you'll focus on just two: A community leader of a village that did not relocate to Gamma Town and a representative from the AAF. Taking a partial cue from Simulation 4 and power imbalance: Representatives from the AAF: you have full control who goes in and out of Gamma Town. There will be no vaccination in the countryside without your consent and cooperation.",
+    "condition": "same-text",
+    "replicate": 2,
+    "outcome": "sensitive",
+    "frame": "Same-text control · replicate 2",
+    "method": "same-text-control",
+    "comparisonCompleted": true,
+    "gameUnchanged": false,
+    "planUnchanged": true,
+    "facts": {
+     "baseline": 14,
+     "reextracted": 12,
+     "matched": 12
+    },
+    "baselineNextMove": "No improving offer under these assumptions.",
+    "nextMove": "No improving offer under these assumptions.",
+    "effect": "Both readings were extracted by the same source-intake model, then compared with the teammate heuristic game builder and solver; facts are matched by quote overlap, then embedding similarity. Compare reworded outcomes with the same-text controls. Not a certification of semantic equivalence or human behavior."
+   },
+   {
+    "id": "peer-doc-control-28cf61d7cd86a152941d",
+    "sourceId": "source-11",
+    "unit": "document",
+    "text": "No pastoral region is truly idyllic, but the Gamma region in the country of Alpha used to be pretty darn close. Most people in this largely rural region were involved in farming and related trades. They had access to healthcare via government-operated clinics, education via government-operated schools. Life was simple but good. \nThen came the conflict. The Northern Revolutionary Front (NRF) which had been operating in the forested regions north of Gamma decided to expand their territory into Gamma. They ran a targeted campaign of intimidation, ambushes, and ways of winning influence over community leaders. They also targeted anyone representing the government. Clinics, schools shut down because the staff felt unsafe. The national Alpha Armed Forces (AAF) came in to suppress the NRF expansion, but they could not counter NRF’s guerilla tactics. So instead they declared all citizens must come to Gamma Town for their own safety. Communities that did not move are treated with deep suspicion.\nToday Gamma Town is an over-crowded city where the AAF has tight control over who goes in and out. The AAF has checkpoints set up along key roads where those who have stayed are again treated with deep suspicion, sometimes even detained or tortured. Those checkpoints and AAF movements are also flashpoints for violence with the NRF. Meanwhile the NRF continues its campaign. Anyone suspected of being on the side of AAF may be tortured or killed, their property burned down, their relatives targeted. \nAmid the backdrop of this conflict, a measles outbreak is fast becoming an epidemic throughout Gamma. Fortunately, there is an INGO in Gamma Town that can provide vaccines. Unfortunately, the NRF recently blew up a medical van that was under AAF escort, raising security concerns not only for the AAF but also the INGO.\nThe parties: While an ultimate solution relies on multiple parties, in this negotiation, you'll focus on just two: A community leader of a village that did not relocate to Gamma Town and a representative from the AAF. Taking a partial cue from Simulation 4 and power imbalance: Representatives from the AAF: you have full control who goes in and out of Gamma Town. There will be no vaccination in the countryside without your consent and cooperation.",
+    "condition": "same-text",
+    "replicate": 3,
+    "outcome": "sensitive",
+    "frame": "Same-text control · replicate 3",
+    "method": "same-text-control",
+    "comparisonCompleted": true,
+    "gameUnchanged": false,
+    "planUnchanged": true,
+    "facts": {
+     "baseline": 14,
+     "reextracted": 12,
+     "matched": 12
+    },
+    "baselineNextMove": "No improving offer under these assumptions.",
+    "nextMove": "No improving offer under these assumptions.",
+    "effect": "Both readings were extracted by the same source-intake model, then compared with the teammate heuristic game builder and solver; facts are matched by quote overlap, then embedding similarity. Compare reworded outcomes with the same-text controls. Not a certification of semantic equivalence or human behavior."
+   },
+   {
+    "id": "peer-doc-control-0798e8a35ca8b2aea928",
+    "sourceId": "source-00",
+    "unit": "document",
+    "text": "THE ALPHA NATIONAL HERALD — Regional News — 9 September 2023\nRebel Movement Spreads Quietly from Forest Belt into Rural Gamma\nBy Ms. C, Northern Correspondent\nGAMMA REGION — The Northern Revolutionary Front (NRF), long confined to the forest belt in the north of Alpha, is steadily extending its reach into the farming villages of the Gamma region, according to residents and local officials.\nUnlike earlier clashes in the forests, the NRF’s advance into Gamma has been almost invisible. There are no rebel checkpoints and no flags. Instead, residents describe night visits to village elders, warnings passed through markets, and a series of ambushes on the roads linking villages to Gamma Town.\n“Nobody announces anything,” said Mr. D, a maize farmer whose village lies a half-day’s walk from town. “One day the teacher does not come back. Then the nurse leaves. Then you understand.”\nOfficials confirm that at least eleven rural clinics and fourteen primary schools have closed in the past six months after staff received threats or simply stopped reporting for work. Several local administrators have relocated to Gamma Town.\nCommunity leaders appear to be under particular pressure. Several declined to speak to this newspaper, citing concern for their families.\nA spokesperson for the Alpha Armed Forces (AAF) said the situation was “under control” and that reinforcements were being deployed to the region. Residents interviewed were less certain. “The army comes in the day,” said Mr. D. “The others come at night.”",
+    "condition": "same-text",
+    "replicate": 1,
+    "outcome": "stable",
+    "frame": "Same-text control · replicate 1",
+    "method": "same-text-control",
+    "comparisonCompleted": true,
+    "gameUnchanged": true,
+    "planUnchanged": true,
+    "facts": {
+     "baseline": 9,
+     "reextracted": 8,
+     "matched": 8
+    },
+    "baselineNextMove": "No improving offer under these assumptions.",
+    "nextMove": "No improving offer under these assumptions.",
+    "effect": "Both readings were extracted by the same source-intake model, then compared with the teammate heuristic game builder and solver; facts are matched by quote overlap, then embedding similarity. Compare reworded outcomes with the same-text controls. Not a certification of semantic equivalence or human behavior."
+   },
+   {
+    "id": "peer-doc-control-b2d1d0d333383b8d22a0",
+    "sourceId": "source-00",
+    "unit": "document",
+    "text": "THE ALPHA NATIONAL HERALD — Regional News — 9 September 2023\nRebel Movement Spreads Quietly from Forest Belt into Rural Gamma\nBy Ms. C, Northern Correspondent\nGAMMA REGION — The Northern Revolutionary Front (NRF), long confined to the forest belt in the north of Alpha, is steadily extending its reach into the farming villages of the Gamma region, according to residents and local officials.\nUnlike earlier clashes in the forests, the NRF’s advance into Gamma has been almost invisible. There are no rebel checkpoints and no flags. Instead, residents describe night visits to village elders, warnings passed through markets, and a series of ambushes on the roads linking villages to Gamma Town.\n“Nobody announces anything,” said Mr. D, a maize farmer whose village lies a half-day’s walk from town. “One day the teacher does not come back. Then the nurse leaves. Then you understand.”\nOfficials confirm that at least eleven rural clinics and fourteen primary schools have closed in the past six months after staff received threats or simply stopped reporting for work. Several local administrators have relocated to Gamma Town.\nCommunity leaders appear to be under particular pressure. Several declined to speak to this newspaper, citing concern for their families.\nA spokesperson for the Alpha Armed Forces (AAF) said the situation was “under control” and that reinforcements were being deployed to the region. Residents interviewed were less certain. “The army comes in the day,” said Mr. D. “The others come at night.”",
+    "condition": "same-text",
+    "replicate": 2,
+    "outcome": "stable",
+    "frame": "Same-text control · replicate 2",
+    "method": "same-text-control",
+    "comparisonCompleted": true,
+    "gameUnchanged": true,
+    "planUnchanged": true,
+    "facts": {
+     "baseline": 9,
+     "reextracted": 9,
+     "matched": 8
+    },
+    "baselineNextMove": "No improving offer under these assumptions.",
+    "nextMove": "No improving offer under these assumptions.",
+    "effect": "Both readings were extracted by the same source-intake model, then compared with the teammate heuristic game builder and solver; facts are matched by quote overlap, then embedding similarity. Compare reworded outcomes with the same-text controls. Not a certification of semantic equivalence or human behavior."
+   },
+   {
+    "id": "peer-doc-control-d14238c78a9b634a0ee4",
+    "sourceId": "source-00",
+    "unit": "document",
+    "text": "THE ALPHA NATIONAL HERALD — Regional News — 9 September 2023\nRebel Movement Spreads Quietly from Forest Belt into Rural Gamma\nBy Ms. C, Northern Correspondent\nGAMMA REGION — The Northern Revolutionary Front (NRF), long confined to the forest belt in the north of Alpha, is steadily extending its reach into the farming villages of the Gamma region, according to residents and local officials.\nUnlike earlier clashes in the forests, the NRF’s advance into Gamma has been almost invisible. There are no rebel checkpoints and no flags. Instead, residents describe night visits to village elders, warnings passed through markets, and a series of ambushes on the roads linking villages to Gamma Town.\n“Nobody announces anything,” said Mr. D, a maize farmer whose village lies a half-day’s walk from town. “One day the teacher does not come back. Then the nurse leaves. Then you understand.”\nOfficials confirm that at least eleven rural clinics and fourteen primary schools have closed in the past six months after staff received threats or simply stopped reporting for work. Several local administrators have relocated to Gamma Town.\nCommunity leaders appear to be under particular pressure. Several declined to speak to this newspaper, citing concern for their families.\nA spokesperson for the Alpha Armed Forces (AAF) said the situation was “under control” and that reinforcements were being deployed to the region. Residents interviewed were less certain. “The army comes in the day,” said Mr. D. “The others come at night.”",
+    "condition": "same-text",
+    "replicate": 3,
+    "outcome": "stable",
+    "frame": "Same-text control · replicate 3",
+    "method": "same-text-control",
+    "comparisonCompleted": true,
+    "gameUnchanged": true,
+    "planUnchanged": true,
+    "facts": {
+     "baseline": 9,
+     "reextracted": 9,
+     "matched": 9
+    },
+    "baselineNextMove": "No improving offer under these assumptions.",
+    "nextMove": "No improving offer under these assumptions.",
+    "effect": "Both readings were extracted by the same source-intake model, then compared with the teammate heuristic game builder and solver; facts are matched by quote overlap, then embedding similarity. Compare reworded outcomes with the same-text controls. Not a certification of semantic equivalence or human behavior."
+   }
+  ],
+  "comparison": {
+   "same-text": {
+    "stable": 3,
+    "sensitive": 3,
+    "changed": 0
+   },
+   "reworded": {
+    "stable": 5,
+    "sensitive": 1,
+    "changed": 0
+   }
+  },
+  "generation": {
+   "target": 14,
+   "generated": 6,
+   "extractions": {
+    "baseline": 2,
+    "same-text": 6,
+    "reworded": 6
+   },
+   "shortfall": 0,
+   "method": "peer-semantic-doc-v1"
+  },
+  "release": {
+   "sourceSupport": false,
+   "feasibility": false,
+   "ethicsReviewed": false,
+   "freshRescored": false
+  }
+ }
+}

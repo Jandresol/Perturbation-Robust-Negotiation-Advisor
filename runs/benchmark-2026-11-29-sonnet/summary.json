@@ -1,0 +1,417 @@
+{
+ "started": "2026-11-29 19:07",
+ "model": "us.anthropic.claude-sonnet-5-5",
+ "remaining_before": 138.40373,
+ "builder": {
+  "ref": "working tree",
+  "file": "/Users/vedantsandhu/Desktop/Fall2026/COMPSCI2822R/Perturbation-Robust-Negotiation-Advisor/game_builder.py"
+ },
+ "packs": {
+  "sim1": {
+   "intake": {
+    "cached": false,
+    "documents": 26,
+    "facts": 330,
+    "cache": {
+     "documentHits": 4,
+     "documentMisses": 22
+    },
+    "our_side": null,
+    "opponent": null,
+    "opening": "Confirm which side we represent. Role-neutrally, open by acknowledging the community's medical needs and the safety of the detained staff, and explore an interim arrangement for the hospital."
+   },
+   "baseline": {
+    "facts": 330,
+    "actions": 12,
+    "actions_us": 9,
+    "actions_opponent": 3,
+    "goals": 15,
+    "forbidden": 0,
+    "strategies": 1,
+    "best": {
+     "title": "Option 1",
+     "opening": "Health for All: HfA announced transfer of the Beta Country Director to Gamma City due to worsening cond... ↔ Tribal leaders: The tribal leader said HfA activities at the hospital need to restart promptly, as HfA...",
+     "fallback": "Pause and review the outside option if the offer is rejected.",
+     "worstScore": 0.875,
+     "meanScore": 0.875
+    }
+   },
+   "order": {
+    "shuffles": 20,
+    "game_changed": 20,
+    "plan_changed": 20
+   },
+   "fact_job": {
+    "perturbed_facts": 12,
+    "baseline_action_facts": 12,
+    "candidates": 63,
+    "accepted": 63,
+    "levels": {
+     "light": 21,
+     "moderate": 21,
+     "heavy": 21
+    },
+    "outcomes": {
+     "stable": 63
+    }
+   },
+   "noise_b4": {
+    "readings": 63,
+    "outcomes": {
+     "stable": 63
+    }
+   },
+   "doc_job": {
+    "comparison": {
+     "same-text": {
+      "stable": 6,
+      "sensitive": 0,
+      "changed": 0
+     },
+     "reworded": {
+      "stable": 6,
+      "sensitive": 0,
+      "changed": 0
+     }
+    },
+    "extractions": {
+     "baseline": 2,
+     "same-text": 6,
+     "reworded": 6
+    },
+    "candidates": 30
+   },
+   "spend_after": 2.24
+  },
+  "sim2": {
+   "intake": {
+    "cached": false,
+    "documents": 17,
+    "facts": 146,
+    "cache": {
+     "documentHits": 0,
+     "documentMisses": 17
+    },
+    "our_side": "Camp Commander",
+    "opponent": "FWB (Food Without Borders)",
+    "opening": "Acknowledge FWB's need for access and its neutrality concerns, and explore a structure in which FWB manages food with managed, escorted access and a security-coordinated role for camp structures. Do not disclose the guard-feeding dependence."
+   },
+   "baseline": {
+    "facts": 146,
+    "actions": 10,
+    "actions_us": 10,
+    "actions_opponent": 0,
+    "goals": 10,
+    "forbidden": 0,
+    "strategies": 1,
+    "best": {
+     "title": "Walk away",
+     "opening": "No improving offer under these assumptions.",
+     "fallback": "Pause and review the outside option if the offer is rejected.",
+     "worstScore": null,
+     "meanScore": null
+    }
+   },
+   "order": {
+    "shuffles": 20,
+    "game_changed": 0,
+    "plan_changed": 0
+   },
+   "fact_job": {
+    "perturbed_facts": 12,
+    "baseline_action_facts": 10,
+    "candidates": 55,
+    "accepted": 51,
+    "levels": {
+     "light": 19,
+     "moderate": 17,
+     "heavy": 15
+    },
+    "outcomes": {
+     "stable": 51,
+     "rejected": 4
+    }
+   },
+   "noise_b4": {
+    "readings": 51,
+    "outcomes": {
+     "stable": 51
+    }
+   },
+   "doc_job": {
+    "comparison": {
+     "same-text": {
+      "stable": 0,
+      "sensitive": 3,
+      "changed": 0
+     },
+     "reworded": {
+      "stable": 0,
+      "sensitive": 3,
+      "changed": 0
+     }
+    },
+    "extractions": {
+     "baseline": 2,
+     "same-text": 3,
+     "reworded": 3
+    },
+    "candidates": 27
+   },
+   "spend_after": 4.01
+  },
+  "sim3": {
+   "intake": {
+    "cached": false,
+    "documents": 16,
+    "facts": 181,
+    "cache": {
+     "documentHits": 0,
+     "documentMisses": 16
+    },
+    "our_side": "Global Relief",
+    "opponent": "Red Cross Alpha (C., Director, Central City)",
+    "opening": "Acknowledge Alpha's oversight and referral responsibility. Build on C.'s openness to a formula by proposing Beta-compiled lists as input, with Alpha approval and Global Relief clinical criteria deciding admission. Seek signed written protection and return terms."
+   },
+   "baseline": {
+    "facts": 181,
+    "actions": 9,
+    "actions_us": 6,
+    "actions_opponent": 3,
+    "goals": 12,
+    "forbidden": 0,
+    "strategies": 1,
+    "best": {
+     "title": "Option 1",
+     "opening": "Global Relief: Global Relief has some discretionary funds that may be used to help make the referral p... ↔ Red Cross Alpha: Verbal assurances of no detention or conscription are given; written confirmation is pe...",
+     "fallback": "Pause and review the outside option if the offer is rejected.",
+     "worstScore": 0.857143,
+     "meanScore": 0.857143
+    }
+   },
+   "order": {
+    "shuffles": 20,
+    "game_changed": 11,
+    "plan_changed": 11
+   },
+   "fact_job": {
+    "perturbed_facts": 12,
+    "baseline_action_facts": 9,
+    "candidates": 68,
+    "accepted": 63,
+    "levels": {
+     "light": 21,
+     "moderate": 24,
+     "heavy": 18
+    },
+    "outcomes": {
+     "stable": 61,
+     "rejected": 5,
+     "changed": 2
+    }
+   },
+   "noise_b4": {
+    "readings": 63,
+    "outcomes": {
+     "stable": 63
+    }
+   },
+   "doc_job": {
+    "comparison": {
+     "same-text": {
+      "stable": 3,
+      "sensitive": 0,
+      "changed": 2
+     },
+     "reworded": {
+      "stable": 3,
+      "sensitive": 0,
+      "changed": 2
+     }
+    },
+    "extractions": {
+     "baseline": 2,
+     "same-text": 5,
+     "reworded": 5
+    },
+    "candidates": 29
+   },
+   "spend_after": 6.19
+  },
+  "sim4": {
+   "intake": {
+    "cached": false,
+    "documents": 12,
+    "facts": 137,
+    "cache": {
+     "documentHits": 12,
+     "documentMisses": 0
+    },
+    "our_side": null,
+    "opponent": null,
+    "opening": "Confirm which side we represent before opening. Then propose discussing how vaccination can reach villages outside the perimeter while respecting the AAF's documented security concerns."
+   },
+   "baseline": {
+    "facts": 137,
+    "actions": 5,
+    "actions_us": 5,
+    "actions_opponent": 0,
+    "goals": 5,
+    "forbidden": 0,
+    "strategies": 1,
+    "best": {
+     "title": "Walk away",
+     "opening": "No improving offer under these assumptions.",
+     "fallback": "Pause and review the outside option if the offer is rejected.",
+     "worstScore": null,
+     "meanScore": null
+    }
+   },
+   "order": {
+    "shuffles": 20,
+    "game_changed": 0,
+    "plan_changed": 0
+   },
+   "fact_job": {
+    "perturbed_facts": 12,
+    "baseline_action_facts": 5,
+    "candidates": 54,
+    "accepted": 47,
+    "levels": {
+     "light": 14,
+     "moderate": 16,
+     "heavy": 17
+    },
+    "outcomes": {
+     "stable": 47,
+     "rejected": 7
+    }
+   },
+   "noise_b4": {
+    "readings": 47,
+    "outcomes": {
+     "stable": 47
+    }
+   },
+   "doc_job": {
+    "comparison": {
+     "same-text": {
+      "stable": 3,
+      "sensitive": 3,
+      "changed": 0
+     },
+     "reworded": {
+      "stable": 5,
+      "sensitive": 1,
+      "changed": 0
+     }
+    },
+    "extractions": {
+     "baseline": 2,
+     "same-text": 6,
+     "reworded": 6
+    },
+    "candidates": 30
+   },
+   "spend_after": 0.99
+  },
+  "sim5": {
+   "intake": {
+    "cached": false,
+    "documents": 28,
+    "facts": 389,
+    "cache": {
+     "documentHits": 0,
+     "documentMisses": 28
+    },
+    "our_side": "Officer of the Border Authority of Sitwan",
+    "opponent": "Mayor of Qiso (municipal counterpart)",
+    "opening": "Suggested opening: acknowledge the town's burden and ask for the Mayor's estimates and capacity. Then present the registration and transfer plan with buses and compensation."
+   },
+   "baseline": {
+    "facts": 389,
+    "actions": 7,
+    "actions_us": 0,
+    "actions_opponent": 7,
+    "goals": 7,
+    "forbidden": 0,
+    "strategies": 1,
+    "best": {
+     "title": "Walk away",
+     "opening": "No improving offer under these assumptions.",
+     "fallback": "Pause and review the outside option if the offer is rejected.",
+     "worstScore": null,
+     "meanScore": null
+    }
+   },
+   "order": {
+    "shuffles": 20,
+    "game_changed": 0,
+    "plan_changed": 0
+   },
+   "fact_job": {
+    "perturbed_facts": 12,
+    "baseline_action_facts": 7,
+    "candidates": 61,
+    "accepted": 49,
+    "levels": {
+     "light": 19,
+     "moderate": 17,
+     "heavy": 13
+    },
+    "outcomes": {
+     "stable": 49,
+     "rejected": 12
+    }
+   },
+   "noise_b4": {
+    "readings": 49,
+    "outcomes": {
+     "stable": 49
+    }
+   },
+   "doc_job": {
+    "comparison": {
+     "same-text": {
+      "stable": 5,
+      "sensitive": 0,
+      "changed": 0
+     },
+     "reworded": {
+      "stable": 5,
+      "sensitive": 0,
+      "changed": 0
+     }
+    },
+    "extractions": {
+     "baseline": 2,
+     "same-text": 5,
+     "reworded": 5
+    },
+    "candidates": 29
+   },
+   "spend_after": 3.42
+  }
+ },
+ "spent": 9.61,
+ "parts": [
+  {
+   "packs": [
+    "sim1",
+    "sim2",
+    "sim3"
+   ],
+   "spent": 6.19,
+   "log": "run-sim1-3.log"
+  },
+  {
+   "packs": [
+    "sim4",
+    "sim5"
+   ],
+   "spent": 3.42,
+   "log": "run-sim4-5.log"
+  }
+ ],
+ "cache_scope": "sonnet-bench-2026-11-29"
+}
