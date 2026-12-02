@@ -43,6 +43,22 @@ So the solver's choice can depend on how an action is labelled, not just on what
 - **One intake needed a resample.** Sonnet's first Sim 1 case brief failed the app's evidence check: one item was marked "supported" with no citation. A fresh sample passed.
 - **These numbers are for Sonnet 5.5, not Opus 5.5.** Earlier runs used Opus 5.5, so model differences are mixed into any comparison with them.
 
+## Figures
+
+Made by `scripts/plot_sonnet_results.py` from the saved run files; no model calls. Each figure is also in `figures/` as a PDF.
+
+![Plan changes per perturbation type](figures/plan_changes.png)
+
+**Plan changes per perturbation type.** Share of perturbations that changed the recommended plan; the labels give counts. Shuffling the order of the facts is what moves the plan (Sim 1 every time, Sim 3 about half the time). Rewording barely does, and random noise never does.
+
+![Distance of each accepted fact rewording](figures/reword_distance.png)
+
+**Distance of each accepted fact rewording.** One dot per accepted rewording, placed by its embedding distance from the original and shaded by requested strength. Stronger requests do give larger distances. The two plan changes (red X, Sim 3) sit at the far end, but many rewordings just as distant changed nothing, so distance alone does not predict a change.
+
+![Document-level outcomes](figures/doc_level.png)
+
+**Document-level outcomes.** For each sim, the same documents extracted again ("same") vs reworded documents ("reword"). The two bars match in four sims, and in Sim 4 the same-text control varies *more*. Extraction noise, not wording, drives the document-level differences.
+
 ## Files
 
 Everything is in `runs/benchmark-2026-11-29-sonnet/`:

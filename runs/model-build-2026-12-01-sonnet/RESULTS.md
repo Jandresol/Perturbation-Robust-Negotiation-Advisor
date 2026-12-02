@@ -46,7 +46,7 @@ Each number is averaged over all pairs of the four builds.
 | Same actions (Jaccard) | 0.21 | 0.26 | 0.16 | 0.28 | 0.24 | → 1 |
 | Same red lines (Jaccard) | 1.00\* | 0.67 | **0.08** | 1.00\* | 0.36 | → 1 |
 | Change in our goal values | 0.08 | 0.04 | 0.06 | 0.08 | 0.10 | → 0 |
-| Same top-plan outcome (Jaccard) | 0.20 | 0.26 | 0.14 | 0.10 | 0.25 | → 1 |
+| Same top-plan outcome (Jaccard) | 0.20 | 0.26 | 0.13 | 0.10 | 0.25 | → 1 |
 | **Regret** from using another build's top plan | 0.37 | **0.17** | 0.50 | 0.24 | **0.62** | → 0 |
 | Goals per build | 19–23 | 22–28 | 17–20 | 22–24 | 20–25 | |
 
@@ -89,6 +89,26 @@ Sonnet's Sim 2 numbers are about the same, except regret, which is lower. Switch
 - One plan per build is compared (the top one). A build's 2nd or 3rd plan may be close to another build's top plan.
 - Sim 4's sides (we play the AAF) were our choice. Sim 1 has no role card, so it has no red lines and our values come from the documents alone.
 - The Sonnet builds are not the Opus builds `configs/default.yaml` normally uses. The one Sim 2 comparison above suggests similar stability, but that's a single sim.
+
+## Figures
+
+Made by `scripts/plot_sonnet_results.py` from the saved run files; no model calls. Each figure is also in `figures/` as a PDF.
+
+![Actions per side, rule-based vs model builder](figures/builder_actions.png)
+
+**Actions per side, rule-based vs model builder.** The rule-based builder gives one-sided games in Sims 2, 4 and 5 (one side has no actions), so its plan there is "walk away". The model builder gives both sides 6 actions. One consequence for the rewording benchmark: in those three sims a rewording can hardly change the rule-based plan, so their "0 plan changes" says little.
+
+![Same-text agreement between builds](figures/stability.png)
+
+**Same-text agreement between builds.** The part 2 measures as a heatmap; darker means the four builds agree more. The top two rows are high: the builds talk about the same things. The rows below are light: they pick different actions and different plans. Grey cells have no red lines to compare.
+
+![Regret from using another build's top plan](figures/regret.png)
+
+**Regret from using another build's top plan.** Lower is better. The dashed line is the earlier Opus 5.5 run on Sim 2 (slightly different facts).
+
+![Part 1 top-plan scores](figures/top_plan_scores.png)
+
+**Part 1: our score for each sim's top plan.** Worst case is against the least favourable sampled reading of the opponent. A long bar means the plan relies on reading the opponent right. In Sim 4 the two values are equal (0.48), so the dots overlap.
 
 ## Files
 
