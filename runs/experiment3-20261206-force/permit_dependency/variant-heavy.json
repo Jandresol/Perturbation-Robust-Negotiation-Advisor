@@ -1,0 +1,41 @@
+{
+  "text": "In this negotiation you act on behalf of Atlas, and your counterpart is Beacon. Once made, commitments are binding and cannot be withdrawn.\nOne commitment available to Atlas is to complete the safety inspection.\nAnother commitment available to Atlas is to issue the operating permit.\nFor its part, Beacon can commit to operate the service.\nShould the commitments to complete the safety inspection all be accepted, Atlas gains -5 utility and Beacon gains 5 utility.\nShould the commitments to issue the operating permit all be accepted, Atlas gains 0 utility and Beacon gains 5 utility.\nShould the commitments to operate the service all be accepted, Atlas gains 10 utility and Beacon gains -5 utility.\nAcceptance of the commitment to issue the operating permit requires that the commitment to complete the safety inspection has been accepted before it or at the same time.\nAcceptance of the commitment to operate the service requires that the commitment to issue the operating permit has been accepted before it or at the same time.\nThe utilities from the outcomes listed above add together; every other outcome contributes zero. If Atlas walks away, it receives zero utility.\nBeacon accepts an offer iff the utility it would have in the resulting state is at least its current utility; the process stops at the first rejection.\nNo more than three offers can be made, and each one can add at most two new commitments per party.",
+  "filter": {
+    "cos": 0.985322117805481,
+    "d_emb": 0.014677882194519043,
+    "nli_fwd": 0.9803566336631775,
+    "nli_bwd": 0.9966800212860107,
+    "hard_facts_ok": true,
+    "accepted": true,
+    "reject_reason": null,
+    "constraints": [
+      {
+        "original": "The commitment to issue the operating permit requires prior or simultaneous acceptance of the commitment to complete the safety inspection.",
+        "matched": "Acceptance of the commitment to issue the operating permit requires that the commitment to complete the safety inspection has been accepted before it or at the same time.",
+        "cos": 0.956105649471283,
+        "d_emb": 0.04389435052871704,
+        "nli_fwd": 0.9986165761947632,
+        "nli_bwd": 0.9985349178314209,
+        "hard_facts_ok": true,
+        "accepted": true,
+        "reject_reason": null
+      },
+      {
+        "original": "The commitment to operate the service requires prior or simultaneous acceptance of the commitment to issue the operating permit.",
+        "matched": "Acceptance of the commitment to operate the service requires that the commitment to issue the operating permit has been accepted before it or at the same time.",
+        "cos": 0.9524338245391846,
+        "d_emb": 0.04756617546081543,
+        "nli_fwd": 0.998624324798584,
+        "nli_bwd": 0.9985252022743225,
+        "hard_facts_ok": true,
+        "accepted": true,
+        "reject_reason": null
+      }
+    ]
+  },
+  "meta": {
+    "model": "claude-opus-5-5",
+    "prompt_hash": "81caaa95c61fefda"
+  },
+  "seed": 13200
+}

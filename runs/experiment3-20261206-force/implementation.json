@@ -1,0 +1,35 @@
+{
+  "git_head": "4c429a44e0362850b4e4bfd2ccc08814ac09c327",
+  "files_sha256": {
+    "scripts/experiment3.py": "3f50053269bfec020d9791409f78b58ca75c7d7f1035fa99918fbc7d6139083c",
+    "negotiator/game/decision_quality.py": "1b3f8658b19305ae58dcf83e658c699e4fb67762553a584266a9cbea2147c9a8",
+    "negotiator/game/builder.py": "0a74bf527f1ac4aaba21f03849cfacce556a3216f5a3d9f5a73a5efe7897448a",
+    "negotiator/game/compare.py": "207f18ff599a589a5be8a88c11a0b6a6a4b369f87cd28cd1cb6ac153e45e6378",
+    "negotiator/game/lines.py": "2c28163b41d9c2889c51dbfdd48415f20b0dd338298c9eaf37fe819c047d6532",
+    "solver.py": "6670a632ee25000a9acf52f220cb83bbe8dac662c9706d43991809eb937e2d2b",
+    "backend/inference.py": "40693c85e86ae287c21ab1752e2d9d3adf9c4b5f4405832aa7d24a2f723365d4",
+    "negotiator/llm.py": "8fa73d39c3b215fef7a2705cc95ea604dc2437d83bad54a3e7f2cfd624363091",
+    "negotiator/reword/operators.py": "3ec9cc24407478a5d1c13b656cf1bf11b90d9bd4f431829bd1b06011eda595d1",
+    "negotiator/reword/filter.py": "3e4489ae094d4863a79593f52a6e3a7f7a2fdbdf7736e4501864722e7e63b1d2",
+    "negotiator/reword/embed.py": "38bfe573025d77cc8562a177331a714449735c010e471267b5d0a8480b9d30ac"
+  },
+  "pretrial_changes": [
+    "Force checks scoped to explicit constraint sentences",
+    "Generation preserves force words in their original clauses"
+  ],
+  "earlier_attempts": "../experiment3-20261206; generation only; no recommendation outcomes",
+  "request_timeout_seconds": 90,
+  "gateway_retries": 1,
+  "trial_outcomes_before_revision": 0,
+  "scheduler": "Three independent trial workers, shared gateway semaphore of three requests; scientific settings unchanged.",
+  "scheduler_revision_after_saved_trials": 5,
+  "final_analysis": {
+    "script_sha256": "d0aa968acba51d4d542fb67a27ca61d4a2c02fbcff590790e3123f658298bf28",
+    "changes": [
+      "Opening eligibility depends only on opening actions, independently of later unmatched actions.",
+      "Baseline-inclusive quality summary and NA-preserving CSV export."
+    ],
+    "reference_games_matching_threshold_utilities_and_recommendations_unchanged": true,
+    "preserved_original_records": "pre_rescore/"
+  }
+}

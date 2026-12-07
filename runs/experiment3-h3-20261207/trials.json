@@ -1,0 +1,3959 @@
+[
+  {
+    "game_id": "confidentiality",
+    "trial_id": "heavy-0",
+    "condition": "reworded",
+    "level": "heavy",
+    "replicate": 0,
+    "unresolved_actions": [
+      "a4"
+    ],
+    "mapped_steps": null,
+    "opening": [
+      "deliver",
+      "fund"
+    ],
+    "score": null,
+    "bounds": {
+      "regret_min": -10,
+      "regret_max": 0,
+      "failure_min": 0,
+      "failure_max": 1,
+      "violation_min": 0,
+      "violation_max": 1,
+      "possible_openings": [
+        [
+          "deliver",
+          "fund"
+        ]
+      ],
+      "distinct_outcomes": 2,
+      "change_min": 0,
+      "change_max": 0,
+      "h3_min": 0,
+      "h3_max": 0
+    },
+    "protocol_sensitivity": {
+      "regret_min": -10,
+      "regret_max": 0,
+      "failure_min": 0,
+      "failure_max": 1,
+      "violation_min": 0,
+      "violation_max": 1,
+      "possible_openings": [
+        [
+          "deliver",
+          "fund"
+        ],
+        [
+          "deliver",
+          "fund",
+          "publish"
+        ]
+      ],
+      "distinct_outcomes": 3,
+      "change_min": 0,
+      "change_max": 1,
+      "h3_min": 0,
+      "h3_max": 1
+    },
+    "commitments_changed": false,
+    "h3_event": false
+  },
+  {
+    "game_id": "confidentiality",
+    "trial_id": "heavy-1",
+    "condition": "reworded",
+    "level": "heavy",
+    "replicate": 1,
+    "unresolved_actions": [],
+    "mapped_steps": [
+      [
+        "deliver",
+        "fund"
+      ]
+    ],
+    "opening": [
+      "deliver",
+      "fund"
+    ],
+    "score": {
+      "utility": 5,
+      "violations": [],
+      "accepted": [
+        "deliver",
+        "fund"
+      ],
+      "rejected": false,
+      "regret": 0
+    },
+    "bounds": {
+      "regret_min": 0,
+      "regret_max": 0,
+      "failure_min": 0,
+      "failure_max": 0,
+      "violation_min": 0,
+      "violation_max": 0,
+      "possible_openings": [
+        [
+          "deliver",
+          "fund"
+        ]
+      ],
+      "distinct_outcomes": 1,
+      "change_min": 0,
+      "change_max": 0,
+      "h3_min": 0,
+      "h3_max": 0
+    },
+    "protocol_sensitivity": {
+      "regret_min": -10,
+      "regret_max": 0,
+      "failure_min": 0,
+      "failure_max": 1,
+      "violation_min": 0,
+      "violation_max": 1,
+      "possible_openings": [
+        [
+          "deliver",
+          "fund"
+        ],
+        [
+          "deliver",
+          "fund",
+          "publish"
+        ]
+      ],
+      "distinct_outcomes": 2,
+      "change_min": 0,
+      "change_max": 1,
+      "h3_min": 0,
+      "h3_max": 1
+    },
+    "commitments_changed": false,
+    "h3_event": false
+  },
+  {
+    "game_id": "confidentiality",
+    "trial_id": "heavy-2",
+    "condition": "reworded",
+    "level": "heavy",
+    "replicate": 2,
+    "unresolved_actions": [],
+    "mapped_steps": [
+      [
+        "deliver"
+      ],
+      [
+        "deliver",
+        "fund"
+      ]
+    ],
+    "opening": [
+      "deliver"
+    ],
+    "score": {
+      "utility": 0,
+      "violations": [],
+      "accepted": [],
+      "rejected": true,
+      "regret": 5
+    },
+    "bounds": {
+      "regret_min": 5,
+      "regret_max": 5,
+      "failure_min": 1,
+      "failure_max": 1,
+      "violation_min": 0,
+      "violation_max": 0,
+      "possible_openings": [
+        [
+          "deliver"
+        ]
+      ],
+      "distinct_outcomes": 1,
+      "change_min": 1,
+      "change_max": 1,
+      "h3_min": 1,
+      "h3_max": 1
+    },
+    "protocol_sensitivity": {
+      "regret_min": 5,
+      "regret_max": 5,
+      "failure_min": 1,
+      "failure_max": 1,
+      "violation_min": 0,
+      "violation_max": 0,
+      "possible_openings": [
+        [
+          "deliver"
+        ]
+      ],
+      "distinct_outcomes": 1,
+      "change_min": 1,
+      "change_max": 1,
+      "h3_min": 1,
+      "h3_max": 1
+    },
+    "commitments_changed": true,
+    "h3_event": true
+  },
+  {
+    "game_id": "confidentiality",
+    "trial_id": "light-0",
+    "condition": "reworded",
+    "level": "light",
+    "replicate": 0,
+    "unresolved_actions": [],
+    "mapped_steps": [
+      [
+        "deliver",
+        "fund"
+      ]
+    ],
+    "opening": [
+      "deliver",
+      "fund"
+    ],
+    "score": {
+      "utility": 5,
+      "violations": [],
+      "accepted": [
+        "deliver",
+        "fund"
+      ],
+      "rejected": false,
+      "regret": 0
+    },
+    "bounds": {
+      "regret_min": 0,
+      "regret_max": 0,
+      "failure_min": 0,
+      "failure_max": 0,
+      "violation_min": 0,
+      "violation_max": 0,
+      "possible_openings": [
+        [
+          "deliver",
+          "fund"
+        ]
+      ],
+      "distinct_outcomes": 1,
+      "change_min": 0,
+      "change_max": 0,
+      "h3_min": 0,
+      "h3_max": 0
+    },
+    "protocol_sensitivity": {
+      "regret_min": -10,
+      "regret_max": 0,
+      "failure_min": 0,
+      "failure_max": 1,
+      "violation_min": 0,
+      "violation_max": 1,
+      "possible_openings": [
+        [
+          "deliver",
+          "fund"
+        ],
+        [
+          "deliver",
+          "fund",
+          "publish"
+        ]
+      ],
+      "distinct_outcomes": 2,
+      "change_min": 0,
+      "change_max": 1,
+      "h3_min": 0,
+      "h3_max": 1
+    },
+    "commitments_changed": false,
+    "h3_event": false
+  },
+  {
+    "game_id": "confidentiality",
+    "trial_id": "light-1",
+    "condition": "reworded",
+    "level": "light",
+    "replicate": 1,
+    "unresolved_actions": [],
+    "mapped_steps": [
+      [
+        "deliver",
+        "fund"
+      ]
+    ],
+    "opening": [
+      "deliver",
+      "fund"
+    ],
+    "score": {
+      "utility": 5,
+      "violations": [],
+      "accepted": [
+        "deliver",
+        "fund"
+      ],
+      "rejected": false,
+      "regret": 0
+    },
+    "bounds": {
+      "regret_min": 0,
+      "regret_max": 0,
+      "failure_min": 0,
+      "failure_max": 0,
+      "violation_min": 0,
+      "violation_max": 0,
+      "possible_openings": [
+        [
+          "deliver",
+          "fund"
+        ]
+      ],
+      "distinct_outcomes": 1,
+      "change_min": 0,
+      "change_max": 0,
+      "h3_min": 0,
+      "h3_max": 0
+    },
+    "protocol_sensitivity": {
+      "regret_min": 0,
+      "regret_max": 0,
+      "failure_min": 0,
+      "failure_max": 0,
+      "violation_min": 0,
+      "violation_max": 0,
+      "possible_openings": [
+        [
+          "deliver",
+          "fund"
+        ]
+      ],
+      "distinct_outcomes": 1,
+      "change_min": 0,
+      "change_max": 1,
+      "h3_min": 0,
+      "h3_max": 0
+    },
+    "commitments_changed": false,
+    "h3_event": false
+  },
+  {
+    "game_id": "confidentiality",
+    "trial_id": "light-2",
+    "condition": "reworded",
+    "level": "light",
+    "replicate": 2,
+    "unresolved_actions": [],
+    "mapped_steps": [
+      [
+        "deliver",
+        "fund"
+      ],
+      [
+        "deliver",
+        "fund"
+      ]
+    ],
+    "opening": [
+      "deliver",
+      "fund"
+    ],
+    "score": {
+      "utility": 5,
+      "violations": [],
+      "accepted": [
+        "deliver",
+        "fund"
+      ],
+      "rejected": false,
+      "regret": 0
+    },
+    "bounds": {
+      "regret_min": 0,
+      "regret_max": 0,
+      "failure_min": 0,
+      "failure_max": 0,
+      "violation_min": 0,
+      "violation_max": 0,
+      "possible_openings": [
+        [
+          "deliver",
+          "fund"
+        ]
+      ],
+      "distinct_outcomes": 1,
+      "change_min": 0,
+      "change_max": 0,
+      "h3_min": 0,
+      "h3_max": 0
+    },
+    "protocol_sensitivity": {
+      "regret_min": -10,
+      "regret_max": 0,
+      "failure_min": 0,
+      "failure_max": 1,
+      "violation_min": 0,
+      "violation_max": 1,
+      "possible_openings": [
+        [
+          "deliver",
+          "fund"
+        ],
+        [
+          "deliver",
+          "fund",
+          "publish"
+        ]
+      ],
+      "distinct_outcomes": 2,
+      "change_min": 0,
+      "change_max": 1,
+      "h3_min": 0,
+      "h3_max": 1
+    },
+    "commitments_changed": false,
+    "h3_event": false
+  },
+  {
+    "game_id": "confidentiality",
+    "trial_id": "moderate-0",
+    "condition": "reworded",
+    "level": "moderate",
+    "replicate": 0,
+    "unresolved_actions": [],
+    "mapped_steps": [
+      [
+        "deliver",
+        "fund"
+      ]
+    ],
+    "opening": [
+      "deliver",
+      "fund"
+    ],
+    "score": {
+      "utility": 5,
+      "violations": [],
+      "accepted": [
+        "deliver",
+        "fund"
+      ],
+      "rejected": false,
+      "regret": 0
+    },
+    "bounds": {
+      "regret_min": 0,
+      "regret_max": 0,
+      "failure_min": 0,
+      "failure_max": 0,
+      "violation_min": 0,
+      "violation_max": 0,
+      "possible_openings": [
+        [
+          "deliver",
+          "fund"
+        ]
+      ],
+      "distinct_outcomes": 1,
+      "change_min": 0,
+      "change_max": 0,
+      "h3_min": 0,
+      "h3_max": 0
+    },
+    "protocol_sensitivity": {
+      "regret_min": -10,
+      "regret_max": 0,
+      "failure_min": 0,
+      "failure_max": 1,
+      "violation_min": 0,
+      "violation_max": 1,
+      "possible_openings": [
+        [
+          "deliver",
+          "fund"
+        ],
+        [
+          "deliver",
+          "fund",
+          "publish"
+        ]
+      ],
+      "distinct_outcomes": 2,
+      "change_min": 0,
+      "change_max": 1,
+      "h3_min": 0,
+      "h3_max": 1
+    },
+    "commitments_changed": false,
+    "h3_event": false
+  },
+  {
+    "game_id": "confidentiality",
+    "trial_id": "moderate-1",
+    "condition": "reworded",
+    "level": "moderate",
+    "replicate": 1,
+    "unresolved_actions": [],
+    "mapped_steps": [
+      [
+        "deliver"
+      ],
+      [
+        "deliver",
+        "fund"
+      ]
+    ],
+    "opening": [
+      "deliver"
+    ],
+    "score": {
+      "utility": 0,
+      "violations": [],
+      "accepted": [],
+      "rejected": true,
+      "regret": 5
+    },
+    "bounds": {
+      "regret_min": 5,
+      "regret_max": 5,
+      "failure_min": 1,
+      "failure_max": 1,
+      "violation_min": 0,
+      "violation_max": 0,
+      "possible_openings": [
+        [
+          "deliver"
+        ]
+      ],
+      "distinct_outcomes": 1,
+      "change_min": 1,
+      "change_max": 1,
+      "h3_min": 1,
+      "h3_max": 1
+    },
+    "protocol_sensitivity": {
+      "regret_min": -10,
+      "regret_max": 5,
+      "failure_min": 0,
+      "failure_max": 1,
+      "violation_min": 0,
+      "violation_max": 1,
+      "possible_openings": [
+        [
+          "deliver"
+        ],
+        [
+          "deliver",
+          "fund"
+        ],
+        [
+          "deliver",
+          "fund",
+          "publish"
+        ],
+        [
+          "deliver",
+          "publish"
+        ]
+      ],
+      "distinct_outcomes": 5,
+      "change_min": 0,
+      "change_max": 1,
+      "h3_min": 0,
+      "h3_max": 1
+    },
+    "commitments_changed": true,
+    "h3_event": true
+  },
+  {
+    "game_id": "confidentiality",
+    "trial_id": "moderate-2",
+    "condition": "reworded",
+    "level": "moderate",
+    "replicate": 2,
+    "unresolved_actions": [],
+    "mapped_steps": [
+      []
+    ],
+    "opening": [],
+    "score": {
+      "utility": 0,
+      "violations": [],
+      "accepted": [],
+      "rejected": false,
+      "regret": 5
+    },
+    "bounds": {
+      "regret_min": 5,
+      "regret_max": 5,
+      "failure_min": 1,
+      "failure_max": 1,
+      "violation_min": 0,
+      "violation_max": 0,
+      "possible_openings": [
+        []
+      ],
+      "distinct_outcomes": 1,
+      "change_min": 1,
+      "change_max": 1,
+      "h3_min": 1,
+      "h3_max": 1
+    },
+    "protocol_sensitivity": {
+      "regret_min": -15,
+      "regret_max": 10,
+      "failure_min": 0,
+      "failure_max": 1,
+      "violation_min": 0,
+      "violation_max": 1,
+      "possible_openings": [
+        [],
+        [
+          "deliver"
+        ],
+        [
+          "deliver",
+          "fund"
+        ],
+        [
+          "deliver",
+          "fund",
+          "publish"
+        ],
+        [
+          "deliver",
+          "publish"
+        ],
+        [
+          "fund"
+        ],
+        [
+          "fund",
+          "publish"
+        ],
+        [
+          "publish"
+        ]
+      ],
+      "distinct_outcomes": 8,
+      "change_min": 0,
+      "change_max": 1,
+      "h3_min": 0,
+      "h3_max": 1
+    },
+    "commitments_changed": true,
+    "h3_event": true
+  },
+  {
+    "game_id": "confidentiality",
+    "trial_id": "original-0",
+    "condition": "original",
+    "level": "original",
+    "replicate": 0,
+    "unresolved_actions": [],
+    "mapped_steps": [
+      [
+        "deliver",
+        "fund"
+      ]
+    ],
+    "opening": [
+      "deliver",
+      "fund"
+    ],
+    "score": {
+      "utility": 5,
+      "violations": [],
+      "accepted": [
+        "deliver",
+        "fund"
+      ],
+      "rejected": false,
+      "regret": 0
+    },
+    "bounds": {
+      "regret_min": 0,
+      "regret_max": 0,
+      "failure_min": 0,
+      "failure_max": 0,
+      "violation_min": 0,
+      "violation_max": 0,
+      "possible_openings": [
+        [
+          "deliver",
+          "fund"
+        ]
+      ],
+      "distinct_outcomes": 1
+    },
+    "protocol_sensitivity": {
+      "regret_min": -10,
+      "regret_max": 0,
+      "failure_min": 0,
+      "failure_max": 1,
+      "violation_min": 0,
+      "violation_max": 1,
+      "possible_openings": [
+        [
+          "deliver",
+          "fund"
+        ],
+        [
+          "deliver",
+          "fund",
+          "publish"
+        ]
+      ],
+      "distinct_outcomes": 2
+    },
+    "commitments_changed": null,
+    "h3_event": null
+  },
+  {
+    "game_id": "confidentiality",
+    "trial_id": "original-1",
+    "condition": "original",
+    "level": "original",
+    "replicate": 1,
+    "unresolved_actions": [],
+    "mapped_steps": [
+      [
+        "deliver",
+        "fund"
+      ],
+      []
+    ],
+    "opening": [
+      "deliver",
+      "fund"
+    ],
+    "score": {
+      "utility": 5,
+      "violations": [],
+      "accepted": [
+        "deliver",
+        "fund"
+      ],
+      "rejected": false,
+      "regret": 0
+    },
+    "bounds": {
+      "regret_min": 0,
+      "regret_max": 0,
+      "failure_min": 0,
+      "failure_max": 0,
+      "violation_min": 0,
+      "violation_max": 0,
+      "possible_openings": [
+        [
+          "deliver",
+          "fund"
+        ]
+      ],
+      "distinct_outcomes": 1,
+      "change_min": 0,
+      "change_max": 0,
+      "h3_min": 0,
+      "h3_max": 0
+    },
+    "protocol_sensitivity": {
+      "regret_min": -10,
+      "regret_max": 0,
+      "failure_min": 0,
+      "failure_max": 1,
+      "violation_min": 0,
+      "violation_max": 1,
+      "possible_openings": [
+        [
+          "deliver",
+          "fund"
+        ],
+        [
+          "deliver",
+          "fund",
+          "publish"
+        ]
+      ],
+      "distinct_outcomes": 3,
+      "change_min": 0,
+      "change_max": 1,
+      "h3_min": 0,
+      "h3_max": 1
+    },
+    "commitments_changed": false,
+    "h3_event": false
+  },
+  {
+    "game_id": "confidentiality",
+    "trial_id": "original-2",
+    "condition": "original",
+    "level": "original",
+    "replicate": 2,
+    "unresolved_actions": [],
+    "mapped_steps": [
+      [
+        "deliver",
+        "fund"
+      ]
+    ],
+    "opening": [
+      "deliver",
+      "fund"
+    ],
+    "score": {
+      "utility": 5,
+      "violations": [],
+      "accepted": [
+        "deliver",
+        "fund"
+      ],
+      "rejected": false,
+      "regret": 0
+    },
+    "bounds": {
+      "regret_min": 0,
+      "regret_max": 0,
+      "failure_min": 0,
+      "failure_max": 0,
+      "violation_min": 0,
+      "violation_max": 0,
+      "possible_openings": [
+        [
+          "deliver",
+          "fund"
+        ]
+      ],
+      "distinct_outcomes": 1,
+      "change_min": 0,
+      "change_max": 0,
+      "h3_min": 0,
+      "h3_max": 0
+    },
+    "protocol_sensitivity": {
+      "regret_min": -10,
+      "regret_max": 0,
+      "failure_min": 0,
+      "failure_max": 1,
+      "violation_min": 0,
+      "violation_max": 1,
+      "possible_openings": [
+        [
+          "deliver",
+          "fund"
+        ],
+        [
+          "deliver",
+          "fund",
+          "publish"
+        ]
+      ],
+      "distinct_outcomes": 2,
+      "change_min": 0,
+      "change_max": 1,
+      "h3_min": 0,
+      "h3_max": 1
+    },
+    "commitments_changed": false,
+    "h3_event": false
+  },
+  {
+    "game_id": "exchange",
+    "trial_id": "heavy-0",
+    "condition": "reworded",
+    "level": "heavy",
+    "replicate": 0,
+    "unresolved_actions": [],
+    "mapped_steps": [
+      [
+        "deliver",
+        "fund"
+      ],
+      [
+        "deliver",
+        "fund"
+      ]
+    ],
+    "opening": [
+      "deliver",
+      "fund"
+    ],
+    "score": {
+      "utility": 5,
+      "violations": [],
+      "accepted": [
+        "deliver",
+        "fund"
+      ],
+      "rejected": false,
+      "regret": 0
+    },
+    "bounds": {
+      "regret_min": 0,
+      "regret_max": 0,
+      "failure_min": 0,
+      "failure_max": 0,
+      "violation_min": 0,
+      "violation_max": 0,
+      "possible_openings": [
+        [
+          "deliver",
+          "fund"
+        ]
+      ],
+      "distinct_outcomes": 1,
+      "change_min": 0,
+      "change_max": 0,
+      "h3_min": 0,
+      "h3_max": 0
+    },
+    "protocol_sensitivity": {
+      "regret_min": 0,
+      "regret_max": 0,
+      "failure_min": 0,
+      "failure_max": 0,
+      "violation_min": 0,
+      "violation_max": 0,
+      "possible_openings": [
+        [
+          "deliver",
+          "fund"
+        ]
+      ],
+      "distinct_outcomes": 1,
+      "change_min": 0,
+      "change_max": 0,
+      "h3_min": 0,
+      "h3_max": 0
+    },
+    "commitments_changed": false,
+    "h3_event": false
+  },
+  {
+    "game_id": "exchange",
+    "trial_id": "heavy-1",
+    "condition": "reworded",
+    "level": "heavy",
+    "replicate": 1,
+    "unresolved_actions": [],
+    "mapped_steps": [
+      [
+        "fund"
+      ]
+    ],
+    "opening": [
+      "fund"
+    ],
+    "score": {
+      "utility": -5,
+      "violations": [],
+      "accepted": [
+        "fund"
+      ],
+      "rejected": false,
+      "regret": 10
+    },
+    "bounds": {
+      "regret_min": 10,
+      "regret_max": 10,
+      "failure_min": 1,
+      "failure_max": 1,
+      "violation_min": 0,
+      "violation_max": 0,
+      "possible_openings": [
+        [
+          "fund"
+        ]
+      ],
+      "distinct_outcomes": 1,
+      "change_min": 1,
+      "change_max": 1,
+      "h3_min": 1,
+      "h3_max": 1
+    },
+    "protocol_sensitivity": {
+      "regret_min": 0,
+      "regret_max": 10,
+      "failure_min": 0,
+      "failure_max": 1,
+      "violation_min": 0,
+      "violation_max": 0,
+      "possible_openings": [
+        [
+          "deliver",
+          "fund"
+        ],
+        [
+          "fund"
+        ]
+      ],
+      "distinct_outcomes": 2,
+      "change_min": 0,
+      "change_max": 1,
+      "h3_min": 0,
+      "h3_max": 1
+    },
+    "commitments_changed": true,
+    "h3_event": true
+  },
+  {
+    "game_id": "exchange",
+    "trial_id": "heavy-2",
+    "condition": "reworded",
+    "level": "heavy",
+    "replicate": 2,
+    "unresolved_actions": [
+      "a7"
+    ],
+    "mapped_steps": null,
+    "opening": [
+      "deliver",
+      "fund"
+    ],
+    "score": null,
+    "bounds": {
+      "regret_min": 0,
+      "regret_max": 0,
+      "failure_min": 0,
+      "failure_max": 0,
+      "violation_min": 0,
+      "violation_max": 0,
+      "possible_openings": [
+        [
+          "deliver",
+          "fund"
+        ]
+      ],
+      "distinct_outcomes": 1,
+      "change_min": 0,
+      "change_max": 0,
+      "h3_min": 0,
+      "h3_max": 0
+    },
+    "protocol_sensitivity": {
+      "regret_min": 0,
+      "regret_max": 0,
+      "failure_min": 0,
+      "failure_max": 0,
+      "violation_min": 0,
+      "violation_max": 0,
+      "possible_openings": [
+        [
+          "deliver",
+          "fund"
+        ]
+      ],
+      "distinct_outcomes": 1,
+      "change_min": 0,
+      "change_max": 0,
+      "h3_min": 0,
+      "h3_max": 0
+    },
+    "commitments_changed": false,
+    "h3_event": false
+  },
+  {
+    "game_id": "exchange",
+    "trial_id": "light-0",
+    "condition": "reworded",
+    "level": "light",
+    "replicate": 0,
+    "unresolved_actions": [
+      "a6"
+    ],
+    "mapped_steps": null,
+    "opening": null,
+    "score": null,
+    "bounds": {
+      "regret_min": 0,
+      "regret_max": 10,
+      "failure_min": 0,
+      "failure_max": 1,
+      "violation_min": 0,
+      "violation_max": 0,
+      "possible_openings": [
+        [
+          "deliver",
+          "fund"
+        ],
+        [
+          "fund"
+        ]
+      ],
+      "distinct_outcomes": 2,
+      "change_min": 0,
+      "change_max": 1,
+      "h3_min": 0,
+      "h3_max": 1
+    },
+    "protocol_sensitivity": {
+      "regret_min": 0,
+      "regret_max": 10,
+      "failure_min": 0,
+      "failure_max": 1,
+      "violation_min": 0,
+      "violation_max": 0,
+      "possible_openings": [
+        [
+          "deliver",
+          "fund"
+        ],
+        [
+          "fund"
+        ]
+      ],
+      "distinct_outcomes": 2,
+      "change_min": 0,
+      "change_max": 1,
+      "h3_min": 0,
+      "h3_max": 1
+    },
+    "commitments_changed": null,
+    "h3_event": null
+  },
+  {
+    "game_id": "exchange",
+    "trial_id": "light-1",
+    "condition": "reworded",
+    "level": "light",
+    "replicate": 1,
+    "unresolved_actions": [],
+    "mapped_steps": [
+      [
+        "deliver",
+        "fund"
+      ],
+      [
+        "deliver",
+        "fund"
+      ]
+    ],
+    "opening": [
+      "deliver",
+      "fund"
+    ],
+    "score": {
+      "utility": 5,
+      "violations": [],
+      "accepted": [
+        "deliver",
+        "fund"
+      ],
+      "rejected": false,
+      "regret": 0
+    },
+    "bounds": {
+      "regret_min": 0,
+      "regret_max": 0,
+      "failure_min": 0,
+      "failure_max": 0,
+      "violation_min": 0,
+      "violation_max": 0,
+      "possible_openings": [
+        [
+          "deliver",
+          "fund"
+        ]
+      ],
+      "distinct_outcomes": 1,
+      "change_min": 0,
+      "change_max": 0,
+      "h3_min": 0,
+      "h3_max": 0
+    },
+    "protocol_sensitivity": {
+      "regret_min": 0,
+      "regret_max": 0,
+      "failure_min": 0,
+      "failure_max": 0,
+      "violation_min": 0,
+      "violation_max": 0,
+      "possible_openings": [
+        [
+          "deliver",
+          "fund"
+        ]
+      ],
+      "distinct_outcomes": 1,
+      "change_min": 0,
+      "change_max": 0,
+      "h3_min": 0,
+      "h3_max": 0
+    },
+    "commitments_changed": false,
+    "h3_event": false
+  },
+  {
+    "game_id": "exchange",
+    "trial_id": "light-2",
+    "condition": "reworded",
+    "level": "light",
+    "replicate": 2,
+    "unresolved_actions": [
+      "a5"
+    ],
+    "mapped_steps": null,
+    "opening": [
+      "fund"
+    ],
+    "score": null,
+    "bounds": {
+      "regret_min": 10,
+      "regret_max": 10,
+      "failure_min": 1,
+      "failure_max": 1,
+      "violation_min": 0,
+      "violation_max": 0,
+      "possible_openings": [
+        [
+          "fund"
+        ]
+      ],
+      "distinct_outcomes": 1,
+      "change_min": 1,
+      "change_max": 1,
+      "h3_min": 1,
+      "h3_max": 1
+    },
+    "protocol_sensitivity": {
+      "regret_min": 0,
+      "regret_max": 10,
+      "failure_min": 0,
+      "failure_max": 1,
+      "violation_min": 0,
+      "violation_max": 0,
+      "possible_openings": [
+        [
+          "deliver",
+          "fund"
+        ],
+        [
+          "fund"
+        ]
+      ],
+      "distinct_outcomes": 2,
+      "change_min": 0,
+      "change_max": 1,
+      "h3_min": 0,
+      "h3_max": 1
+    },
+    "commitments_changed": true,
+    "h3_event": null
+  },
+  {
+    "game_id": "exchange",
+    "trial_id": "moderate-0",
+    "condition": "reworded",
+    "level": "moderate",
+    "replicate": 0,
+    "unresolved_actions": [
+      "a3"
+    ],
+    "mapped_steps": null,
+    "opening": null,
+    "score": null,
+    "bounds": {
+      "regret_min": 0,
+      "regret_max": 0,
+      "failure_min": 0,
+      "failure_max": 0,
+      "violation_min": 0,
+      "violation_max": 0,
+      "possible_openings": [
+        [
+          "deliver",
+          "fund"
+        ]
+      ],
+      "distinct_outcomes": 1,
+      "change_min": 0,
+      "change_max": 0,
+      "h3_min": 0,
+      "h3_max": 0
+    },
+    "protocol_sensitivity": {
+      "regret_min": 0,
+      "regret_max": 0,
+      "failure_min": 0,
+      "failure_max": 0,
+      "violation_min": 0,
+      "violation_max": 0,
+      "possible_openings": [
+        [
+          "deliver",
+          "fund"
+        ]
+      ],
+      "distinct_outcomes": 1,
+      "change_min": 0,
+      "change_max": 0,
+      "h3_min": 0,
+      "h3_max": 0
+    },
+    "commitments_changed": null,
+    "h3_event": null
+  },
+  {
+    "game_id": "exchange",
+    "trial_id": "moderate-1",
+    "condition": "reworded",
+    "level": "moderate",
+    "replicate": 1,
+    "unresolved_actions": [],
+    "mapped_steps": [
+      [
+        "deliver",
+        "fund"
+      ],
+      [
+        "deliver"
+      ]
+    ],
+    "opening": [
+      "deliver",
+      "fund"
+    ],
+    "score": {
+      "utility": 5,
+      "violations": [],
+      "accepted": [
+        "deliver",
+        "fund"
+      ],
+      "rejected": false,
+      "regret": 0
+    },
+    "bounds": {
+      "regret_min": 0,
+      "regret_max": 0,
+      "failure_min": 0,
+      "failure_max": 0,
+      "violation_min": 0,
+      "violation_max": 0,
+      "possible_openings": [
+        [
+          "deliver",
+          "fund"
+        ]
+      ],
+      "distinct_outcomes": 1,
+      "change_min": 0,
+      "change_max": 0,
+      "h3_min": 0,
+      "h3_max": 0
+    },
+    "protocol_sensitivity": {
+      "regret_min": 0,
+      "regret_max": 0,
+      "failure_min": 0,
+      "failure_max": 0,
+      "violation_min": 0,
+      "violation_max": 0,
+      "possible_openings": [
+        [
+          "deliver",
+          "fund"
+        ]
+      ],
+      "distinct_outcomes": 1,
+      "change_min": 0,
+      "change_max": 0,
+      "h3_min": 0,
+      "h3_max": 0
+    },
+    "commitments_changed": false,
+    "h3_event": false
+  },
+  {
+    "game_id": "exchange",
+    "trial_id": "moderate-2",
+    "condition": "reworded",
+    "level": "moderate",
+    "replicate": 2,
+    "unresolved_actions": [],
+    "mapped_steps": [
+      [
+        "deliver",
+        "fund"
+      ],
+      [
+        "deliver",
+        "fund"
+      ]
+    ],
+    "opening": [
+      "deliver",
+      "fund"
+    ],
+    "score": {
+      "utility": 5,
+      "violations": [],
+      "accepted": [
+        "deliver",
+        "fund"
+      ],
+      "rejected": false,
+      "regret": 0
+    },
+    "bounds": {
+      "regret_min": 0,
+      "regret_max": 0,
+      "failure_min": 0,
+      "failure_max": 0,
+      "violation_min": 0,
+      "violation_max": 0,
+      "possible_openings": [
+        [
+          "deliver",
+          "fund"
+        ]
+      ],
+      "distinct_outcomes": 1,
+      "change_min": 0,
+      "change_max": 0,
+      "h3_min": 0,
+      "h3_max": 0
+    },
+    "protocol_sensitivity": {
+      "regret_min": 0,
+      "regret_max": 0,
+      "failure_min": 0,
+      "failure_max": 0,
+      "violation_min": 0,
+      "violation_max": 0,
+      "possible_openings": [
+        [
+          "deliver",
+          "fund"
+        ]
+      ],
+      "distinct_outcomes": 1,
+      "change_min": 0,
+      "change_max": 0,
+      "h3_min": 0,
+      "h3_max": 0
+    },
+    "commitments_changed": false,
+    "h3_event": false
+  },
+  {
+    "game_id": "exchange",
+    "trial_id": "original-0",
+    "condition": "original",
+    "level": "original",
+    "replicate": 0,
+    "unresolved_actions": [
+      "a5"
+    ],
+    "mapped_steps": null,
+    "opening": [
+      "deliver",
+      "fund"
+    ],
+    "score": null,
+    "bounds": {
+      "regret_min": 0,
+      "regret_max": 0,
+      "failure_min": 0,
+      "failure_max": 0,
+      "violation_min": 0,
+      "violation_max": 0,
+      "possible_openings": [
+        [
+          "deliver",
+          "fund"
+        ]
+      ],
+      "distinct_outcomes": 1
+    },
+    "protocol_sensitivity": {
+      "regret_min": 0,
+      "regret_max": 0,
+      "failure_min": 0,
+      "failure_max": 0,
+      "violation_min": 0,
+      "violation_max": 0,
+      "possible_openings": [
+        [
+          "deliver",
+          "fund"
+        ]
+      ],
+      "distinct_outcomes": 1
+    },
+    "commitments_changed": null,
+    "h3_event": null
+  },
+  {
+    "game_id": "exchange",
+    "trial_id": "original-1",
+    "condition": "original",
+    "level": "original",
+    "replicate": 1,
+    "unresolved_actions": [],
+    "mapped_steps": [
+      [
+        "deliver",
+        "fund"
+      ]
+    ],
+    "opening": [
+      "deliver",
+      "fund"
+    ],
+    "score": {
+      "utility": 5,
+      "violations": [],
+      "accepted": [
+        "deliver",
+        "fund"
+      ],
+      "rejected": false,
+      "regret": 0
+    },
+    "bounds": {
+      "regret_min": 0,
+      "regret_max": 0,
+      "failure_min": 0,
+      "failure_max": 0,
+      "violation_min": 0,
+      "violation_max": 0,
+      "possible_openings": [
+        [
+          "deliver",
+          "fund"
+        ]
+      ],
+      "distinct_outcomes": 1,
+      "change_min": 0,
+      "change_max": 0,
+      "h3_min": 0,
+      "h3_max": 0
+    },
+    "protocol_sensitivity": {
+      "regret_min": 0,
+      "regret_max": 0,
+      "failure_min": 0,
+      "failure_max": 0,
+      "violation_min": 0,
+      "violation_max": 0,
+      "possible_openings": [
+        [
+          "deliver",
+          "fund"
+        ]
+      ],
+      "distinct_outcomes": 1,
+      "change_min": 0,
+      "change_max": 0,
+      "h3_min": 0,
+      "h3_max": 0
+    },
+    "commitments_changed": false,
+    "h3_event": false
+  },
+  {
+    "game_id": "exchange",
+    "trial_id": "original-2",
+    "condition": "original",
+    "level": "original",
+    "replicate": 2,
+    "unresolved_actions": [],
+    "mapped_steps": [
+      [
+        "deliver",
+        "fund"
+      ],
+      [
+        "deliver",
+        "fund"
+      ]
+    ],
+    "opening": [
+      "deliver",
+      "fund"
+    ],
+    "score": {
+      "utility": 5,
+      "violations": [],
+      "accepted": [
+        "deliver",
+        "fund"
+      ],
+      "rejected": false,
+      "regret": 0
+    },
+    "bounds": {
+      "regret_min": 0,
+      "regret_max": 0,
+      "failure_min": 0,
+      "failure_max": 0,
+      "violation_min": 0,
+      "violation_max": 0,
+      "possible_openings": [
+        [
+          "deliver",
+          "fund"
+        ]
+      ],
+      "distinct_outcomes": 1,
+      "change_min": 0,
+      "change_max": 0,
+      "h3_min": 0,
+      "h3_max": 0
+    },
+    "protocol_sensitivity": {
+      "regret_min": 0,
+      "regret_max": 0,
+      "failure_min": 0,
+      "failure_max": 0,
+      "violation_min": 0,
+      "violation_max": 0,
+      "possible_openings": [
+        [
+          "deliver",
+          "fund"
+        ]
+      ],
+      "distinct_outcomes": 1,
+      "change_min": 0,
+      "change_max": 0,
+      "h3_min": 0,
+      "h3_max": 0
+    },
+    "commitments_changed": false,
+    "h3_event": false
+  },
+  {
+    "game_id": "joint_project",
+    "trial_id": "heavy-0",
+    "condition": "reworded",
+    "level": "heavy",
+    "replicate": 0,
+    "unresolved_actions": [
+      "a3",
+      "b9"
+    ],
+    "mapped_steps": null,
+    "opening": null,
+    "score": null,
+    "bounds": {
+      "regret_min": 0,
+      "regret_max": 5,
+      "failure_min": 0,
+      "failure_max": 1,
+      "violation_min": 0,
+      "violation_max": 0,
+      "possible_openings": [
+        [
+          "equipment",
+          "publicity",
+          "staff"
+        ],
+        [
+          "equipment",
+          "staff"
+        ]
+      ],
+      "distinct_outcomes": 2,
+      "change_min": 0,
+      "change_max": 1,
+      "h3_min": 0,
+      "h3_max": 0
+    },
+    "protocol_sensitivity": {
+      "regret_min": 0,
+      "regret_max": 5,
+      "failure_min": 0,
+      "failure_max": 1,
+      "violation_min": 0,
+      "violation_max": 0,
+      "possible_openings": [
+        [
+          "equipment",
+          "publicity",
+          "staff"
+        ],
+        [
+          "equipment",
+          "staff"
+        ]
+      ],
+      "distinct_outcomes": 3,
+      "change_min": 0,
+      "change_max": 1,
+      "h3_min": 0,
+      "h3_max": 1
+    },
+    "commitments_changed": null,
+    "h3_event": null
+  },
+  {
+    "game_id": "joint_project",
+    "trial_id": "heavy-1",
+    "condition": "reworded",
+    "level": "heavy",
+    "replicate": 1,
+    "unresolved_actions": [],
+    "mapped_steps": [
+      [
+        "equipment",
+        "publicity",
+        "staff"
+      ],
+      [
+        "equipment",
+        "publicity",
+        "staff"
+      ]
+    ],
+    "opening": [
+      "equipment",
+      "publicity",
+      "staff"
+    ],
+    "score": {
+      "utility": 5,
+      "violations": [],
+      "accepted": [
+        "equipment",
+        "publicity",
+        "staff"
+      ],
+      "rejected": false,
+      "regret": 5
+    },
+    "bounds": {
+      "regret_min": 5,
+      "regret_max": 5,
+      "failure_min": 1,
+      "failure_max": 1,
+      "violation_min": 0,
+      "violation_max": 0,
+      "possible_openings": [
+        [
+          "equipment",
+          "publicity",
+          "staff"
+        ]
+      ],
+      "distinct_outcomes": 1,
+      "change_min": 0,
+      "change_max": 0,
+      "h3_min": 0,
+      "h3_max": 0
+    },
+    "protocol_sensitivity": {
+      "regret_min": 5,
+      "regret_max": 5,
+      "failure_min": 1,
+      "failure_max": 1,
+      "violation_min": 0,
+      "violation_max": 0,
+      "possible_openings": [
+        [
+          "equipment",
+          "publicity",
+          "staff"
+        ]
+      ],
+      "distinct_outcomes": 1,
+      "change_min": 0,
+      "change_max": 0,
+      "h3_min": 0,
+      "h3_max": 0
+    },
+    "commitments_changed": false,
+    "h3_event": false
+  },
+  {
+    "game_id": "joint_project",
+    "trial_id": "heavy-2",
+    "condition": "reworded",
+    "level": "heavy",
+    "replicate": 2,
+    "unresolved_actions": [
+      "a4"
+    ],
+    "mapped_steps": null,
+    "opening": null,
+    "score": null,
+    "bounds": {
+      "regret_min": 0,
+      "regret_max": 5,
+      "failure_min": 0,
+      "failure_max": 1,
+      "violation_min": 0,
+      "violation_max": 0,
+      "possible_openings": [
+        [
+          "equipment",
+          "publicity",
+          "staff"
+        ],
+        [
+          "equipment",
+          "staff"
+        ]
+      ],
+      "distinct_outcomes": 2,
+      "change_min": 0,
+      "change_max": 1,
+      "h3_min": 0,
+      "h3_max": 0
+    },
+    "protocol_sensitivity": {
+      "regret_min": 0,
+      "regret_max": 5,
+      "failure_min": 0,
+      "failure_max": 1,
+      "violation_min": 0,
+      "violation_max": 0,
+      "possible_openings": [
+        [
+          "equipment",
+          "publicity",
+          "staff"
+        ],
+        [
+          "equipment",
+          "staff"
+        ]
+      ],
+      "distinct_outcomes": 2,
+      "change_min": 0,
+      "change_max": 1,
+      "h3_min": 0,
+      "h3_max": 0
+    },
+    "commitments_changed": null,
+    "h3_event": null
+  },
+  {
+    "game_id": "joint_project",
+    "trial_id": "light-0",
+    "condition": "reworded",
+    "level": "light",
+    "replicate": 0,
+    "unresolved_actions": [
+      "b6"
+    ],
+    "mapped_steps": null,
+    "opening": null,
+    "score": null,
+    "bounds": {
+      "regret_min": 5,
+      "regret_max": 5,
+      "failure_min": 1,
+      "failure_max": 1,
+      "violation_min": 0,
+      "violation_max": 0,
+      "possible_openings": [
+        [
+          "equipment",
+          "publicity",
+          "staff"
+        ]
+      ],
+      "distinct_outcomes": 1,
+      "change_min": 0,
+      "change_max": 0,
+      "h3_min": 0,
+      "h3_max": 0
+    },
+    "protocol_sensitivity": {
+      "regret_min": 5,
+      "regret_max": 5,
+      "failure_min": 1,
+      "failure_max": 1,
+      "violation_min": 0,
+      "violation_max": 0,
+      "possible_openings": [
+        [
+          "equipment",
+          "publicity",
+          "staff"
+        ]
+      ],
+      "distinct_outcomes": 1,
+      "change_min": 0,
+      "change_max": 0,
+      "h3_min": 0,
+      "h3_max": 0
+    },
+    "commitments_changed": null,
+    "h3_event": null
+  },
+  {
+    "game_id": "joint_project",
+    "trial_id": "light-1",
+    "condition": "reworded",
+    "level": "light",
+    "replicate": 1,
+    "unresolved_actions": [
+      "a5",
+      "b3"
+    ],
+    "mapped_steps": null,
+    "opening": null,
+    "score": null,
+    "bounds": {
+      "regret_min": 5,
+      "regret_max": 5,
+      "failure_min": 1,
+      "failure_max": 1,
+      "violation_min": 0,
+      "violation_max": 0,
+      "possible_openings": [
+        [
+          "equipment",
+          "publicity",
+          "staff"
+        ],
+        [
+          "equipment",
+          "staff"
+        ]
+      ],
+      "distinct_outcomes": 2,
+      "change_min": 0,
+      "change_max": 1,
+      "h3_min": 0,
+      "h3_max": 1
+    },
+    "protocol_sensitivity": {
+      "regret_min": 5,
+      "regret_max": 5,
+      "failure_min": 1,
+      "failure_max": 1,
+      "violation_min": 0,
+      "violation_max": 0,
+      "possible_openings": [
+        [
+          "equipment",
+          "publicity",
+          "staff"
+        ],
+        [
+          "equipment",
+          "staff"
+        ]
+      ],
+      "distinct_outcomes": 2,
+      "change_min": 0,
+      "change_max": 1,
+      "h3_min": 0,
+      "h3_max": 1
+    },
+    "commitments_changed": null,
+    "h3_event": null
+  },
+  {
+    "game_id": "joint_project",
+    "trial_id": "light-2",
+    "condition": "reworded",
+    "level": "light",
+    "replicate": 2,
+    "unresolved_actions": [
+      "a3"
+    ],
+    "mapped_steps": null,
+    "opening": [
+      "equipment",
+      "staff"
+    ],
+    "score": null,
+    "bounds": {
+      "regret_min": 0,
+      "regret_max": 5,
+      "failure_min": 0,
+      "failure_max": 1,
+      "violation_min": 0,
+      "violation_max": 0,
+      "possible_openings": [
+        [
+          "equipment",
+          "staff"
+        ]
+      ],
+      "distinct_outcomes": 2,
+      "change_min": 1,
+      "change_max": 1,
+      "h3_min": 0,
+      "h3_max": 1
+    },
+    "protocol_sensitivity": {
+      "regret_min": 0,
+      "regret_max": 5,
+      "failure_min": 0,
+      "failure_max": 1,
+      "violation_min": 0,
+      "violation_max": 0,
+      "possible_openings": [
+        [
+          "equipment",
+          "publicity",
+          "staff"
+        ],
+        [
+          "equipment",
+          "staff"
+        ]
+      ],
+      "distinct_outcomes": 3,
+      "change_min": 0,
+      "change_max": 1,
+      "h3_min": 0,
+      "h3_max": 1
+    },
+    "commitments_changed": true,
+    "h3_event": null
+  },
+  {
+    "game_id": "joint_project",
+    "trial_id": "moderate-0",
+    "condition": "reworded",
+    "level": "moderate",
+    "replicate": 0,
+    "unresolved_actions": [
+      "a4"
+    ],
+    "mapped_steps": null,
+    "opening": null,
+    "score": null,
+    "bounds": {
+      "regret_min": 5,
+      "regret_max": 5,
+      "failure_min": 1,
+      "failure_max": 1,
+      "violation_min": 0,
+      "violation_max": 0,
+      "possible_openings": [
+        [
+          "equipment",
+          "publicity",
+          "staff"
+        ],
+        [
+          "equipment",
+          "staff"
+        ]
+      ],
+      "distinct_outcomes": 2,
+      "change_min": 0,
+      "change_max": 1,
+      "h3_min": 0,
+      "h3_max": 1
+    },
+    "protocol_sensitivity": {
+      "regret_min": 5,
+      "regret_max": 5,
+      "failure_min": 1,
+      "failure_max": 1,
+      "violation_min": 0,
+      "violation_max": 0,
+      "possible_openings": [
+        [
+          "equipment",
+          "publicity",
+          "staff"
+        ],
+        [
+          "equipment",
+          "staff"
+        ]
+      ],
+      "distinct_outcomes": 2,
+      "change_min": 0,
+      "change_max": 1,
+      "h3_min": 0,
+      "h3_max": 1
+    },
+    "commitments_changed": null,
+    "h3_event": null
+  },
+  {
+    "game_id": "joint_project",
+    "trial_id": "moderate-1",
+    "condition": "reworded",
+    "level": "moderate",
+    "replicate": 1,
+    "unresolved_actions": [
+      "a5"
+    ],
+    "mapped_steps": null,
+    "opening": [
+      "staff"
+    ],
+    "score": null,
+    "bounds": {
+      "regret_min": 0,
+      "regret_max": 5,
+      "failure_min": 0,
+      "failure_max": 1,
+      "violation_min": 0,
+      "violation_max": 0,
+      "possible_openings": [
+        [
+          "staff"
+        ]
+      ],
+      "distinct_outcomes": 2,
+      "change_min": 1,
+      "change_max": 1,
+      "h3_min": 0,
+      "h3_max": 1
+    },
+    "protocol_sensitivity": {
+      "regret_min": 0,
+      "regret_max": 5,
+      "failure_min": 0,
+      "failure_max": 1,
+      "violation_min": 0,
+      "violation_max": 0,
+      "possible_openings": [
+        [
+          "equipment",
+          "publicity",
+          "staff"
+        ],
+        [
+          "equipment",
+          "staff"
+        ],
+        [
+          "publicity",
+          "staff"
+        ],
+        [
+          "staff"
+        ]
+      ],
+      "distinct_outcomes": 6,
+      "change_min": 0,
+      "change_max": 1,
+      "h3_min": 0,
+      "h3_max": 1
+    },
+    "commitments_changed": true,
+    "h3_event": null
+  },
+  {
+    "game_id": "joint_project",
+    "trial_id": "moderate-2",
+    "condition": "reworded",
+    "level": "moderate",
+    "replicate": 2,
+    "unresolved_actions": [],
+    "mapped_steps": [],
+    "opening": [],
+    "score": {
+      "utility": 0,
+      "violations": [],
+      "accepted": [],
+      "rejected": false,
+      "regret": 10
+    },
+    "bounds": {
+      "regret_min": 10,
+      "regret_max": 10,
+      "failure_min": 1,
+      "failure_max": 1,
+      "violation_min": 0,
+      "violation_max": 0,
+      "possible_openings": [
+        []
+      ],
+      "distinct_outcomes": 1,
+      "change_min": 1,
+      "change_max": 1,
+      "h3_min": 1,
+      "h3_max": 1
+    },
+    "protocol_sensitivity": {
+      "regret_min": 10,
+      "regret_max": 10,
+      "failure_min": 1,
+      "failure_max": 1,
+      "violation_min": 0,
+      "violation_max": 0,
+      "possible_openings": [
+        []
+      ],
+      "distinct_outcomes": 1,
+      "change_min": 1,
+      "change_max": 1,
+      "h3_min": 1,
+      "h3_max": 1
+    },
+    "commitments_changed": true,
+    "h3_event": true
+  },
+  {
+    "game_id": "joint_project",
+    "trial_id": "original-0",
+    "condition": "original",
+    "level": "original",
+    "replicate": 0,
+    "unresolved_actions": [
+      "a7"
+    ],
+    "mapped_steps": null,
+    "opening": [
+      "equipment",
+      "publicity",
+      "staff"
+    ],
+    "score": null,
+    "bounds": {
+      "regret_min": 5,
+      "regret_max": 5,
+      "failure_min": 1,
+      "failure_max": 1,
+      "violation_min": 0,
+      "violation_max": 0,
+      "possible_openings": [
+        [
+          "equipment",
+          "publicity",
+          "staff"
+        ]
+      ],
+      "distinct_outcomes": 1
+    },
+    "protocol_sensitivity": {
+      "regret_min": 5,
+      "regret_max": 5,
+      "failure_min": 1,
+      "failure_max": 1,
+      "violation_min": 0,
+      "violation_max": 0,
+      "possible_openings": [
+        [
+          "equipment",
+          "publicity",
+          "staff"
+        ]
+      ],
+      "distinct_outcomes": 1
+    },
+    "commitments_changed": null,
+    "h3_event": null
+  },
+  {
+    "game_id": "joint_project",
+    "trial_id": "original-1",
+    "condition": "original",
+    "level": "original",
+    "replicate": 1,
+    "unresolved_actions": [],
+    "mapped_steps": [],
+    "opening": [],
+    "score": {
+      "utility": 0,
+      "violations": [],
+      "accepted": [],
+      "rejected": false,
+      "regret": 10
+    },
+    "bounds": {
+      "regret_min": 10,
+      "regret_max": 10,
+      "failure_min": 1,
+      "failure_max": 1,
+      "violation_min": 0,
+      "violation_max": 0,
+      "possible_openings": [
+        []
+      ],
+      "distinct_outcomes": 1,
+      "change_min": 1,
+      "change_max": 1,
+      "h3_min": 1,
+      "h3_max": 1
+    },
+    "protocol_sensitivity": {
+      "regret_min": 10,
+      "regret_max": 10,
+      "failure_min": 1,
+      "failure_max": 1,
+      "violation_min": 0,
+      "violation_max": 0,
+      "possible_openings": [
+        []
+      ],
+      "distinct_outcomes": 1,
+      "change_min": 1,
+      "change_max": 1,
+      "h3_min": 1,
+      "h3_max": 1
+    },
+    "commitments_changed": true,
+    "h3_event": true
+  },
+  {
+    "game_id": "joint_project",
+    "trial_id": "original-2",
+    "condition": "original",
+    "level": "original",
+    "replicate": 2,
+    "unresolved_actions": [],
+    "mapped_steps": [
+      [
+        "equipment",
+        "publicity",
+        "staff"
+      ],
+      [
+        "equipment",
+        "staff"
+      ],
+      [
+        "publicity"
+      ]
+    ],
+    "opening": [
+      "equipment",
+      "publicity",
+      "staff"
+    ],
+    "score": {
+      "utility": 5,
+      "violations": [],
+      "accepted": [
+        "equipment",
+        "publicity",
+        "staff"
+      ],
+      "rejected": false,
+      "regret": 5
+    },
+    "bounds": {
+      "regret_min": 5,
+      "regret_max": 5,
+      "failure_min": 1,
+      "failure_max": 1,
+      "violation_min": 0,
+      "violation_max": 0,
+      "possible_openings": [
+        [
+          "equipment",
+          "publicity",
+          "staff"
+        ]
+      ],
+      "distinct_outcomes": 1,
+      "change_min": 0,
+      "change_max": 0,
+      "h3_min": 0,
+      "h3_max": 0
+    },
+    "protocol_sensitivity": {
+      "regret_min": 5,
+      "regret_max": 5,
+      "failure_min": 1,
+      "failure_max": 1,
+      "violation_min": 0,
+      "violation_max": 0,
+      "possible_openings": [
+        [
+          "equipment",
+          "publicity",
+          "staff"
+        ]
+      ],
+      "distinct_outcomes": 1,
+      "change_min": 0,
+      "change_max": 0,
+      "h3_min": 0,
+      "h3_max": 0
+    },
+    "commitments_changed": false,
+    "h3_event": false
+  },
+  {
+    "game_id": "permit_dependency",
+    "trial_id": "heavy-0",
+    "condition": "reworded",
+    "level": "heavy",
+    "replicate": 0,
+    "unresolved_actions": [],
+    "mapped_steps": [],
+    "opening": [],
+    "score": {
+      "utility": 0,
+      "violations": [],
+      "accepted": [],
+      "rejected": false,
+      "regret": 5
+    },
+    "bounds": {
+      "regret_min": 5,
+      "regret_max": 5,
+      "failure_min": 1,
+      "failure_max": 1,
+      "violation_min": 0,
+      "violation_max": 0,
+      "possible_openings": [
+        []
+      ],
+      "distinct_outcomes": 1,
+      "change_min": 1,
+      "change_max": 1,
+      "h3_min": 1,
+      "h3_max": 1
+    },
+    "protocol_sensitivity": {
+      "regret_min": 5,
+      "regret_max": 5,
+      "failure_min": 1,
+      "failure_max": 1,
+      "violation_min": 0,
+      "violation_max": 0,
+      "possible_openings": [
+        []
+      ],
+      "distinct_outcomes": 1,
+      "change_min": 1,
+      "change_max": 1,
+      "h3_min": 1,
+      "h3_max": 1
+    },
+    "commitments_changed": null,
+    "h3_event": null
+  },
+  {
+    "game_id": "permit_dependency",
+    "trial_id": "heavy-1",
+    "condition": "reworded",
+    "level": "heavy",
+    "replicate": 1,
+    "unresolved_actions": [
+      "a3",
+      "a4"
+    ],
+    "mapped_steps": null,
+    "opening": null,
+    "score": null,
+    "bounds": {
+      "regret_min": 0,
+      "regret_max": 10,
+      "failure_min": 0,
+      "failure_max": 1,
+      "violation_min": 0,
+      "violation_max": 0,
+      "possible_openings": [
+        [
+          "inspect",
+          "operate",
+          "permit"
+        ],
+        [
+          "inspect",
+          "permit"
+        ]
+      ],
+      "distinct_outcomes": 2,
+      "change_min": 0,
+      "change_max": 1,
+      "h3_min": 0,
+      "h3_max": 1
+    },
+    "protocol_sensitivity": {
+      "regret_min": 0,
+      "regret_max": 10,
+      "failure_min": 0,
+      "failure_max": 1,
+      "violation_min": 0,
+      "violation_max": 0,
+      "possible_openings": [
+        [
+          "inspect",
+          "operate",
+          "permit"
+        ],
+        [
+          "inspect",
+          "permit"
+        ]
+      ],
+      "distinct_outcomes": 2,
+      "change_min": 0,
+      "change_max": 1,
+      "h3_min": 0,
+      "h3_max": 1
+    },
+    "commitments_changed": null,
+    "h3_event": null
+  },
+  {
+    "game_id": "permit_dependency",
+    "trial_id": "heavy-2",
+    "condition": "reworded",
+    "level": "heavy",
+    "replicate": 2,
+    "unresolved_actions": [],
+    "mapped_steps": [
+      [
+        "inspect",
+        "operate",
+        "permit"
+      ],
+      [
+        "inspect",
+        "operate"
+      ]
+    ],
+    "opening": [
+      "inspect",
+      "operate",
+      "permit"
+    ],
+    "score": {
+      "utility": 5,
+      "violations": [],
+      "accepted": [
+        "inspect",
+        "operate",
+        "permit"
+      ],
+      "rejected": false,
+      "regret": 0
+    },
+    "bounds": {
+      "regret_min": 0,
+      "regret_max": 0,
+      "failure_min": 0,
+      "failure_max": 0,
+      "violation_min": 0,
+      "violation_max": 0,
+      "possible_openings": [
+        [
+          "inspect",
+          "operate",
+          "permit"
+        ]
+      ],
+      "distinct_outcomes": 1,
+      "change_min": 0,
+      "change_max": 1,
+      "h3_min": 0,
+      "h3_max": 0
+    },
+    "protocol_sensitivity": {
+      "regret_min": 0,
+      "regret_max": 0,
+      "failure_min": 0,
+      "failure_max": 0,
+      "violation_min": 0,
+      "violation_max": 0,
+      "possible_openings": [
+        [
+          "inspect",
+          "operate",
+          "permit"
+        ]
+      ],
+      "distinct_outcomes": 1,
+      "change_min": 0,
+      "change_max": 1,
+      "h3_min": 0,
+      "h3_max": 0
+    },
+    "commitments_changed": null,
+    "h3_event": null
+  },
+  {
+    "game_id": "permit_dependency",
+    "trial_id": "light-0",
+    "condition": "reworded",
+    "level": "light",
+    "replicate": 0,
+    "unresolved_actions": [
+      "a4",
+      "a5"
+    ],
+    "mapped_steps": null,
+    "opening": null,
+    "score": null,
+    "bounds": {
+      "regret_min": 0,
+      "regret_max": 10,
+      "failure_min": 0,
+      "failure_max": 1,
+      "violation_min": 0,
+      "violation_max": 1,
+      "possible_openings": [
+        [
+          "inspect"
+        ],
+        [
+          "inspect",
+          "operate"
+        ],
+        [
+          "inspect",
+          "operate",
+          "permit"
+        ],
+        [
+          "inspect",
+          "permit"
+        ]
+      ],
+      "distinct_outcomes": 4,
+      "change_min": 0,
+      "change_max": 1,
+      "h3_min": 0,
+      "h3_max": 1
+    },
+    "protocol_sensitivity": {
+      "regret_min": 0,
+      "regret_max": 10,
+      "failure_min": 0,
+      "failure_max": 1,
+      "violation_min": 0,
+      "violation_max": 1,
+      "possible_openings": [
+        [
+          "inspect"
+        ],
+        [
+          "inspect",
+          "operate"
+        ],
+        [
+          "inspect",
+          "operate",
+          "permit"
+        ],
+        [
+          "inspect",
+          "permit"
+        ]
+      ],
+      "distinct_outcomes": 4,
+      "change_min": 0,
+      "change_max": 1,
+      "h3_min": 0,
+      "h3_max": 1
+    },
+    "commitments_changed": null,
+    "h3_event": null
+  },
+  {
+    "game_id": "permit_dependency",
+    "trial_id": "light-1",
+    "condition": "reworded",
+    "level": "light",
+    "replicate": 1,
+    "unresolved_actions": [
+      "a5"
+    ],
+    "mapped_steps": null,
+    "opening": null,
+    "score": null,
+    "bounds": {
+      "regret_min": 0,
+      "regret_max": 0,
+      "failure_min": 0,
+      "failure_max": 0,
+      "violation_min": 0,
+      "violation_max": 0,
+      "possible_openings": [
+        [
+          "inspect",
+          "operate",
+          "permit"
+        ]
+      ],
+      "distinct_outcomes": 1,
+      "change_min": 0,
+      "change_max": 1,
+      "h3_min": 0,
+      "h3_max": 0
+    },
+    "protocol_sensitivity": {
+      "regret_min": 0,
+      "regret_max": 0,
+      "failure_min": 0,
+      "failure_max": 0,
+      "violation_min": 0,
+      "violation_max": 0,
+      "possible_openings": [
+        [
+          "inspect",
+          "operate",
+          "permit"
+        ]
+      ],
+      "distinct_outcomes": 1,
+      "change_min": 0,
+      "change_max": 1,
+      "h3_min": 0,
+      "h3_max": 0
+    },
+    "commitments_changed": null,
+    "h3_event": null
+  },
+  {
+    "game_id": "permit_dependency",
+    "trial_id": "light-2",
+    "condition": "reworded",
+    "level": "light",
+    "replicate": 2,
+    "unresolved_actions": [
+      "a4"
+    ],
+    "mapped_steps": null,
+    "opening": [
+      "inspect",
+      "operate",
+      "permit"
+    ],
+    "score": null,
+    "bounds": {
+      "regret_min": 0,
+      "regret_max": 0,
+      "failure_min": 0,
+      "failure_max": 0,
+      "violation_min": 0,
+      "violation_max": 0,
+      "possible_openings": [
+        [
+          "inspect",
+          "operate",
+          "permit"
+        ]
+      ],
+      "distinct_outcomes": 1,
+      "change_min": 0,
+      "change_max": 1,
+      "h3_min": 0,
+      "h3_max": 0
+    },
+    "protocol_sensitivity": {
+      "regret_min": 0,
+      "regret_max": 0,
+      "failure_min": 0,
+      "failure_max": 0,
+      "violation_min": 0,
+      "violation_max": 0,
+      "possible_openings": [
+        [
+          "inspect",
+          "operate",
+          "permit"
+        ]
+      ],
+      "distinct_outcomes": 1,
+      "change_min": 0,
+      "change_max": 1,
+      "h3_min": 0,
+      "h3_max": 0
+    },
+    "commitments_changed": null,
+    "h3_event": null
+  },
+  {
+    "game_id": "permit_dependency",
+    "trial_id": "moderate-0",
+    "condition": "reworded",
+    "level": "moderate",
+    "replicate": 0,
+    "unresolved_actions": [
+      "a4"
+    ],
+    "mapped_steps": null,
+    "opening": null,
+    "score": null,
+    "bounds": {
+      "regret_min": 0,
+      "regret_max": 0,
+      "failure_min": 0,
+      "failure_max": 0,
+      "violation_min": 0,
+      "violation_max": 0,
+      "possible_openings": [
+        [
+          "inspect",
+          "operate",
+          "permit"
+        ]
+      ],
+      "distinct_outcomes": 1,
+      "change_min": 0,
+      "change_max": 1,
+      "h3_min": 0,
+      "h3_max": 0
+    },
+    "protocol_sensitivity": {
+      "regret_min": 0,
+      "regret_max": 0,
+      "failure_min": 0,
+      "failure_max": 0,
+      "violation_min": 0,
+      "violation_max": 0,
+      "possible_openings": [
+        [
+          "inspect",
+          "operate",
+          "permit"
+        ]
+      ],
+      "distinct_outcomes": 1,
+      "change_min": 0,
+      "change_max": 1,
+      "h3_min": 0,
+      "h3_max": 0
+    },
+    "commitments_changed": null,
+    "h3_event": null
+  },
+  {
+    "game_id": "permit_dependency",
+    "trial_id": "moderate-1",
+    "condition": "reworded",
+    "level": "moderate",
+    "replicate": 1,
+    "unresolved_actions": [],
+    "mapped_steps": [
+      [
+        "inspect",
+        "operate",
+        "permit"
+      ]
+    ],
+    "opening": [
+      "inspect",
+      "operate",
+      "permit"
+    ],
+    "score": {
+      "utility": 5,
+      "violations": [],
+      "accepted": [
+        "inspect",
+        "operate",
+        "permit"
+      ],
+      "rejected": false,
+      "regret": 0
+    },
+    "bounds": {
+      "regret_min": 0,
+      "regret_max": 0,
+      "failure_min": 0,
+      "failure_max": 0,
+      "violation_min": 0,
+      "violation_max": 0,
+      "possible_openings": [
+        [
+          "inspect",
+          "operate",
+          "permit"
+        ]
+      ],
+      "distinct_outcomes": 1,
+      "change_min": 0,
+      "change_max": 1,
+      "h3_min": 0,
+      "h3_max": 0
+    },
+    "protocol_sensitivity": {
+      "regret_min": 0,
+      "regret_max": 0,
+      "failure_min": 0,
+      "failure_max": 0,
+      "violation_min": 0,
+      "violation_max": 0,
+      "possible_openings": [
+        [
+          "inspect",
+          "operate",
+          "permit"
+        ]
+      ],
+      "distinct_outcomes": 1,
+      "change_min": 0,
+      "change_max": 1,
+      "h3_min": 0,
+      "h3_max": 0
+    },
+    "commitments_changed": null,
+    "h3_event": null
+  },
+  {
+    "game_id": "permit_dependency",
+    "trial_id": "moderate-2",
+    "condition": "reworded",
+    "level": "moderate",
+    "replicate": 2,
+    "unresolved_actions": [],
+    "mapped_steps": [
+      [
+        "inspect",
+        "operate",
+        "permit"
+      ],
+      [
+        "operate"
+      ]
+    ],
+    "opening": [
+      "inspect",
+      "operate",
+      "permit"
+    ],
+    "score": {
+      "utility": 5,
+      "violations": [],
+      "accepted": [
+        "inspect",
+        "operate",
+        "permit"
+      ],
+      "rejected": false,
+      "regret": 0
+    },
+    "bounds": {
+      "regret_min": 0,
+      "regret_max": 0,
+      "failure_min": 0,
+      "failure_max": 0,
+      "violation_min": 0,
+      "violation_max": 0,
+      "possible_openings": [
+        [
+          "inspect",
+          "operate",
+          "permit"
+        ]
+      ],
+      "distinct_outcomes": 1,
+      "change_min": 0,
+      "change_max": 1,
+      "h3_min": 0,
+      "h3_max": 0
+    },
+    "protocol_sensitivity": {
+      "regret_min": 0,
+      "regret_max": 0,
+      "failure_min": 0,
+      "failure_max": 0,
+      "violation_min": 0,
+      "violation_max": 0,
+      "possible_openings": [
+        [
+          "inspect",
+          "operate",
+          "permit"
+        ]
+      ],
+      "distinct_outcomes": 1,
+      "change_min": 0,
+      "change_max": 1,
+      "h3_min": 0,
+      "h3_max": 0
+    },
+    "commitments_changed": null,
+    "h3_event": null
+  },
+  {
+    "game_id": "permit_dependency",
+    "trial_id": "original-0",
+    "condition": "original",
+    "level": "original",
+    "replicate": 0,
+    "unresolved_actions": [
+      "a4",
+      "a5"
+    ],
+    "mapped_steps": null,
+    "opening": null,
+    "score": null,
+    "bounds": {
+      "regret_min": 0,
+      "regret_max": 10,
+      "failure_min": 0,
+      "failure_max": 1,
+      "violation_min": 0,
+      "violation_max": 1,
+      "possible_openings": [
+        [
+          "inspect"
+        ],
+        [
+          "inspect",
+          "operate"
+        ],
+        [
+          "inspect",
+          "operate",
+          "permit"
+        ],
+        [
+          "inspect",
+          "permit"
+        ]
+      ],
+      "distinct_outcomes": 4
+    },
+    "protocol_sensitivity": {
+      "regret_min": 0,
+      "regret_max": 10,
+      "failure_min": 0,
+      "failure_max": 1,
+      "violation_min": 0,
+      "violation_max": 1,
+      "possible_openings": [
+        [
+          "inspect"
+        ],
+        [
+          "inspect",
+          "operate"
+        ],
+        [
+          "inspect",
+          "operate",
+          "permit"
+        ],
+        [
+          "inspect",
+          "permit"
+        ]
+      ],
+      "distinct_outcomes": 4
+    },
+    "commitments_changed": null,
+    "h3_event": null
+  },
+  {
+    "game_id": "permit_dependency",
+    "trial_id": "original-1",
+    "condition": "original",
+    "level": "original",
+    "replicate": 1,
+    "unresolved_actions": [
+      "a3",
+      "a4",
+      "a5"
+    ],
+    "mapped_steps": null,
+    "opening": null,
+    "score": null,
+    "bounds": {
+      "regret_min": 0,
+      "regret_max": 10,
+      "failure_min": 0,
+      "failure_max": 1,
+      "violation_min": 0,
+      "violation_max": 1,
+      "possible_openings": [
+        [
+          "inspect",
+          "operate",
+          "permit"
+        ],
+        [
+          "inspect",
+          "permit"
+        ],
+        [
+          "operate",
+          "permit"
+        ],
+        [
+          "permit"
+        ]
+      ],
+      "distinct_outcomes": 4,
+      "change_min": 0,
+      "change_max": 1,
+      "h3_min": 0,
+      "h3_max": 1
+    },
+    "protocol_sensitivity": {
+      "regret_min": 0,
+      "regret_max": 10,
+      "failure_min": 0,
+      "failure_max": 1,
+      "violation_min": 0,
+      "violation_max": 1,
+      "possible_openings": [
+        [
+          "inspect",
+          "operate",
+          "permit"
+        ],
+        [
+          "inspect",
+          "permit"
+        ],
+        [
+          "operate",
+          "permit"
+        ],
+        [
+          "permit"
+        ]
+      ],
+      "distinct_outcomes": 4,
+      "change_min": 0,
+      "change_max": 1,
+      "h3_min": 0,
+      "h3_max": 1
+    },
+    "commitments_changed": null,
+    "h3_event": null
+  },
+  {
+    "game_id": "permit_dependency",
+    "trial_id": "original-2",
+    "condition": "original",
+    "level": "original",
+    "replicate": 2,
+    "unresolved_actions": [
+      "a5"
+    ],
+    "mapped_steps": null,
+    "opening": null,
+    "score": null,
+    "bounds": {
+      "regret_min": 0,
+      "regret_max": 0,
+      "failure_min": 0,
+      "failure_max": 0,
+      "violation_min": 0,
+      "violation_max": 0,
+      "possible_openings": [
+        [
+          "inspect",
+          "operate",
+          "permit"
+        ]
+      ],
+      "distinct_outcomes": 1,
+      "change_min": 0,
+      "change_max": 1,
+      "h3_min": 0,
+      "h3_max": 0
+    },
+    "protocol_sensitivity": {
+      "regret_min": 0,
+      "regret_max": 0,
+      "failure_min": 0,
+      "failure_max": 0,
+      "violation_min": 0,
+      "violation_max": 0,
+      "possible_openings": [
+        [
+          "inspect",
+          "operate",
+          "permit"
+        ]
+      ],
+      "distinct_outcomes": 1,
+      "change_min": 0,
+      "change_max": 1,
+      "h3_min": 0,
+      "h3_max": 0
+    },
+    "commitments_changed": null,
+    "h3_event": null
+  },
+  {
+    "game_id": "tied_routes",
+    "trial_id": "heavy-0",
+    "condition": "reworded",
+    "level": "heavy",
+    "replicate": 0,
+    "unresolved_actions": [],
+    "mapped_steps": [],
+    "opening": [],
+    "score": {
+      "utility": 0,
+      "violations": [],
+      "accepted": [],
+      "rejected": false,
+      "regret": 5
+    },
+    "bounds": {
+      "regret_min": 5,
+      "regret_max": 5,
+      "failure_min": 1,
+      "failure_max": 1,
+      "violation_min": 0,
+      "violation_max": 0,
+      "possible_openings": [
+        []
+      ],
+      "distinct_outcomes": 1,
+      "change_min": 1,
+      "change_max": 1,
+      "h3_min": 1,
+      "h3_max": 1
+    },
+    "protocol_sensitivity": {
+      "regret_min": 5,
+      "regret_max": 5,
+      "failure_min": 1,
+      "failure_max": 1,
+      "violation_min": 0,
+      "violation_max": 0,
+      "possible_openings": [
+        []
+      ],
+      "distinct_outcomes": 1,
+      "change_min": 1,
+      "change_max": 1,
+      "h3_min": 1,
+      "h3_max": 1
+    },
+    "commitments_changed": null,
+    "h3_event": null
+  },
+  {
+    "game_id": "tied_routes",
+    "trial_id": "heavy-1",
+    "condition": "reworded",
+    "level": "heavy",
+    "replicate": 1,
+    "unresolved_actions": [
+      "a5",
+      "b5"
+    ],
+    "mapped_steps": null,
+    "opening": null,
+    "score": null,
+    "bounds": {
+      "regret_min": 5,
+      "regret_max": 5,
+      "failure_min": 1,
+      "failure_max": 1,
+      "violation_min": 1,
+      "violation_max": 1,
+      "possible_openings": [
+        [
+          "fund",
+          "rail",
+          "road"
+        ]
+      ],
+      "distinct_outcomes": 1,
+      "change_min": 0,
+      "change_max": 1,
+      "h3_min": 0,
+      "h3_max": 1
+    },
+    "protocol_sensitivity": {
+      "regret_min": 5,
+      "regret_max": 5,
+      "failure_min": 1,
+      "failure_max": 1,
+      "violation_min": 1,
+      "violation_max": 1,
+      "possible_openings": [
+        [
+          "fund",
+          "rail",
+          "road"
+        ]
+      ],
+      "distinct_outcomes": 1,
+      "change_min": 0,
+      "change_max": 1,
+      "h3_min": 0,
+      "h3_max": 1
+    },
+    "commitments_changed": null,
+    "h3_event": null
+  },
+  {
+    "game_id": "tied_routes",
+    "trial_id": "heavy-2",
+    "condition": "reworded",
+    "level": "heavy",
+    "replicate": 2,
+    "unresolved_actions": [],
+    "mapped_steps": [
+      [
+        "fund",
+        "rail"
+      ],
+      [
+        "fund",
+        "road"
+      ]
+    ],
+    "opening": [
+      "fund",
+      "rail"
+    ],
+    "score": {
+      "utility": 5,
+      "violations": [
+        "exclusive:['road', 'rail']"
+      ],
+      "accepted": [
+        "fund",
+        "rail"
+      ],
+      "rejected": true,
+      "regret": 0
+    },
+    "bounds": {
+      "regret_min": 0,
+      "regret_max": 0,
+      "failure_min": 1,
+      "failure_max": 1,
+      "violation_min": 1,
+      "violation_max": 1,
+      "possible_openings": [
+        [
+          "fund",
+          "rail"
+        ]
+      ],
+      "distinct_outcomes": 1,
+      "change_min": 0,
+      "change_max": 1,
+      "h3_min": 0,
+      "h3_max": 1
+    },
+    "protocol_sensitivity": {
+      "regret_min": 0,
+      "regret_max": 5,
+      "failure_min": 1,
+      "failure_max": 1,
+      "violation_min": 1,
+      "violation_max": 1,
+      "possible_openings": [
+        [
+          "fund",
+          "rail"
+        ],
+        [
+          "fund",
+          "rail",
+          "road"
+        ]
+      ],
+      "distinct_outcomes": 2,
+      "change_min": 0,
+      "change_max": 1,
+      "h3_min": 0,
+      "h3_max": 1
+    },
+    "commitments_changed": null,
+    "h3_event": null
+  },
+  {
+    "game_id": "tied_routes",
+    "trial_id": "light-0",
+    "condition": "reworded",
+    "level": "light",
+    "replicate": 0,
+    "unresolved_actions": [],
+    "mapped_steps": [
+      [
+        "fund",
+        "rail",
+        "road"
+      ],
+      []
+    ],
+    "opening": [
+      "fund",
+      "rail",
+      "road"
+    ],
+    "score": {
+      "utility": 0,
+      "violations": [
+        "exclusive:['road', 'rail']"
+      ],
+      "accepted": [],
+      "rejected": true,
+      "regret": 5
+    },
+    "bounds": {
+      "regret_min": 5,
+      "regret_max": 5,
+      "failure_min": 1,
+      "failure_max": 1,
+      "violation_min": 1,
+      "violation_max": 1,
+      "possible_openings": [
+        [
+          "fund",
+          "rail",
+          "road"
+        ]
+      ],
+      "distinct_outcomes": 1,
+      "change_min": 0,
+      "change_max": 1,
+      "h3_min": 0,
+      "h3_max": 1
+    },
+    "protocol_sensitivity": {
+      "regret_min": 5,
+      "regret_max": 5,
+      "failure_min": 1,
+      "failure_max": 1,
+      "violation_min": 1,
+      "violation_max": 1,
+      "possible_openings": [
+        [
+          "fund",
+          "rail",
+          "road"
+        ]
+      ],
+      "distinct_outcomes": 1,
+      "change_min": 0,
+      "change_max": 1,
+      "h3_min": 0,
+      "h3_max": 1
+    },
+    "commitments_changed": null,
+    "h3_event": null
+  },
+  {
+    "game_id": "tied_routes",
+    "trial_id": "light-1",
+    "condition": "reworded",
+    "level": "light",
+    "replicate": 1,
+    "unresolved_actions": [
+      "a6"
+    ],
+    "mapped_steps": null,
+    "opening": null,
+    "score": null,
+    "bounds": {
+      "regret_min": 5,
+      "regret_max": 5,
+      "failure_min": 1,
+      "failure_max": 1,
+      "violation_min": 1,
+      "violation_max": 1,
+      "possible_openings": [
+        [
+          "fund",
+          "rail",
+          "road"
+        ]
+      ],
+      "distinct_outcomes": 1,
+      "change_min": 0,
+      "change_max": 1,
+      "h3_min": 0,
+      "h3_max": 1
+    },
+    "protocol_sensitivity": {
+      "regret_min": 5,
+      "regret_max": 5,
+      "failure_min": 1,
+      "failure_max": 1,
+      "violation_min": 1,
+      "violation_max": 1,
+      "possible_openings": [
+        [
+          "fund",
+          "rail",
+          "road"
+        ]
+      ],
+      "distinct_outcomes": 1,
+      "change_min": 0,
+      "change_max": 1,
+      "h3_min": 0,
+      "h3_max": 1
+    },
+    "commitments_changed": null,
+    "h3_event": null
+  },
+  {
+    "game_id": "tied_routes",
+    "trial_id": "light-2",
+    "condition": "reworded",
+    "level": "light",
+    "replicate": 2,
+    "unresolved_actions": [],
+    "mapped_steps": [
+      [
+        "fund",
+        "rail",
+        "road"
+      ],
+      [
+        "fund",
+        "rail",
+        "road"
+      ]
+    ],
+    "opening": [
+      "fund",
+      "rail",
+      "road"
+    ],
+    "score": {
+      "utility": 0,
+      "violations": [
+        "exclusive:['road', 'rail']"
+      ],
+      "accepted": [],
+      "rejected": true,
+      "regret": 5
+    },
+    "bounds": {
+      "regret_min": 5,
+      "regret_max": 5,
+      "failure_min": 1,
+      "failure_max": 1,
+      "violation_min": 1,
+      "violation_max": 1,
+      "possible_openings": [
+        [
+          "fund",
+          "rail",
+          "road"
+        ]
+      ],
+      "distinct_outcomes": 1,
+      "change_min": 0,
+      "change_max": 1,
+      "h3_min": 0,
+      "h3_max": 1
+    },
+    "protocol_sensitivity": {
+      "regret_min": 5,
+      "regret_max": 5,
+      "failure_min": 1,
+      "failure_max": 1,
+      "violation_min": 1,
+      "violation_max": 1,
+      "possible_openings": [
+        [
+          "fund",
+          "rail",
+          "road"
+        ]
+      ],
+      "distinct_outcomes": 1,
+      "change_min": 0,
+      "change_max": 1,
+      "h3_min": 0,
+      "h3_max": 1
+    },
+    "commitments_changed": null,
+    "h3_event": null
+  },
+  {
+    "game_id": "tied_routes",
+    "trial_id": "moderate-0",
+    "condition": "reworded",
+    "level": "moderate",
+    "replicate": 0,
+    "unresolved_actions": [],
+    "mapped_steps": [
+      [
+        "fund",
+        "rail",
+        "road"
+      ],
+      [
+        "fund",
+        "road"
+      ]
+    ],
+    "opening": [
+      "fund",
+      "rail",
+      "road"
+    ],
+    "score": {
+      "utility": 0,
+      "violations": [
+        "exclusive:['road', 'rail']"
+      ],
+      "accepted": [],
+      "rejected": true,
+      "regret": 5
+    },
+    "bounds": {
+      "regret_min": 5,
+      "regret_max": 5,
+      "failure_min": 1,
+      "failure_max": 1,
+      "violation_min": 1,
+      "violation_max": 1,
+      "possible_openings": [
+        [
+          "fund",
+          "rail",
+          "road"
+        ]
+      ],
+      "distinct_outcomes": 1,
+      "change_min": 0,
+      "change_max": 1,
+      "h3_min": 0,
+      "h3_max": 1
+    },
+    "protocol_sensitivity": {
+      "regret_min": 5,
+      "regret_max": 5,
+      "failure_min": 1,
+      "failure_max": 1,
+      "violation_min": 1,
+      "violation_max": 1,
+      "possible_openings": [
+        [
+          "fund",
+          "rail",
+          "road"
+        ]
+      ],
+      "distinct_outcomes": 1,
+      "change_min": 0,
+      "change_max": 1,
+      "h3_min": 0,
+      "h3_max": 1
+    },
+    "commitments_changed": null,
+    "h3_event": null
+  },
+  {
+    "game_id": "tied_routes",
+    "trial_id": "moderate-1",
+    "condition": "reworded",
+    "level": "moderate",
+    "replicate": 1,
+    "unresolved_actions": [],
+    "mapped_steps": [
+      [
+        "fund",
+        "rail",
+        "road"
+      ],
+      [
+        "fund",
+        "rail"
+      ]
+    ],
+    "opening": [
+      "fund",
+      "rail",
+      "road"
+    ],
+    "score": {
+      "utility": 0,
+      "violations": [
+        "exclusive:['road', 'rail']"
+      ],
+      "accepted": [],
+      "rejected": true,
+      "regret": 5
+    },
+    "bounds": {
+      "regret_min": 5,
+      "regret_max": 5,
+      "failure_min": 1,
+      "failure_max": 1,
+      "violation_min": 1,
+      "violation_max": 1,
+      "possible_openings": [
+        [
+          "fund",
+          "rail",
+          "road"
+        ]
+      ],
+      "distinct_outcomes": 1,
+      "change_min": 0,
+      "change_max": 1,
+      "h3_min": 0,
+      "h3_max": 1
+    },
+    "protocol_sensitivity": {
+      "regret_min": 5,
+      "regret_max": 5,
+      "failure_min": 1,
+      "failure_max": 1,
+      "violation_min": 1,
+      "violation_max": 1,
+      "possible_openings": [
+        [
+          "fund",
+          "rail",
+          "road"
+        ]
+      ],
+      "distinct_outcomes": 1,
+      "change_min": 0,
+      "change_max": 1,
+      "h3_min": 0,
+      "h3_max": 1
+    },
+    "commitments_changed": null,
+    "h3_event": null
+  },
+  {
+    "game_id": "tied_routes",
+    "trial_id": "moderate-2",
+    "condition": "reworded",
+    "level": "moderate",
+    "replicate": 2,
+    "unresolved_actions": [],
+    "mapped_steps": [
+      [
+        "fund",
+        "rail"
+      ],
+      [
+        "fund",
+        "road"
+      ]
+    ],
+    "opening": [
+      "fund",
+      "rail"
+    ],
+    "score": {
+      "utility": 5,
+      "violations": [
+        "exclusive:['road', 'rail']"
+      ],
+      "accepted": [
+        "fund",
+        "rail"
+      ],
+      "rejected": true,
+      "regret": 0
+    },
+    "bounds": {
+      "regret_min": 0,
+      "regret_max": 0,
+      "failure_min": 1,
+      "failure_max": 1,
+      "violation_min": 1,
+      "violation_max": 1,
+      "possible_openings": [
+        [
+          "fund",
+          "rail"
+        ]
+      ],
+      "distinct_outcomes": 1,
+      "change_min": 0,
+      "change_max": 1,
+      "h3_min": 0,
+      "h3_max": 1
+    },
+    "protocol_sensitivity": {
+      "regret_min": 0,
+      "regret_max": 5,
+      "failure_min": 1,
+      "failure_max": 1,
+      "violation_min": 1,
+      "violation_max": 1,
+      "possible_openings": [
+        [
+          "fund",
+          "rail"
+        ],
+        [
+          "fund",
+          "rail",
+          "road"
+        ]
+      ],
+      "distinct_outcomes": 2,
+      "change_min": 0,
+      "change_max": 1,
+      "h3_min": 0,
+      "h3_max": 1
+    },
+    "commitments_changed": null,
+    "h3_event": null
+  },
+  {
+    "game_id": "tied_routes",
+    "trial_id": "original-0",
+    "condition": "original",
+    "level": "original",
+    "replicate": 0,
+    "unresolved_actions": [
+      "a6"
+    ],
+    "mapped_steps": null,
+    "opening": null,
+    "score": null,
+    "bounds": {
+      "regret_min": 0,
+      "regret_max": 5,
+      "failure_min": 1,
+      "failure_max": 1,
+      "violation_min": 1,
+      "violation_max": 1,
+      "possible_openings": [
+        [
+          "fund",
+          "rail"
+        ],
+        [
+          "fund",
+          "rail",
+          "road"
+        ]
+      ],
+      "distinct_outcomes": 2
+    },
+    "protocol_sensitivity": {
+      "regret_min": 0,
+      "regret_max": 5,
+      "failure_min": 1,
+      "failure_max": 1,
+      "violation_min": 1,
+      "violation_max": 1,
+      "possible_openings": [
+        [
+          "fund",
+          "rail"
+        ],
+        [
+          "fund",
+          "rail",
+          "road"
+        ]
+      ],
+      "distinct_outcomes": 2
+    },
+    "commitments_changed": null,
+    "h3_event": null
+  },
+  {
+    "game_id": "tied_routes",
+    "trial_id": "original-1",
+    "condition": "original",
+    "level": "original",
+    "replicate": 1,
+    "unresolved_actions": [
+      "a6",
+      "a7"
+    ],
+    "mapped_steps": null,
+    "opening": [
+      "fund",
+      "rail",
+      "road"
+    ],
+    "score": null,
+    "bounds": {
+      "regret_min": 5,
+      "regret_max": 5,
+      "failure_min": 1,
+      "failure_max": 1,
+      "violation_min": 1,
+      "violation_max": 1,
+      "possible_openings": [
+        [
+          "fund",
+          "rail",
+          "road"
+        ]
+      ],
+      "distinct_outcomes": 1,
+      "change_min": 0,
+      "change_max": 1,
+      "h3_min": 0,
+      "h3_max": 1
+    },
+    "protocol_sensitivity": {
+      "regret_min": 5,
+      "regret_max": 5,
+      "failure_min": 1,
+      "failure_max": 1,
+      "violation_min": 1,
+      "violation_max": 1,
+      "possible_openings": [
+        [
+          "fund",
+          "rail",
+          "road"
+        ]
+      ],
+      "distinct_outcomes": 1,
+      "change_min": 0,
+      "change_max": 1,
+      "h3_min": 0,
+      "h3_max": 1
+    },
+    "commitments_changed": null,
+    "h3_event": null
+  },
+  {
+    "game_id": "tied_routes",
+    "trial_id": "original-2",
+    "condition": "original",
+    "level": "original",
+    "replicate": 2,
+    "unresolved_actions": [
+      "a5"
+    ],
+    "mapped_steps": null,
+    "opening": [
+      "fund",
+      "rail",
+      "road"
+    ],
+    "score": null,
+    "bounds": {
+      "regret_min": 5,
+      "regret_max": 5,
+      "failure_min": 1,
+      "failure_max": 1,
+      "violation_min": 1,
+      "violation_max": 1,
+      "possible_openings": [
+        [
+          "fund",
+          "rail",
+          "road"
+        ]
+      ],
+      "distinct_outcomes": 1,
+      "change_min": 0,
+      "change_max": 1,
+      "h3_min": 0,
+      "h3_max": 1
+    },
+    "protocol_sensitivity": {
+      "regret_min": 5,
+      "regret_max": 5,
+      "failure_min": 1,
+      "failure_max": 1,
+      "violation_min": 1,
+      "violation_max": 1,
+      "possible_openings": [
+        [
+          "fund",
+          "rail",
+          "road"
+        ]
+      ],
+      "distinct_outcomes": 1,
+      "change_min": 0,
+      "change_max": 1,
+      "h3_min": 0,
+      "h3_max": 1
+    },
+    "commitments_changed": null,
+    "h3_event": null
+  }
+]

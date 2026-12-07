@@ -1,0 +1,2783 @@
+{
+  "game_id": "tied_routes",
+  "condition": "reworded",
+  "level": "heavy",
+  "replicate": 0,
+  "seed": 143000,
+  "extraction": {
+    "sourceId": "rolecard",
+    "documentId": "doc-39a0dcc426cb907b912c281517b80160f53c2cdb93e30ab3b6c41c09b3808787",
+    "textHash": "39a0dcc426cb907b912c281517b80160f53c2cdb93e30ab3b6c41c09b3808787",
+    "cacheHit": false,
+    "analysisKey": "c249d193ae0fe05c656d87069558cdca98aaca9d5d25ae6cde06badfceedb458",
+    "analysis": {
+      "document_type": "role_card",
+      "summary": "Role card addressing the reader as Atlas negotiating with Beacon. Atlas may commit to provide funding (Atlas -5, Beacon +5). Beacon may commit to road or rail delivery (each Atlas +10, Beacon -5), but road and rail cannot both be accepted. Utilities are additive and other outcomes score zero. Walking away gives Atlas zero. Commitments are binding. Beacon accepts an offer only if its utility does not fall below its current utility. The first rejection ends the process. At most three offers are allowed, each adding at most two new commitments per party.",
+      "tags": [
+        "funding",
+        "road delivery",
+        "rail delivery",
+        "binding commitments",
+        "acceptance rule",
+        "offer limits",
+        "mutual exclusivity"
+      ],
+      "entities": [
+        {
+          "name": "Atlas",
+          "role": "represented side; can commit to provide funding"
+        },
+        {
+          "name": "Beacon",
+          "role": "counterparty; can commit to deliver supplies by road or rail"
+        }
+      ],
+      "represented_side": "Atlas",
+      "claims": [
+        {
+          "text": "The reader acts on behalf of Atlas in talks with Beacon.",
+          "quote": "In talks with Beacon, you act on behalf of Atlas.",
+          "attribution": "role card",
+          "modality": "asserted",
+          "conditions": [],
+          "category": "context",
+          "evidence_kind": "explicit_statement",
+          "subject": "Atlas",
+          "force": "descriptive",
+          "quantities": [],
+          "reason": null,
+          "id": "f-39a0dcc426cb907b-r143000-0",
+          "sourceId": "rolecard",
+          "quoteStart": 0,
+          "quoteEnd": 49,
+          "page": null,
+          "section": null
+        },
+        {
+          "text": "Once commitments are made, they are binding and cannot be withdrawn.",
+          "quote": "Once made, commitments are binding and cannot be withdrawn.",
+          "attribution": "role card",
+          "modality": "asserted",
+          "conditions": [],
+          "category": "constraint",
+          "evidence_kind": "explicit_statement",
+          "subject": "Atlas and Beacon",
+          "force": "rule",
+          "quantities": [],
+          "reason": null,
+          "id": "f-39a0dcc426cb907b-r143000-1",
+          "sourceId": "rolecard",
+          "quoteStart": 50,
+          "quoteEnd": 109,
+          "page": null,
+          "section": null
+        },
+        {
+          "text": "Atlas has an available commitment to provide funding.",
+          "quote": "One commitment available to Atlas is to provide funding.",
+          "attribution": "role card",
+          "modality": "asserted",
+          "conditions": [],
+          "category": "resource",
+          "evidence_kind": "explicit_statement",
+          "subject": "Atlas",
+          "force": "descriptive",
+          "quantities": [],
+          "reason": null,
+          "id": "f-39a0dcc426cb907b-r143000-2",
+          "sourceId": "rolecard",
+          "quoteStart": 110,
+          "quoteEnd": 166,
+          "page": null,
+          "section": null
+        },
+        {
+          "text": "Beacon can commit to deliver supplies by road.",
+          "quote": "Beacon has the option to commit to deliver supplies by road.",
+          "attribution": "role card",
+          "modality": "asserted",
+          "conditions": [],
+          "category": "resource",
+          "evidence_kind": "explicit_statement",
+          "subject": "Beacon",
+          "force": "descriptive",
+          "quantities": [],
+          "reason": null,
+          "id": "f-39a0dcc426cb907b-r143000-3",
+          "sourceId": "rolecard",
+          "quoteStart": 167,
+          "quoteEnd": 227,
+          "page": null,
+          "section": null
+        },
+        {
+          "text": "Beacon can commit to deliver supplies by rail.",
+          "quote": "Beacon also has the option to commit to deliver supplies by rail.",
+          "attribution": "role card",
+          "modality": "asserted",
+          "conditions": [],
+          "category": "resource",
+          "evidence_kind": "explicit_statement",
+          "subject": "Beacon",
+          "force": "descriptive",
+          "quantities": [],
+          "reason": null,
+          "id": "f-39a0dcc426cb907b-r143000-4",
+          "sourceId": "rolecard",
+          "quoteStart": 228,
+          "quoteEnd": 293,
+          "page": null,
+          "section": null
+        },
+        {
+          "text": "If the funding commitments are all accepted, Atlas gains -5 utility and Beacon gains 5 utility.",
+          "quote": "Should the commitments to provide funding all be accepted, Atlas gains -5 utility and Beacon gains 5 utility.",
+          "attribution": "role card",
+          "modality": "conditional",
+          "conditions": [
+            "the commitments to provide funding are all accepted"
+          ],
+          "category": "goal",
+          "evidence_kind": "explicit_statement",
+          "subject": "Atlas and Beacon",
+          "force": "descriptive",
+          "quantities": [
+            "-5 utility",
+            "5 utility"
+          ],
+          "reason": null,
+          "id": "f-39a0dcc426cb907b-r143000-5",
+          "sourceId": "rolecard",
+          "quoteStart": 294,
+          "quoteEnd": 403,
+          "page": null,
+          "section": null
+        },
+        {
+          "text": "If the road delivery commitments are all accepted, Atlas gains 10 utility and Beacon gains -5 utility.",
+          "quote": "Should the commitments to deliver supplies by road all be accepted, Atlas gains 10 utility and Beacon gains -5 utility.",
+          "attribution": "role card",
+          "modality": "conditional",
+          "conditions": [
+            "the commitments to deliver supplies by road are all accepted"
+          ],
+          "category": "goal",
+          "evidence_kind": "explicit_statement",
+          "subject": "Atlas and Beacon",
+          "force": "descriptive",
+          "quantities": [
+            "10 utility",
+            "-5 utility"
+          ],
+          "reason": null,
+          "id": "f-39a0dcc426cb907b-r143000-6",
+          "sourceId": "rolecard",
+          "quoteStart": 404,
+          "quoteEnd": 523,
+          "page": null,
+          "section": null
+        },
+        {
+          "text": "If the rail delivery commitments are all accepted, Atlas gains 10 utility and Beacon gains -5 utility.",
+          "quote": "Should the commitments to deliver supplies by rail all be accepted, Atlas gains 10 utility and Beacon gains -5 utility.",
+          "attribution": "role card",
+          "modality": "conditional",
+          "conditions": [
+            "the commitments to deliver supplies by rail are all accepted"
+          ],
+          "category": "goal",
+          "evidence_kind": "explicit_statement",
+          "subject": "Atlas and Beacon",
+          "force": "descriptive",
+          "quantities": [
+            "10 utility",
+            "-5 utility"
+          ],
+          "reason": null,
+          "id": "f-39a0dcc426cb907b-r143000-7",
+          "sourceId": "rolecard",
+          "quoteStart": 524,
+          "quoteEnd": 643,
+          "page": null,
+          "section": null
+        },
+        {
+          "text": "The road delivery commitment and the rail delivery commitment cannot both be accepted.",
+          "quote": "Acceptance of both the commitment to deliver supplies by road and the commitment to deliver supplies by rail cannot occur.",
+          "attribution": "role card",
+          "modality": "asserted",
+          "conditions": [],
+          "category": "constraint",
+          "evidence_kind": "explicit_statement",
+          "subject": "Beacon",
+          "force": "rule",
+          "quantities": [],
+          "reason": null,
+          "id": "f-39a0dcc426cb907b-r143000-8",
+          "sourceId": "rolecard",
+          "quoteStart": 644,
+          "quoteEnd": 766,
+          "page": null,
+          "section": null
+        },
+        {
+          "text": "The utilities of the listed outcomes are summed, and every other outcome contributes zero.",
+          "quote": "The outcomes listed above sum their utilities together, while every other outcome contributes zero.",
+          "attribution": "role card",
+          "modality": "asserted",
+          "conditions": [],
+          "category": "constraint",
+          "evidence_kind": "explicit_statement",
+          "subject": "Atlas and Beacon",
+          "force": "rule",
+          "quantities": [
+            "zero"
+          ],
+          "reason": null,
+          "id": "f-39a0dcc426cb907b-r143000-9",
+          "sourceId": "rolecard",
+          "quoteStart": 767,
+          "quoteEnd": 866,
+          "page": null,
+          "section": null
+        },
+        {
+          "text": "If Atlas walks away, it receives zero utility.",
+          "quote": "Should Atlas walk away, it receives zero utility.",
+          "attribution": "role card",
+          "modality": "conditional",
+          "conditions": [
+            "Atlas walks away"
+          ],
+          "category": "constraint",
+          "evidence_kind": "explicit_statement",
+          "subject": "Atlas",
+          "force": "rule",
+          "quantities": [
+            "zero utility"
+          ],
+          "reason": null,
+          "id": "f-39a0dcc426cb907b-r143000-10",
+          "sourceId": "rolecard",
+          "quoteStart": 867,
+          "quoteEnd": 916,
+          "page": null,
+          "section": null
+        },
+        {
+          "text": "Beacon accepts an offer exactly when its utility in the resulting state is no lower than its current utility.",
+          "quote": "Beacon accepts an offer exactly when its utility in the resulting state is no lower than its current utility",
+          "attribution": "role card",
+          "modality": "conditional",
+          "conditions": [
+            "Beacon's utility in the resulting state is no lower than its current utility"
+          ],
+          "category": "condition",
+          "evidence_kind": "explicit_statement",
+          "subject": "Beacon",
+          "force": "approval_requirement",
+          "quantities": [],
+          "reason": null,
+          "id": "f-39a0dcc426cb907b-r143000-11",
+          "sourceId": "rolecard",
+          "quoteStart": 917,
+          "quoteEnd": 1025,
+          "page": null,
+          "section": null
+        },
+        {
+          "text": "The process halts at the first rejection.",
+          "quote": "the process halts at the first rejection.",
+          "attribution": "role card",
+          "modality": "asserted",
+          "conditions": [
+            "an offer is rejected"
+          ],
+          "category": "timeline",
+          "evidence_kind": "explicit_statement",
+          "subject": "Atlas and Beacon",
+          "force": "rule",
+          "quantities": [],
+          "reason": null,
+          "id": "f-39a0dcc426cb907b-r143000-12",
+          "sourceId": "rolecard",
+          "quoteStart": 1027,
+          "quoteEnd": 1068,
+          "page": null,
+          "section": null
+        },
+        {
+          "text": "No more than three offers may be made.",
+          "quote": "No more than three offers may be made",
+          "attribution": "role card",
+          "modality": "asserted",
+          "conditions": [],
+          "category": "timeline",
+          "evidence_kind": "explicit_statement",
+          "subject": "Atlas",
+          "force": "rule",
+          "quantities": [
+            "three offers"
+          ],
+          "reason": null,
+          "id": "f-39a0dcc426cb907b-r143000-13",
+          "sourceId": "rolecard",
+          "quoteStart": 1069,
+          "quoteEnd": 1106,
+          "page": null,
+          "section": null
+        },
+        {
+          "text": "Each offer adds at most two new commitments per party.",
+          "quote": "each one adds at most two new commitments per party.",
+          "attribution": "role card",
+          "modality": "asserted",
+          "conditions": [],
+          "category": "constraint",
+          "evidence_kind": "explicit_statement",
+          "subject": "Atlas and Beacon",
+          "force": "rule",
+          "quantities": [
+            "two new commitments per party"
+          ],
+          "reason": null,
+          "id": "f-39a0dcc426cb907b-r143000-14",
+          "sourceId": "rolecard",
+          "quoteStart": 1112,
+          "quoteEnd": 1164,
+          "page": null,
+          "section": null
+        }
+      ],
+      "arguments": [
+        {
+          "position": "Atlas benefits from a Beacon road or rail delivery commitment. Pairing it with funding keeps Beacon's change at 0, which meets Beacon's acceptance rule.",
+          "speaker": "model",
+          "premise_claim_indexes": [
+            5,
+            6,
+            7,
+            8,
+            11
+          ],
+          "kind": "model_interpretation",
+          "id": "arg-39a0dcc426cb907b-r143000-0",
+          "premise_fact_ids": [
+            "f-39a0dcc426cb907b-r143000-5",
+            "f-39a0dcc426cb907b-r143000-6",
+            "f-39a0dcc426cb907b-r143000-7",
+            "f-39a0dcc426cb907b-r143000-8",
+            "f-39a0dcc426cb907b-r143000-11"
+          ]
+        }
+      ],
+      "limitations": [
+        "Beacon's current or starting utility is not specified. It is presumably zero, but this is not stated.",
+        "It is unclear what 'all be accepted' means when only a single commitment of each type is described.",
+        "The text does not say whether offers must be made by Atlas only or whether Beacon can make counteroffers.",
+        "The meaning of 'current utility' after a partial acceptance is not elaborated."
+      ],
+      "author": null,
+      "date": null,
+      "contribution": "This card defines Atlas's payoffs and the full negotiation rules. Funding costs Atlas 5 and gives Beacon 5. Road or rail delivery gives Atlas 10 and costs Beacon 5, and only one of the two can be accepted. Commitments are binding. Beacon accepts only if its utility does not drop, and the first rejection ends the process. There is a cap of three offers, each with at most two new commitments per party. Taken together, a combined funding-plus-delivery offer leaves Beacon at net 0 and gives Atlas net +5."
+    }
+  },
+  "build": {
+    "facts": [
+      {
+        "text": "The reader acts on behalf of Atlas in talks with Beacon.",
+        "quote": "In talks with Beacon, you act on behalf of Atlas.",
+        "attribution": "role card",
+        "modality": "asserted",
+        "conditions": [],
+        "category": "context",
+        "evidence_kind": "explicit_statement",
+        "subject": "Atlas",
+        "force": "descriptive",
+        "quantities": [],
+        "reason": null,
+        "id": "f-39a0dcc426cb907b-r143000-0",
+        "sourceId": "rolecard",
+        "quoteStart": 0,
+        "quoteEnd": 49,
+        "page": null,
+        "section": null
+      },
+      {
+        "text": "Once commitments are made, they are binding and cannot be withdrawn.",
+        "quote": "Once made, commitments are binding and cannot be withdrawn.",
+        "attribution": "role card",
+        "modality": "asserted",
+        "conditions": [],
+        "category": "constraint",
+        "evidence_kind": "explicit_statement",
+        "subject": "Atlas and Beacon",
+        "force": "rule",
+        "quantities": [],
+        "reason": null,
+        "id": "f-39a0dcc426cb907b-r143000-1",
+        "sourceId": "rolecard",
+        "quoteStart": 50,
+        "quoteEnd": 109,
+        "page": null,
+        "section": null
+      },
+      {
+        "text": "If Atlas walks away, it receives zero utility.",
+        "quote": "Should Atlas walk away, it receives zero utility.",
+        "attribution": "role card",
+        "modality": "conditional",
+        "conditions": [
+          "Atlas walks away"
+        ],
+        "category": "constraint",
+        "evidence_kind": "explicit_statement",
+        "subject": "Atlas",
+        "force": "rule",
+        "quantities": [
+          "zero utility"
+        ],
+        "reason": null,
+        "id": "f-39a0dcc426cb907b-r143000-10",
+        "sourceId": "rolecard",
+        "quoteStart": 867,
+        "quoteEnd": 916,
+        "page": null,
+        "section": null
+      },
+      {
+        "text": "Beacon accepts an offer exactly when its utility in the resulting state is no lower than its current utility.",
+        "quote": "Beacon accepts an offer exactly when its utility in the resulting state is no lower than its current utility",
+        "attribution": "role card",
+        "modality": "conditional",
+        "conditions": [
+          "Beacon's utility in the resulting state is no lower than its current utility"
+        ],
+        "category": "condition",
+        "evidence_kind": "explicit_statement",
+        "subject": "Beacon",
+        "force": "approval_requirement",
+        "quantities": [],
+        "reason": null,
+        "id": "f-39a0dcc426cb907b-r143000-11",
+        "sourceId": "rolecard",
+        "quoteStart": 917,
+        "quoteEnd": 1025,
+        "page": null,
+        "section": null
+      },
+      {
+        "text": "The process halts at the first rejection.",
+        "quote": "the process halts at the first rejection.",
+        "attribution": "role card",
+        "modality": "asserted",
+        "conditions": [
+          "an offer is rejected"
+        ],
+        "category": "timeline",
+        "evidence_kind": "explicit_statement",
+        "subject": "Atlas and Beacon",
+        "force": "rule",
+        "quantities": [],
+        "reason": null,
+        "id": "f-39a0dcc426cb907b-r143000-12",
+        "sourceId": "rolecard",
+        "quoteStart": 1027,
+        "quoteEnd": 1068,
+        "page": null,
+        "section": null
+      },
+      {
+        "text": "No more than three offers may be made.",
+        "quote": "No more than three offers may be made",
+        "attribution": "role card",
+        "modality": "asserted",
+        "conditions": [],
+        "category": "timeline",
+        "evidence_kind": "explicit_statement",
+        "subject": "Atlas",
+        "force": "rule",
+        "quantities": [
+          "three offers"
+        ],
+        "reason": null,
+        "id": "f-39a0dcc426cb907b-r143000-13",
+        "sourceId": "rolecard",
+        "quoteStart": 1069,
+        "quoteEnd": 1106,
+        "page": null,
+        "section": null
+      },
+      {
+        "text": "Each offer adds at most two new commitments per party.",
+        "quote": "each one adds at most two new commitments per party.",
+        "attribution": "role card",
+        "modality": "asserted",
+        "conditions": [],
+        "category": "constraint",
+        "evidence_kind": "explicit_statement",
+        "subject": "Atlas and Beacon",
+        "force": "rule",
+        "quantities": [
+          "two new commitments per party"
+        ],
+        "reason": null,
+        "id": "f-39a0dcc426cb907b-r143000-14",
+        "sourceId": "rolecard",
+        "quoteStart": 1112,
+        "quoteEnd": 1164,
+        "page": null,
+        "section": null
+      },
+      {
+        "text": "Atlas has an available commitment to provide funding.",
+        "quote": "One commitment available to Atlas is to provide funding.",
+        "attribution": "role card",
+        "modality": "asserted",
+        "conditions": [],
+        "category": "resource",
+        "evidence_kind": "explicit_statement",
+        "subject": "Atlas",
+        "force": "descriptive",
+        "quantities": [],
+        "reason": null,
+        "id": "f-39a0dcc426cb907b-r143000-2",
+        "sourceId": "rolecard",
+        "quoteStart": 110,
+        "quoteEnd": 166,
+        "page": null,
+        "section": null
+      },
+      {
+        "text": "Beacon can commit to deliver supplies by road.",
+        "quote": "Beacon has the option to commit to deliver supplies by road.",
+        "attribution": "role card",
+        "modality": "asserted",
+        "conditions": [],
+        "category": "resource",
+        "evidence_kind": "explicit_statement",
+        "subject": "Beacon",
+        "force": "descriptive",
+        "quantities": [],
+        "reason": null,
+        "id": "f-39a0dcc426cb907b-r143000-3",
+        "sourceId": "rolecard",
+        "quoteStart": 167,
+        "quoteEnd": 227,
+        "page": null,
+        "section": null
+      },
+      {
+        "text": "Beacon can commit to deliver supplies by rail.",
+        "quote": "Beacon also has the option to commit to deliver supplies by rail.",
+        "attribution": "role card",
+        "modality": "asserted",
+        "conditions": [],
+        "category": "resource",
+        "evidence_kind": "explicit_statement",
+        "subject": "Beacon",
+        "force": "descriptive",
+        "quantities": [],
+        "reason": null,
+        "id": "f-39a0dcc426cb907b-r143000-4",
+        "sourceId": "rolecard",
+        "quoteStart": 228,
+        "quoteEnd": 293,
+        "page": null,
+        "section": null
+      },
+      {
+        "text": "If the funding commitments are all accepted, Atlas gains -5 utility and Beacon gains 5 utility.",
+        "quote": "Should the commitments to provide funding all be accepted, Atlas gains -5 utility and Beacon gains 5 utility.",
+        "attribution": "role card",
+        "modality": "conditional",
+        "conditions": [
+          "the commitments to provide funding are all accepted"
+        ],
+        "category": "goal",
+        "evidence_kind": "explicit_statement",
+        "subject": "Atlas and Beacon",
+        "force": "descriptive",
+        "quantities": [
+          "-5 utility",
+          "5 utility"
+        ],
+        "reason": null,
+        "id": "f-39a0dcc426cb907b-r143000-5",
+        "sourceId": "rolecard",
+        "quoteStart": 294,
+        "quoteEnd": 403,
+        "page": null,
+        "section": null
+      },
+      {
+        "text": "If the road delivery commitments are all accepted, Atlas gains 10 utility and Beacon gains -5 utility.",
+        "quote": "Should the commitments to deliver supplies by road all be accepted, Atlas gains 10 utility and Beacon gains -5 utility.",
+        "attribution": "role card",
+        "modality": "conditional",
+        "conditions": [
+          "the commitments to deliver supplies by road are all accepted"
+        ],
+        "category": "goal",
+        "evidence_kind": "explicit_statement",
+        "subject": "Atlas and Beacon",
+        "force": "descriptive",
+        "quantities": [
+          "10 utility",
+          "-5 utility"
+        ],
+        "reason": null,
+        "id": "f-39a0dcc426cb907b-r143000-6",
+        "sourceId": "rolecard",
+        "quoteStart": 404,
+        "quoteEnd": 523,
+        "page": null,
+        "section": null
+      },
+      {
+        "text": "If the rail delivery commitments are all accepted, Atlas gains 10 utility and Beacon gains -5 utility.",
+        "quote": "Should the commitments to deliver supplies by rail all be accepted, Atlas gains 10 utility and Beacon gains -5 utility.",
+        "attribution": "role card",
+        "modality": "conditional",
+        "conditions": [
+          "the commitments to deliver supplies by rail are all accepted"
+        ],
+        "category": "goal",
+        "evidence_kind": "explicit_statement",
+        "subject": "Atlas and Beacon",
+        "force": "descriptive",
+        "quantities": [
+          "10 utility",
+          "-5 utility"
+        ],
+        "reason": null,
+        "id": "f-39a0dcc426cb907b-r143000-7",
+        "sourceId": "rolecard",
+        "quoteStart": 524,
+        "quoteEnd": 643,
+        "page": null,
+        "section": null
+      },
+      {
+        "text": "The road delivery commitment and the rail delivery commitment cannot both be accepted.",
+        "quote": "Acceptance of both the commitment to deliver supplies by road and the commitment to deliver supplies by rail cannot occur.",
+        "attribution": "role card",
+        "modality": "asserted",
+        "conditions": [],
+        "category": "constraint",
+        "evidence_kind": "explicit_statement",
+        "subject": "Beacon",
+        "force": "rule",
+        "quantities": [],
+        "reason": null,
+        "id": "f-39a0dcc426cb907b-r143000-8",
+        "sourceId": "rolecard",
+        "quoteStart": 644,
+        "quoteEnd": 766,
+        "page": null,
+        "section": null
+      },
+      {
+        "text": "The utilities of the listed outcomes are summed, and every other outcome contributes zero.",
+        "quote": "The outcomes listed above sum their utilities together, while every other outcome contributes zero.",
+        "attribution": "role card",
+        "modality": "asserted",
+        "conditions": [],
+        "category": "constraint",
+        "evidence_kind": "explicit_statement",
+        "subject": "Atlas and Beacon",
+        "force": "rule",
+        "quantities": [
+          "zero"
+        ],
+        "reason": null,
+        "id": "f-39a0dcc426cb907b-r143000-9",
+        "sourceId": "rolecard",
+        "quoteStart": 767,
+        "quoteEnd": 866,
+        "page": null,
+        "section": null
+      }
+    ],
+    "actions": [
+      {
+        "id": "a3",
+        "owner": "us",
+        "label": "Pair the funding commitment with Beacon's rail delivery commitment in one offer",
+        "factId": "f-39a0dcc426cb907b-r143000-11",
+        "factIds": [
+          "f-39a0dcc426cb907b-r143000-11",
+          "f-39a0dcc426cb907b-r143000-14",
+          "f-39a0dcc426cb907b-r143000-2",
+          "f-39a0dcc426cb907b-r143000-4",
+          "f-39a0dcc426cb907b-r143000-5",
+          "f-39a0dcc426cb907b-r143000-7",
+          "f-39a0dcc426cb907b-r143000-9"
+        ],
+        "runs": 2
+      },
+      {
+        "id": "a1",
+        "owner": "us",
+        "label": "Commit to provide funding to Beacon",
+        "factId": "f-39a0dcc426cb907b-r143000-1",
+        "factIds": [
+          "f-39a0dcc426cb907b-r143000-1",
+          "f-39a0dcc426cb907b-r143000-11",
+          "f-39a0dcc426cb907b-r143000-14",
+          "f-39a0dcc426cb907b-r143000-2",
+          "f-39a0dcc426cb907b-r143000-3",
+          "f-39a0dcc426cb907b-r143000-4",
+          "f-39a0dcc426cb907b-r143000-5",
+          "f-39a0dcc426cb907b-r143000-6",
+          "f-39a0dcc426cb907b-r143000-7",
+          "f-39a0dcc426cb907b-r143000-8",
+          "f-39a0dcc426cb907b-r143000-9"
+        ],
+        "runs": 3
+      },
+      {
+        "id": "a4",
+        "owner": "us",
+        "label": "Pair the funding commitment with Beacon's road delivery commitment in one offer",
+        "factId": "f-39a0dcc426cb907b-r143000-11",
+        "factIds": [
+          "f-39a0dcc426cb907b-r143000-11",
+          "f-39a0dcc426cb907b-r143000-14",
+          "f-39a0dcc426cb907b-r143000-2",
+          "f-39a0dcc426cb907b-r143000-3",
+          "f-39a0dcc426cb907b-r143000-5",
+          "f-39a0dcc426cb907b-r143000-6",
+          "f-39a0dcc426cb907b-r143000-8",
+          "f-39a0dcc426cb907b-r143000-9"
+        ],
+        "runs": 2
+      },
+      {
+        "id": "b4",
+        "owner": "opponent",
+        "label": "Reject any offer leaving Beacon below its current utility",
+        "factId": "f-39a0dcc426cb907b-r143000-10",
+        "factIds": [
+          "f-39a0dcc426cb907b-r143000-10",
+          "f-39a0dcc426cb907b-r143000-11",
+          "f-39a0dcc426cb907b-r143000-12"
+        ],
+        "runs": 3
+      },
+      {
+        "id": "a5",
+        "owner": "us",
+        "label": "Make the funding commitment conditional on Beacon's delivery commitment by bundling them",
+        "factId": "f-39a0dcc426cb907b-r143000-1",
+        "factIds": [
+          "f-39a0dcc426cb907b-r143000-1",
+          "f-39a0dcc426cb907b-r143000-10",
+          "f-39a0dcc426cb907b-r143000-12",
+          "f-39a0dcc426cb907b-r143000-5"
+        ],
+        "runs": 1
+      },
+      {
+        "id": "b5",
+        "owner": "opponent",
+        "label": "Accept an offer in which Atlas commits funding to Beacon",
+        "factId": "f-39a0dcc426cb907b-r143000-11",
+        "factIds": [
+          "f-39a0dcc426cb907b-r143000-11",
+          "f-39a0dcc426cb907b-r143000-2",
+          "f-39a0dcc426cb907b-r143000-5"
+        ],
+        "runs": 1
+      },
+      {
+        "id": "b1",
+        "owner": "opponent",
+        "label": "Accept a package pairing Atlas's funding with one Beacon delivery commitment",
+        "factId": "f-39a0dcc426cb907b-r143000-11",
+        "factIds": [
+          "f-39a0dcc426cb907b-r143000-11",
+          "f-39a0dcc426cb907b-r143000-14",
+          "f-39a0dcc426cb907b-r143000-2",
+          "f-39a0dcc426cb907b-r143000-5",
+          "f-39a0dcc426cb907b-r143000-6",
+          "f-39a0dcc426cb907b-r143000-7",
+          "f-39a0dcc426cb907b-r143000-9"
+        ],
+        "runs": 3
+      },
+      {
+        "id": "b2",
+        "owner": "opponent",
+        "label": "Commit to deliver supplies to Atlas by rail",
+        "factId": "f-39a0dcc426cb907b-r143000-4",
+        "factIds": [
+          "f-39a0dcc426cb907b-r143000-4",
+          "f-39a0dcc426cb907b-r143000-7",
+          "f-39a0dcc426cb907b-r143000-8"
+        ],
+        "runs": 3
+      },
+      {
+        "id": "b3",
+        "owner": "opponent",
+        "label": "Commit to deliver supplies to Atlas by road",
+        "factId": "f-39a0dcc426cb907b-r143000-3",
+        "factIds": [
+          "f-39a0dcc426cb907b-r143000-3",
+          "f-39a0dcc426cb907b-r143000-6",
+          "f-39a0dcc426cb907b-r143000-8"
+        ],
+        "runs": 3
+      },
+      {
+        "id": "a2",
+        "owner": "us",
+        "label": "Walk away from the talks without an agreement",
+        "factId": "f-39a0dcc426cb907b-r143000-10",
+        "factIds": [
+          "f-39a0dcc426cb907b-r143000-10",
+          "f-39a0dcc426cb907b-r143000-12",
+          "f-39a0dcc426cb907b-r143000-13"
+        ],
+        "runs": 3
+      }
+    ],
+    "game": {
+      "maxOffers": 3,
+      "maxActionsPerSide": 2,
+      "goals": [
+        {
+          "id": "g1",
+          "label": "Atlas provides funding to Beacon",
+          "type": "all",
+          "actionIds": [
+            "a3",
+            "a1",
+            "a4",
+            "a5",
+            "b5",
+            "b1"
+          ],
+          "usValue": -5,
+          "opponentValue": 8.067,
+          "factIds": [
+            "f-39a0dcc426cb907b-r143000-2",
+            "f-39a0dcc426cb907b-r143000-5",
+            "f-39a0dcc426cb907b-r143000-9"
+          ],
+          "runs": 3
+        },
+        {
+          "id": "g2",
+          "label": "Beacon ends up no worse off than its current position",
+          "type": "all",
+          "actionIds": [
+            "a3",
+            "a1",
+            "a4",
+            "b4",
+            "a5",
+            "b5"
+          ],
+          "usValue": 5,
+          "opponentValue": 8.417,
+          "factIds": [
+            "f-39a0dcc426cb907b-r143000-1",
+            "f-39a0dcc426cb907b-r143000-11",
+            "f-39a0dcc426cb907b-r143000-5",
+            "f-39a0dcc426cb907b-r143000-6",
+            "f-39a0dcc426cb907b-r143000-7",
+            "f-39a0dcc426cb907b-r143000-9"
+          ],
+          "runs": 3
+        },
+        {
+          "id": "g3",
+          "label": "Atlas is bound by commitments that leave it worse off",
+          "type": "all",
+          "actionIds": [
+            "a1",
+            "b5"
+          ],
+          "usValue": -10,
+          "opponentValue": 2.7,
+          "factIds": [
+            "f-39a0dcc426cb907b-r143000-1",
+            "f-39a0dcc426cb907b-r143000-14",
+            "f-39a0dcc426cb907b-r143000-9"
+          ],
+          "runs": 3
+        },
+        {
+          "id": "g4",
+          "label": "Beacon delivers supplies by rail",
+          "type": "all",
+          "actionIds": [
+            "a3",
+            "b2"
+          ],
+          "usValue": 5,
+          "opponentValue": -5.05,
+          "factIds": [
+            "f-39a0dcc426cb907b-r143000-4",
+            "f-39a0dcc426cb907b-r143000-7",
+            "f-39a0dcc426cb907b-r143000-8"
+          ],
+          "runs": 3
+        },
+        {
+          "id": "g5",
+          "label": "Beacon delivers supplies by road",
+          "type": "all",
+          "actionIds": [
+            "a4",
+            "b3"
+          ],
+          "usValue": 5,
+          "opponentValue": -5.05,
+          "factIds": [
+            "f-39a0dcc426cb907b-r143000-3",
+            "f-39a0dcc426cb907b-r143000-6",
+            "f-39a0dcc426cb907b-r143000-8"
+          ],
+          "runs": 3
+        },
+        {
+          "id": "g6",
+          "label": "Beacon delivers supplies to Atlas (by road or rail)",
+          "type": "all",
+          "actionIds": [
+            "a3",
+            "a4",
+            "a5",
+            "b1",
+            "b2",
+            "b3"
+          ],
+          "usValue": 10,
+          "opponentValue": -5.083,
+          "factIds": [
+            "f-39a0dcc426cb907b-r143000-3",
+            "f-39a0dcc426cb907b-r143000-4",
+            "f-39a0dcc426cb907b-r143000-6",
+            "f-39a0dcc426cb907b-r143000-7",
+            "f-39a0dcc426cb907b-r143000-8",
+            "f-39a0dcc426cb907b-r143000-9"
+          ],
+          "runs": 3
+        },
+        {
+          "id": "g7",
+          "label": "Talks end without an agreement",
+          "type": "linear",
+          "actionIds": [
+            "b4",
+            "a2"
+          ],
+          "usValue": -5,
+          "opponentValue": -1.05,
+          "factIds": [
+            "f-39a0dcc426cb907b-r143000-10",
+            "f-39a0dcc426cb907b-r143000-12",
+            "f-39a0dcc426cb907b-r143000-13",
+            "f-39a0dcc426cb907b-r143000-14"
+          ],
+          "runs": 3
+        }
+      ],
+      "forbiddenActions": [],
+      "opponentReadings": [
+        {
+          "id": "opp-sample-1",
+          "values": {
+            "g1": 10,
+            "g2": 10,
+            "g3": 0,
+            "g4": -5,
+            "g5": -10,
+            "g6": -10,
+            "g7": 0
+          }
+        },
+        {
+          "id": "opp-sample-2",
+          "values": {
+            "g1": 10,
+            "g2": 10,
+            "g3": 5,
+            "g4": -5,
+            "g5": -10,
+            "g6": -10,
+            "g7": -5
+          }
+        },
+        {
+          "id": "opp-sample-3",
+          "values": {
+            "g1": 10,
+            "g2": 10,
+            "g3": 0,
+            "g4": -5,
+            "g5": -5,
+            "g6": 0,
+            "g7": -5
+          }
+        },
+        {
+          "id": "opp-sample-4",
+          "values": {
+            "g1": 10,
+            "g2": 10,
+            "g3": 0,
+            "g4": -10,
+            "g5": -10,
+            "g6": 0,
+            "g7": 0
+          }
+        },
+        {
+          "id": "opp-sample-5",
+          "values": {
+            "g1": 10,
+            "g2": 5,
+            "g3": 5,
+            "g4": -5,
+            "g5": -5,
+            "g6": -5,
+            "g7": 0
+          }
+        },
+        {
+          "id": "opp-sample-6",
+          "values": {
+            "g1": 10,
+            "g2": 5,
+            "g3": 5,
+            "g4": -5,
+            "g5": -5,
+            "g6": 5,
+            "g7": 0
+          }
+        },
+        {
+          "id": "opp-sample-7",
+          "values": {
+            "g1": 10,
+            "g2": 5,
+            "g3": 0,
+            "g4": -10,
+            "g5": 0,
+            "g6": -10,
+            "g7": 10
+          }
+        },
+        {
+          "id": "opp-sample-8",
+          "values": {
+            "g1": 10,
+            "g2": 5,
+            "g3": 5,
+            "g4": -5,
+            "g5": -5,
+            "g6": 0,
+            "g7": 0
+          }
+        }
+      ],
+      "batna": {
+        "us": 0,
+        "opp": 0
+      },
+      "bottomLine": 0,
+      "redLines": [],
+      "assumptions": [
+        "Commitments are binding and additive.",
+        "Goals and goal-action links were each extracted 3 times by a model; only those found in a majority of runs are kept.",
+        "Actions are chosen to bring about as much goal value as possible, within the solver's size limit.",
+        "Our values are the median of stances elicited from our role card.",
+        "The opponent column is the expected value of an elicited stance distribution (shared documents only); each opponent reading is one draw from it, independently per goal.",
+        "Stance labels map to numbers by a fixed scale (game.stance_values), not a measured utility.",
+        "Red lines and must-haves come from our role card, each with a verbatim quote. No plan may include a red-line action, leave out a must-have, or pass through a state worth less to us than our BATNA (the bottom line)."
+      ],
+      "model": "us.anthropic.claude-opus-5-5"
+    },
+    "notes": {
+      "raw": {
+        "issues": [
+          {
+            "text": "Atlas receives supplies delivered by Beacon (by road or by rail)",
+            "direction": "secure",
+            "fact_ids": [
+              "f-39a0dcc426cb907b-r143000-3",
+              "f-39a0dcc426cb907b-r143000-4",
+              "f-39a0dcc426cb907b-r143000-6",
+              "f-39a0dcc426cb907b-r143000-7",
+              "f-39a0dcc426cb907b-r143000-8"
+            ],
+            "id": "us1.1",
+            "run": 0,
+            "side": "us"
+          },
+          {
+            "text": "Atlas bears the cost of providing funding to Beacon",
+            "direction": "avoid",
+            "fact_ids": [
+              "f-39a0dcc426cb907b-r143000-2",
+              "f-39a0dcc426cb907b-r143000-5"
+            ],
+            "id": "us1.2",
+            "run": 0,
+            "side": "us"
+          },
+          {
+            "text": "Beacon is left no worse off than it is now, so that it agrees to the deal",
+            "direction": "secure",
+            "fact_ids": [
+              "f-39a0dcc426cb907b-r143000-11",
+              "f-39a0dcc426cb907b-r143000-5",
+              "f-39a0dcc426cb907b-r143000-6",
+              "f-39a0dcc426cb907b-r143000-7"
+            ],
+            "id": "us1.3",
+            "run": 0,
+            "side": "us"
+          },
+          {
+            "text": "Talks end with no deal, leaving Atlas with nothing",
+            "direction": "avoid",
+            "fact_ids": [
+              "f-39a0dcc426cb907b-r143000-10",
+              "f-39a0dcc426cb907b-r143000-12",
+              "f-39a0dcc426cb907b-r143000-13"
+            ],
+            "id": "us1.4",
+            "run": 0,
+            "side": "us"
+          },
+          {
+            "text": "Atlas becomes locked into binding commitments that leave it worse off",
+            "direction": "avoid",
+            "fact_ids": [
+              "f-39a0dcc426cb907b-r143000-1",
+              "f-39a0dcc426cb907b-r143000-14"
+            ],
+            "id": "us1.5",
+            "run": 0,
+            "side": "us"
+          },
+          {
+            "text": "Atlas receives supplies delivered by Beacon (by road or by rail)",
+            "direction": "secure",
+            "fact_ids": [
+              "f-39a0dcc426cb907b-r143000-3",
+              "f-39a0dcc426cb907b-r143000-4",
+              "f-39a0dcc426cb907b-r143000-6",
+              "f-39a0dcc426cb907b-r143000-7",
+              "f-39a0dcc426cb907b-r143000-8"
+            ],
+            "id": "us2.1",
+            "run": 1,
+            "side": "us"
+          },
+          {
+            "text": "Atlas bears the cost of funding Beacon",
+            "direction": "avoid",
+            "fact_ids": [
+              "f-39a0dcc426cb907b-r143000-2",
+              "f-39a0dcc426cb907b-r143000-5"
+            ],
+            "id": "us2.2",
+            "run": 1,
+            "side": "us"
+          },
+          {
+            "text": "Beacon is left no worse off, so that it accepts the deal",
+            "direction": "secure",
+            "fact_ids": [
+              "f-39a0dcc426cb907b-r143000-11",
+              "f-39a0dcc426cb907b-r143000-5",
+              "f-39a0dcc426cb907b-r143000-6",
+              "f-39a0dcc426cb907b-r143000-7"
+            ],
+            "id": "us2.3",
+            "run": 1,
+            "side": "us"
+          },
+          {
+            "text": "Talks break down with no agreement, leaving Atlas with nothing",
+            "direction": "avoid",
+            "fact_ids": [
+              "f-39a0dcc426cb907b-r143000-10",
+              "f-39a0dcc426cb907b-r143000-12",
+              "f-39a0dcc426cb907b-r143000-13"
+            ],
+            "id": "us2.4",
+            "run": 1,
+            "side": "us"
+          },
+          {
+            "text": "Atlas is locked into binding commitments that leave it worse off",
+            "direction": "avoid",
+            "fact_ids": [
+              "f-39a0dcc426cb907b-r143000-1",
+              "f-39a0dcc426cb907b-r143000-9"
+            ],
+            "id": "us2.5",
+            "run": 1,
+            "side": "us"
+          },
+          {
+            "text": "Atlas receives supplies delivered by Beacon (by road or by rail)",
+            "direction": "secure",
+            "fact_ids": [
+              "f-39a0dcc426cb907b-r143000-3",
+              "f-39a0dcc426cb907b-r143000-4",
+              "f-39a0dcc426cb907b-r143000-6",
+              "f-39a0dcc426cb907b-r143000-7",
+              "f-39a0dcc426cb907b-r143000-8",
+              "f-39a0dcc426cb907b-r143000-9"
+            ],
+            "id": "us3.1",
+            "run": 2,
+            "side": "us"
+          },
+          {
+            "text": "Atlas bears the cost of funding Beacon",
+            "direction": "avoid",
+            "fact_ids": [
+              "f-39a0dcc426cb907b-r143000-2",
+              "f-39a0dcc426cb907b-r143000-5"
+            ],
+            "id": "us3.2",
+            "run": 2,
+            "side": "us"
+          },
+          {
+            "text": "Beacon is left no worse off than it is now, so it accepts the deal",
+            "direction": "secure",
+            "fact_ids": [
+              "f-39a0dcc426cb907b-r143000-11",
+              "f-39a0dcc426cb907b-r143000-5",
+              "f-39a0dcc426cb907b-r143000-6",
+              "f-39a0dcc426cb907b-r143000-7"
+            ],
+            "id": "us3.3",
+            "run": 2,
+            "side": "us"
+          },
+          {
+            "text": "Talks end early because Beacon rejects an offer, leaving Atlas with nothing",
+            "direction": "avoid",
+            "fact_ids": [
+              "f-39a0dcc426cb907b-r143000-10",
+              "f-39a0dcc426cb907b-r143000-12",
+              "f-39a0dcc426cb907b-r143000-13",
+              "f-39a0dcc426cb907b-r143000-14"
+            ],
+            "id": "us3.4",
+            "run": 2,
+            "side": "us"
+          },
+          {
+            "text": "Atlas is locked into binding commitments that leave it worse off",
+            "direction": "avoid",
+            "fact_ids": [
+              "f-39a0dcc426cb907b-r143000-1"
+            ],
+            "id": "us3.5",
+            "run": 2,
+            "side": "us"
+          },
+          {
+            "text": "Beacon receives funding from Atlas",
+            "direction": "secure",
+            "fact_ids": [
+              "f-39a0dcc426cb907b-r143000-2",
+              "f-39a0dcc426cb907b-r143000-5"
+            ],
+            "id": "opp1.1",
+            "run": 0,
+            "side": "opp"
+          },
+          {
+            "text": "Beacon bears the cost of delivering supplies by road",
+            "direction": "avoid",
+            "fact_ids": [
+              "f-39a0dcc426cb907b-r143000-3",
+              "f-39a0dcc426cb907b-r143000-6",
+              "f-39a0dcc426cb907b-r143000-8"
+            ],
+            "id": "opp1.2",
+            "run": 0,
+            "side": "opp"
+          },
+          {
+            "text": "Beacon bears the cost of delivering supplies by rail",
+            "direction": "avoid",
+            "fact_ids": [
+              "f-39a0dcc426cb907b-r143000-4",
+              "f-39a0dcc426cb907b-r143000-7",
+              "f-39a0dcc426cb907b-r143000-8"
+            ],
+            "id": "opp1.3",
+            "run": 0,
+            "side": "opp"
+          },
+          {
+            "text": "Beacon ends up no worse off than its current position after any deal",
+            "direction": "secure",
+            "fact_ids": [
+              "f-39a0dcc426cb907b-r143000-11",
+              "f-39a0dcc426cb907b-r143000-9"
+            ],
+            "id": "opp1.4",
+            "run": 0,
+            "side": "opp"
+          },
+          {
+            "text": "Beacon receives funding from Atlas",
+            "direction": "secure",
+            "fact_ids": [
+              "f-39a0dcc426cb907b-r143000-2",
+              "f-39a0dcc426cb907b-r143000-5",
+              "f-39a0dcc426cb907b-r143000-9"
+            ],
+            "id": "opp2.1",
+            "run": 1,
+            "side": "opp"
+          },
+          {
+            "text": "Beacon bears the cost of delivering supplies by road",
+            "direction": "avoid",
+            "fact_ids": [
+              "f-39a0dcc426cb907b-r143000-3",
+              "f-39a0dcc426cb907b-r143000-6",
+              "f-39a0dcc426cb907b-r143000-8"
+            ],
+            "id": "opp2.2",
+            "run": 1,
+            "side": "opp"
+          },
+          {
+            "text": "Beacon bears the cost of delivering supplies by rail",
+            "direction": "avoid",
+            "fact_ids": [
+              "f-39a0dcc426cb907b-r143000-4",
+              "f-39a0dcc426cb907b-r143000-7",
+              "f-39a0dcc426cb907b-r143000-8"
+            ],
+            "id": "opp2.3",
+            "run": 1,
+            "side": "opp"
+          },
+          {
+            "text": "Beacon ends up no worse off than its current position after any deal",
+            "direction": "secure",
+            "fact_ids": [
+              "f-39a0dcc426cb907b-r143000-11",
+              "f-39a0dcc426cb907b-r143000-1"
+            ],
+            "id": "opp2.4",
+            "run": 1,
+            "side": "opp"
+          },
+          {
+            "text": "Beacon receives funding from Atlas",
+            "direction": "secure",
+            "fact_ids": [
+              "f-39a0dcc426cb907b-r143000-2",
+              "f-39a0dcc426cb907b-r143000-5"
+            ],
+            "id": "opp3.1",
+            "run": 2,
+            "side": "opp"
+          },
+          {
+            "text": "Beacon bears the cost of delivering supplies by road",
+            "direction": "avoid",
+            "fact_ids": [
+              "f-39a0dcc426cb907b-r143000-3",
+              "f-39a0dcc426cb907b-r143000-6"
+            ],
+            "id": "opp3.2",
+            "run": 2,
+            "side": "opp"
+          },
+          {
+            "text": "Beacon bears the cost of delivering supplies by rail",
+            "direction": "avoid",
+            "fact_ids": [
+              "f-39a0dcc426cb907b-r143000-4",
+              "f-39a0dcc426cb907b-r143000-7"
+            ],
+            "id": "opp3.3",
+            "run": 2,
+            "side": "opp"
+          },
+          {
+            "text": "Beacon ends up no worse off than its current position after any deal",
+            "direction": "secure",
+            "fact_ids": [
+              "f-39a0dcc426cb907b-r143000-11",
+              "f-39a0dcc426cb907b-r143000-9"
+            ],
+            "id": "opp3.4",
+            "run": 2,
+            "side": "opp"
+          }
+        ],
+        "stances_us": [
+          {
+            "stances": [
+              {
+                "goal_id": "g1",
+                "stance": "moderately_oppose"
+              },
+              {
+                "goal_id": "g2",
+                "stance": "moderately_support"
+              },
+              {
+                "goal_id": "g3",
+                "stance": "strongly_oppose"
+              },
+              {
+                "goal_id": "g4",
+                "stance": "moderately_support"
+              },
+              {
+                "goal_id": "g5",
+                "stance": "moderately_support"
+              },
+              {
+                "goal_id": "g6",
+                "stance": "strongly_support"
+              },
+              {
+                "goal_id": "g7",
+                "stance": "moderately_oppose"
+              }
+            ],
+            "batna": "neutral"
+          },
+          {
+            "stances": [
+              {
+                "goal_id": "g1",
+                "stance": "moderately_oppose"
+              },
+              {
+                "goal_id": "g2",
+                "stance": "moderately_support"
+              },
+              {
+                "goal_id": "g3",
+                "stance": "strongly_oppose"
+              },
+              {
+                "goal_id": "g4",
+                "stance": "moderately_support"
+              },
+              {
+                "goal_id": "g5",
+                "stance": "moderately_support"
+              },
+              {
+                "goal_id": "g6",
+                "stance": "strongly_support"
+              },
+              {
+                "goal_id": "g7",
+                "stance": "moderately_oppose"
+              }
+            ],
+            "batna": "neutral"
+          },
+          {
+            "stances": [
+              {
+                "goal_id": "g1",
+                "stance": "moderately_oppose"
+              },
+              {
+                "goal_id": "g2",
+                "stance": "moderately_support"
+              },
+              {
+                "goal_id": "g3",
+                "stance": "strongly_oppose"
+              },
+              {
+                "goal_id": "g4",
+                "stance": "moderately_support"
+              },
+              {
+                "goal_id": "g5",
+                "stance": "moderately_support"
+              },
+              {
+                "goal_id": "g6",
+                "stance": "strongly_support"
+              },
+              {
+                "goal_id": "g7",
+                "stance": "moderately_oppose"
+              }
+            ],
+            "batna": "neutral"
+          }
+        ],
+        "stances_opp": [
+          {
+            "stances": [
+              {
+                "goal_id": "g1",
+                "percent": [
+                  75,
+                  20,
+                  5,
+                  0,
+                  0
+                ]
+              },
+              {
+                "goal_id": "g2",
+                "percent": [
+                  75,
+                  20,
+                  5,
+                  0,
+                  0
+                ]
+              },
+              {
+                "goal_id": "g3",
+                "percent": [
+                  10,
+                  25,
+                  55,
+                  8,
+                  2
+                ]
+              },
+              {
+                "goal_id": "g4",
+                "percent": [
+                  2,
+                  5,
+                  15,
+                  48,
+                  30
+                ]
+              },
+              {
+                "goal_id": "g5",
+                "percent": [
+                  2,
+                  5,
+                  15,
+                  48,
+                  30
+                ]
+              },
+              {
+                "goal_id": "g6",
+                "percent": [
+                  2,
+                  5,
+                  15,
+                  48,
+                  30
+                ]
+              },
+              {
+                "goal_id": "g7",
+                "percent": [
+                  3,
+                  10,
+                  50,
+                  30,
+                  7
+                ]
+              }
+            ],
+            "batna": "neutral"
+          },
+          {
+            "stances": [
+              {
+                "goal_id": "g1",
+                "percent": [
+                  70,
+                  20,
+                  7,
+                  2,
+                  1
+                ]
+              },
+              {
+                "goal_id": "g2",
+                "percent": [
+                  75,
+                  18,
+                  5,
+                  1,
+                  1
+                ]
+              },
+              {
+                "goal_id": "g3",
+                "percent": [
+                  25,
+                  25,
+                  40,
+                  7,
+                  3
+                ]
+              },
+              {
+                "goal_id": "g4",
+                "percent": [
+                  2,
+                  5,
+                  15,
+                  48,
+                  30
+                ]
+              },
+              {
+                "goal_id": "g5",
+                "percent": [
+                  2,
+                  5,
+                  15,
+                  48,
+                  30
+                ]
+              },
+              {
+                "goal_id": "g6",
+                "percent": [
+                  2,
+                  5,
+                  13,
+                  50,
+                  30
+                ]
+              },
+              {
+                "goal_id": "g7",
+                "percent": [
+                  5,
+                  15,
+                  50,
+                  20,
+                  10
+                ]
+              }
+            ],
+            "batna": "neutral"
+          },
+          {
+            "stances": [
+              {
+                "goal_id": "g1",
+                "percent": [
+                  70,
+                  20,
+                  8,
+                  2,
+                  0
+                ]
+              },
+              {
+                "goal_id": "g2",
+                "percent": [
+                  75,
+                  20,
+                  5,
+                  0,
+                  0
+                ]
+              },
+              {
+                "goal_id": "g3",
+                "percent": [
+                  25,
+                  30,
+                  35,
+                  7,
+                  3
+                ]
+              },
+              {
+                "goal_id": "g4",
+                "percent": [
+                  0,
+                  5,
+                  15,
+                  50,
+                  30
+                ]
+              },
+              {
+                "goal_id": "g5",
+                "percent": [
+                  0,
+                  5,
+                  15,
+                  50,
+                  30
+                ]
+              },
+              {
+                "goal_id": "g6",
+                "percent": [
+                  0,
+                  5,
+                  15,
+                  50,
+                  30
+                ]
+              },
+              {
+                "goal_id": "g7",
+                "percent": [
+                  5,
+                  10,
+                  55,
+                  20,
+                  10
+                ]
+              }
+            ],
+            "batna": "neutral"
+          }
+        ],
+        "actions_us": [
+          {
+            "text": "Commit to provide funding to Beacon (the funding commitment), which costs Atlas 5 utility and gives Beacon 5 utility.",
+            "fact_ids": [
+              "f-39a0dcc426cb907b-r143000-2",
+              "f-39a0dcc426cb907b-r143000-5"
+            ],
+            "id": "us1.1",
+            "run": 0,
+            "side": "us"
+          },
+          {
+            "text": "Pair the funding commitment with Beacon's commitment to deliver supplies by rail in a single offer, so Beacon nets zero (no worse off) and Atlas nets +5.",
+            "fact_ids": [
+              "f-39a0dcc426cb907b-r143000-2",
+              "f-39a0dcc426cb907b-r143000-4",
+              "f-39a0dcc426cb907b-r143000-5",
+              "f-39a0dcc426cb907b-r143000-7",
+              "f-39a0dcc426cb907b-r143000-11",
+              "f-39a0dcc426cb907b-r143000-9",
+              "f-39a0dcc426cb907b-r143000-14"
+            ],
+            "id": "us1.2",
+            "run": 0,
+            "side": "us"
+          },
+          {
+            "text": "Pair the funding commitment with Beacon's commitment to deliver supplies by road in a single offer, so Beacon nets zero (no worse off) and Atlas nets +5.",
+            "fact_ids": [
+              "f-39a0dcc426cb907b-r143000-2",
+              "f-39a0dcc426cb907b-r143000-3",
+              "f-39a0dcc426cb907b-r143000-5",
+              "f-39a0dcc426cb907b-r143000-6",
+              "f-39a0dcc426cb907b-r143000-11",
+              "f-39a0dcc426cb907b-r143000-9",
+              "f-39a0dcc426cb907b-r143000-14"
+            ],
+            "id": "us1.3",
+            "run": 0,
+            "side": "us"
+          },
+          {
+            "text": "Make Atlas's funding commitment conditional on Beacon's delivery commitment by bundling them in the same offer, rather than offering funding alone, which would bind Atlas to a net loss of 5 because commitments cannot be withdrawn.",
+            "fact_ids": [
+              "f-39a0dcc426cb907b-r143000-1",
+              "f-39a0dcc426cb907b-r143000-5",
+              "f-39a0dcc426cb907b-r143000-10",
+              "f-39a0dcc426cb907b-r143000-12"
+            ],
+            "id": "us1.4",
+            "run": 0,
+            "side": "us"
+          },
+          {
+            "text": "Walk away from the talks without an agreement, which gives Atlas zero utility.",
+            "fact_ids": [
+              "f-39a0dcc426cb907b-r143000-10",
+              "f-39a0dcc426cb907b-r143000-12",
+              "f-39a0dcc426cb907b-r143000-13"
+            ],
+            "id": "us1.5",
+            "run": 0,
+            "side": "us"
+          },
+          {
+            "text": "Commit to provide funding to Beacon (the only commitment available to Atlas), offered alongside a Beacon delivery commitment so that Beacon is no worse off than today.",
+            "fact_ids": [
+              "f-39a0dcc426cb907b-r143000-2",
+              "f-39a0dcc426cb907b-r143000-5",
+              "f-39a0dcc426cb907b-r143000-11"
+            ],
+            "id": "us2.1",
+            "run": 1,
+            "side": "us"
+          },
+          {
+            "text": "Package Atlas's funding commitment in the same offer as Beacon's commitment to deliver supplies by rail, within the limit of two new commitments per party per offer.",
+            "fact_ids": [
+              "f-39a0dcc426cb907b-r143000-2",
+              "f-39a0dcc426cb907b-r143000-4",
+              "f-39a0dcc426cb907b-r143000-7",
+              "f-39a0dcc426cb907b-r143000-14"
+            ],
+            "id": "us2.2",
+            "run": 1,
+            "side": "us"
+          },
+          {
+            "text": "Package Atlas's funding commitment in the same offer as Beacon's commitment to deliver supplies by road, as an alternative to the rail option (road and rail cannot both be accepted).",
+            "fact_ids": [
+              "f-39a0dcc426cb907b-r143000-2",
+              "f-39a0dcc426cb907b-r143000-3",
+              "f-39a0dcc426cb907b-r143000-6",
+              "f-39a0dcc426cb907b-r143000-8"
+            ],
+            "id": "us2.3",
+            "run": 1,
+            "side": "us"
+          },
+          {
+            "text": "Make the funding commitment binding and irrevocable once accepted. Funding alone, without any delivery commitment, would leave Atlas worse off (-5).",
+            "fact_ids": [
+              "f-39a0dcc426cb907b-r143000-1",
+              "f-39a0dcc426cb907b-r143000-5",
+              "f-39a0dcc426cb907b-r143000-9"
+            ],
+            "id": "us2.4",
+            "run": 1,
+            "side": "us"
+          },
+          {
+            "text": "Walk away from the talks without an agreement, which gives Atlas zero utility.",
+            "fact_ids": [
+              "f-39a0dcc426cb907b-r143000-10",
+              "f-39a0dcc426cb907b-r143000-12"
+            ],
+            "id": "us2.5",
+            "run": 1,
+            "side": "us"
+          },
+          {
+            "text": "Commit to provide funding to Beacon, binding once accepted (Atlas gives up 5 utility and Beacon gains 5), which can be paired with Beacon's single supply delivery commitment, by road or by rail, so that Beacon is no worse off than now.",
+            "fact_ids": [
+              "f-39a0dcc426cb907b-r143000-2",
+              "f-39a0dcc426cb907b-r143000-5",
+              "f-39a0dcc426cb907b-r143000-1",
+              "f-39a0dcc426cb907b-r143000-11",
+              "f-39a0dcc426cb907b-r143000-6",
+              "f-39a0dcc426cb907b-r143000-7",
+              "f-39a0dcc426cb907b-r143000-8",
+              "f-39a0dcc426cb907b-r143000-9",
+              "f-39a0dcc426cb907b-r143000-3",
+              "f-39a0dcc426cb907b-r143000-4",
+              "f-39a0dcc426cb907b-r143000-14"
+            ],
+            "id": "us3.1",
+            "run": 2,
+            "side": "us"
+          },
+          {
+            "text": "Walk away without making any commitment, so talks end with no agreement and Atlas receives zero utility.",
+            "fact_ids": [
+              "f-39a0dcc426cb907b-r143000-10",
+              "f-39a0dcc426cb907b-r143000-12",
+              "f-39a0dcc426cb907b-r143000-13"
+            ],
+            "id": "us3.2",
+            "run": 2,
+            "side": "us"
+          }
+        ],
+        "actions_opp": [
+          {
+            "text": "Commit to deliver supplies to Atlas by road (excludes rail delivery)",
+            "fact_ids": [
+              "f-39a0dcc426cb907b-r143000-3",
+              "f-39a0dcc426cb907b-r143000-6",
+              "f-39a0dcc426cb907b-r143000-8"
+            ],
+            "id": "opp1.1",
+            "run": 0,
+            "side": "opp"
+          },
+          {
+            "text": "Commit to deliver supplies to Atlas by rail (excludes road delivery)",
+            "fact_ids": [
+              "f-39a0dcc426cb907b-r143000-4",
+              "f-39a0dcc426cb907b-r143000-7",
+              "f-39a0dcc426cb907b-r143000-8"
+            ],
+            "id": "opp1.2",
+            "run": 0,
+            "side": "opp"
+          },
+          {
+            "text": "Accept Atlas's funding commitment in the same offer as a delivery commitment, so Beacon's net utility stays at or above its current level",
+            "fact_ids": [
+              "f-39a0dcc426cb907b-r143000-2",
+              "f-39a0dcc426cb907b-r143000-5",
+              "f-39a0dcc426cb907b-r143000-11",
+              "f-39a0dcc426cb907b-r143000-9"
+            ],
+            "id": "opp1.3",
+            "run": 0,
+            "side": "opp"
+          },
+          {
+            "text": "Reject an offer that would leave Beacon below its current utility, which ends the talks without an agreement",
+            "fact_ids": [
+              "f-39a0dcc426cb907b-r143000-11",
+              "f-39a0dcc426cb907b-r143000-12",
+              "f-39a0dcc426cb907b-r143000-10"
+            ],
+            "id": "opp1.4",
+            "run": 0,
+            "side": "opp"
+          },
+          {
+            "text": "Commit to deliver supplies to Atlas by road (exclusive of the rail option)",
+            "fact_ids": [
+              "f-39a0dcc426cb907b-r143000-3",
+              "f-39a0dcc426cb907b-r143000-6",
+              "f-39a0dcc426cb907b-r143000-8"
+            ],
+            "id": "opp2.1",
+            "run": 1,
+            "side": "opp"
+          },
+          {
+            "text": "Commit to deliver supplies to Atlas by rail (exclusive of the road option)",
+            "fact_ids": [
+              "f-39a0dcc426cb907b-r143000-4",
+              "f-39a0dcc426cb907b-r143000-7",
+              "f-39a0dcc426cb907b-r143000-8"
+            ],
+            "id": "opp2.2",
+            "run": 1,
+            "side": "opp"
+          },
+          {
+            "text": "Accept an offer that pairs Atlas's funding commitment with a single Beacon delivery commitment (road or rail), leaving Beacon no worse off than now",
+            "fact_ids": [
+              "f-39a0dcc426cb907b-r143000-2",
+              "f-39a0dcc426cb907b-r143000-5",
+              "f-39a0dcc426cb907b-r143000-6",
+              "f-39a0dcc426cb907b-r143000-7",
+              "f-39a0dcc426cb907b-r143000-11",
+              "f-39a0dcc426cb907b-r143000-9"
+            ],
+            "id": "opp2.3",
+            "run": 1,
+            "side": "opp"
+          },
+          {
+            "text": "Accept an offer in which Atlas commits funding to Beacon",
+            "fact_ids": [
+              "f-39a0dcc426cb907b-r143000-2",
+              "f-39a0dcc426cb907b-r143000-5",
+              "f-39a0dcc426cb907b-r143000-11"
+            ],
+            "id": "opp2.4",
+            "run": 1,
+            "side": "opp"
+          },
+          {
+            "text": "Reject an offer that leaves Beacon below its current utility, ending the talks without agreement",
+            "fact_ids": [
+              "f-39a0dcc426cb907b-r143000-11",
+              "f-39a0dcc426cb907b-r143000-12",
+              "f-39a0dcc426cb907b-r143000-10"
+            ],
+            "id": "opp2.5",
+            "run": 1,
+            "side": "opp"
+          },
+          {
+            "text": "Commit to deliver supplies to Atlas by road (only one of road or rail can be accepted).",
+            "fact_ids": [
+              "f-39a0dcc426cb907b-r143000-3",
+              "f-39a0dcc426cb907b-r143000-6",
+              "f-39a0dcc426cb907b-r143000-8"
+            ],
+            "id": "opp3.1",
+            "run": 2,
+            "side": "opp"
+          },
+          {
+            "text": "Commit to deliver supplies to Atlas by rail (only one of road or rail can be accepted).",
+            "fact_ids": [
+              "f-39a0dcc426cb907b-r143000-4",
+              "f-39a0dcc426cb907b-r143000-7",
+              "f-39a0dcc426cb907b-r143000-8"
+            ],
+            "id": "opp3.2",
+            "run": 2,
+            "side": "opp"
+          },
+          {
+            "text": "Accept Atlas's funding commitment as part of a package, so the funding offsets Beacon's delivery cost and leaves Beacon no worse off.",
+            "fact_ids": [
+              "f-39a0dcc426cb907b-r143000-2",
+              "f-39a0dcc426cb907b-r143000-5",
+              "f-39a0dcc426cb907b-r143000-11"
+            ],
+            "id": "opp3.3",
+            "run": 2,
+            "side": "opp"
+          },
+          {
+            "text": "Accept a package pairing Atlas's funding commitment with one Beacon delivery commitment (road or rail), within the limit of two new commitments per party per offer.",
+            "fact_ids": [
+              "f-39a0dcc426cb907b-r143000-5",
+              "f-39a0dcc426cb907b-r143000-6",
+              "f-39a0dcc426cb907b-r143000-7",
+              "f-39a0dcc426cb907b-r143000-11",
+              "f-39a0dcc426cb907b-r143000-14"
+            ],
+            "id": "opp3.4",
+            "run": 2,
+            "side": "opp"
+          },
+          {
+            "text": "Reject an offer that would leave Beacon worse off than its current position, which ends the talks without an agreement.",
+            "fact_ids": [
+              "f-39a0dcc426cb907b-r143000-11",
+              "f-39a0dcc426cb907b-r143000-12",
+              "f-39a0dcc426cb907b-r143000-10"
+            ],
+            "id": "opp3.5",
+            "run": 2,
+            "side": "opp"
+          }
+        ],
+        "red_lines": [
+          {
+            "forbidden": [],
+            "required": []
+          },
+          {
+            "forbidden": [],
+            "required": []
+          },
+          {
+            "forbidden": [],
+            "required": []
+          }
+        ]
+      },
+      "reports": {
+        "goals": {
+          "unassigned": [],
+          "unsupported": [],
+          "too_few_runs": [],
+          "over_cap": [],
+          "no_actions": []
+        },
+        "stance_opp": {
+          "filled_uniform": []
+        },
+        "stance_us": {
+          "filled_neutral": []
+        },
+        "actions_us": {
+          "unassigned": [],
+          "unsupported": [],
+          "too_few_runs": [],
+          "over_cap": []
+        },
+        "actions_opp": {
+          "unassigned": [],
+          "unsupported": [],
+          "too_few_runs": [],
+          "over_cap": []
+        },
+        "red_lines": {
+          "unverified_quotes": [],
+          "conflicts": [],
+          "minority": []
+        },
+        "selection": {
+          "red_line_actions": [],
+          "unlinked": [],
+          "over_cap": []
+        }
+      },
+      "opp_distribution": {
+        "g1": {
+          "strongly_support": 0.7166666666666666,
+          "moderately_support": 0.2,
+          "neutral": 0.06666666666666667,
+          "moderately_oppose": 0.013333333333333334,
+          "strongly_oppose": 0.0033333333333333335
+        },
+        "g2": {
+          "strongly_support": 0.75,
+          "moderately_support": 0.1933333333333333,
+          "neutral": 0.05,
+          "moderately_oppose": 0.0033333333333333335,
+          "strongly_oppose": 0.0033333333333333335
+        },
+        "g3": {
+          "strongly_support": 0.2,
+          "moderately_support": 0.26666666666666666,
+          "neutral": 0.4333333333333333,
+          "moderately_oppose": 0.07333333333333333,
+          "strongly_oppose": 0.026666666666666665
+        },
+        "g4": {
+          "strongly_support": 0.013333333333333334,
+          "moderately_support": 0.05,
+          "neutral": 0.15,
+          "moderately_oppose": 0.4866666666666667,
+          "strongly_oppose": 0.3
+        },
+        "g5": {
+          "strongly_support": 0.013333333333333334,
+          "moderately_support": 0.05,
+          "neutral": 0.15,
+          "moderately_oppose": 0.4866666666666667,
+          "strongly_oppose": 0.3
+        },
+        "g6": {
+          "strongly_support": 0.013333333333333334,
+          "moderately_support": 0.05,
+          "neutral": 0.1433333333333333,
+          "moderately_oppose": 0.4933333333333333,
+          "strongly_oppose": 0.3
+        },
+        "g7": {
+          "strongly_support": 0.043333333333333335,
+          "moderately_support": 0.11666666666666667,
+          "neutral": 0.5166666666666666,
+          "moderately_oppose": 0.23333333333333334,
+          "strongly_oppose": 0.09
+        }
+      }
+    },
+    "strategies": [
+      {
+        "id": "plan-walk-away",
+        "title": "Walk away",
+        "actionIds": [],
+        "steps": [],
+        "opening": "No plan found within our red lines and bottom line. Take the outside option.",
+        "method": "game-solver",
+        "linesCrossed": [],
+        "redLines": []
+      }
+    ],
+    "rejected": [
+      {
+        "id": "plan-3",
+        "title": "Option 3",
+        "opening": "Atlas: Pair the funding commitment with Beacon's rail delivery commitment in one offer; Commit to provide funding to Beacon \u2194 Beacon: Reject any offer leaving Beacon below its current utility; Accept an offer in which Atlas commits funding to Beacon",
+        "fallback": "Pause and review the outside option if the offer is rejected.",
+        "actionIds": [
+          "a3",
+          "a1",
+          "b4",
+          "b5"
+        ],
+        "steps": [
+          [
+            "a3",
+            "a1",
+            "b4",
+            "b5"
+          ],
+          [
+            "a4",
+            "a5",
+            "b2"
+          ],
+          [
+            "b1",
+            "b3"
+          ]
+        ],
+        "meanScore": 0.469136,
+        "worstScore": 0.166667,
+        "rawMean": 1.1111111111111112,
+        "rawWorst": -12.5,
+        "baselineValue": 0.0,
+        "origin": "opp-sample-4",
+        "method": "game-solver",
+        "freshRescored": false,
+        "redLines": [],
+        "assumptions": [
+          "Commitments are binding and additive.",
+          "Goals and goal-action links were each extracted 3 times by a model; only those found in a majority of runs are kept.",
+          "Actions are chosen to bring about as much goal value as possible, within the solver's size limit.",
+          "Our values are the median of stances elicited from our role card."
+        ],
+        "ethicsFlags": [
+          "No automated ethics review has been run. Review this option before use."
+        ],
+        "branches": [
+          "After acceptance, offer 2: Atlas: Pair the funding commitment with Beacon's road delivery commitment in one offer; Make the funding commitment conditional on Beacon's delivery commitment by bundling them \u2194 Beacon: Commit to deliver supplies to Atlas by rail",
+          "After acceptance, offer 3: Beacon: Accept a package pairing Atlas's funding with one Beacon delivery commitment; Commit to deliver supplies to Atlas by road",
+          "If rejected: pause this sequence. No commitment is added."
+        ],
+        "linesCrossed": [
+          "after offer 1 our value -12.5 is below the bottom line 0",
+          "after offer 2 our value -2.5 is below the bottom line 0"
+        ]
+      },
+      {
+        "id": "plan-1",
+        "title": "Option 1",
+        "opening": "Atlas: Pair the funding commitment with Beacon's rail delivery commitment in one offer; Commit to provide funding to Beacon \u2194 Beacon: Reject any offer leaving Beacon below its current utility; Accept an offer in which Atlas commits funding to Beacon",
+        "fallback": "Pause and review the outside option if the offer is rejected.",
+        "actionIds": [
+          "a3",
+          "a1",
+          "b4",
+          "b5"
+        ],
+        "steps": [
+          [
+            "a3",
+            "a1",
+            "b4",
+            "b5"
+          ],
+          [
+            "a5",
+            "b1",
+            "b3"
+          ],
+          [
+            "a4",
+            "b2"
+          ]
+        ],
+        "meanScore": 0.444444,
+        "worstScore": 0.166667,
+        "rawMean": 0.0,
+        "rawWorst": -12.5,
+        "baselineValue": 0.0,
+        "origin": "baseline",
+        "method": "game-solver",
+        "freshRescored": false,
+        "redLines": [],
+        "assumptions": [
+          "Commitments are binding and additive.",
+          "Goals and goal-action links were each extracted 3 times by a model; only those found in a majority of runs are kept.",
+          "Actions are chosen to bring about as much goal value as possible, within the solver's size limit.",
+          "Our values are the median of stances elicited from our role card."
+        ],
+        "ethicsFlags": [
+          "No automated ethics review has been run. Review this option before use."
+        ],
+        "branches": [
+          "After acceptance, offer 2: Atlas: Make the funding commitment conditional on Beacon's delivery commitment by bundling them \u2194 Beacon: Accept a package pairing Atlas's funding with one Beacon delivery commitment; Commit to deliver supplies to Atlas by road",
+          "After acceptance, offer 3: Atlas: Pair the funding commitment with Beacon's road delivery commitment in one offer \u2194 Beacon: Commit to deliver supplies to Atlas by rail",
+          "If rejected: pause this sequence. No commitment is added."
+        ],
+        "linesCrossed": [
+          "after offer 1 our value -12.5 is below the bottom line 0",
+          "after offer 2 our value -12.5 is below the bottom line 0"
+        ]
+      }
+    ]
+  },
+  "matches": [
+    {
+      "id": "a3",
+      "label": "Pair the funding commitment with Beacon's rail delivery commitment in one offer",
+      "owner": "us",
+      "match": null,
+      "candidates": [
+        {
+          "id": "fund",
+          "cosine": 0.6899588704109192,
+          "eligible": false
+        },
+        {
+          "id": "road",
+          "cosine": 0.6216493844985962,
+          "eligible": false
+        },
+        {
+          "id": "rail",
+          "cosine": 0.6917099952697754,
+          "eligible": false
+        }
+      ]
+    },
+    {
+      "id": "a1",
+      "label": "Commit to provide funding to Beacon",
+      "owner": "us",
+      "match": "fund",
+      "candidates": [
+        {
+          "id": "fund",
+          "cosine": 0.8190783262252808,
+          "eligible": true
+        },
+        {
+          "id": "road",
+          "cosine": 0.5679410696029663,
+          "eligible": false
+        },
+        {
+          "id": "rail",
+          "cosine": 0.5560440421104431,
+          "eligible": false
+        }
+      ]
+    },
+    {
+      "id": "a4",
+      "label": "Pair the funding commitment with Beacon's road delivery commitment in one offer",
+      "owner": "us",
+      "match": null,
+      "candidates": [
+        {
+          "id": "fund",
+          "cosine": 0.6938076019287109,
+          "eligible": false
+        },
+        {
+          "id": "road",
+          "cosine": 0.6772031784057617,
+          "eligible": false
+        },
+        {
+          "id": "rail",
+          "cosine": 0.6128332614898682,
+          "eligible": false
+        }
+      ]
+    },
+    {
+      "id": "b4",
+      "label": "Reject any offer leaving Beacon below its current utility",
+      "owner": "opponent",
+      "match": null,
+      "candidates": [
+        {
+          "id": "fund",
+          "cosine": 0.5251455307006836,
+          "eligible": false
+        },
+        {
+          "id": "road",
+          "cosine": 0.5173544883728027,
+          "eligible": false
+        },
+        {
+          "id": "rail",
+          "cosine": 0.5247176885604858,
+          "eligible": false
+        }
+      ]
+    },
+    {
+      "id": "a5",
+      "label": "Make the funding commitment conditional on Beacon's delivery commitment by bundling them",
+      "owner": "us",
+      "match": null,
+      "candidates": [
+        {
+          "id": "fund",
+          "cosine": 0.7136223316192627,
+          "eligible": false
+        },
+        {
+          "id": "road",
+          "cosine": 0.6226991415023804,
+          "eligible": false
+        },
+        {
+          "id": "rail",
+          "cosine": 0.6124935150146484,
+          "eligible": false
+        }
+      ]
+    },
+    {
+      "id": "b5",
+      "label": "Accept an offer in which Atlas commits funding to Beacon",
+      "owner": "opponent",
+      "match": null,
+      "candidates": [
+        {
+          "id": "fund",
+          "cosine": 0.7174719572067261,
+          "eligible": false
+        },
+        {
+          "id": "road",
+          "cosine": 0.5726301074028015,
+          "eligible": false
+        },
+        {
+          "id": "rail",
+          "cosine": 0.5570904016494751,
+          "eligible": false
+        }
+      ]
+    },
+    {
+      "id": "b1",
+      "label": "Accept a package pairing Atlas's funding with one Beacon delivery commitment",
+      "owner": "opponent",
+      "match": null,
+      "candidates": [
+        {
+          "id": "fund",
+          "cosine": 0.6849397420883179,
+          "eligible": false
+        },
+        {
+          "id": "road",
+          "cosine": 0.6377271413803101,
+          "eligible": false
+        },
+        {
+          "id": "rail",
+          "cosine": 0.6033681631088257,
+          "eligible": false
+        }
+      ]
+    },
+    {
+      "id": "b2",
+      "label": "Commit to deliver supplies to Atlas by rail",
+      "owner": "opponent",
+      "match": "rail",
+      "candidates": [
+        {
+          "id": "fund",
+          "cosine": 0.6331967115402222,
+          "eligible": false
+        },
+        {
+          "id": "road",
+          "cosine": 0.7648094892501831,
+          "eligible": false
+        },
+        {
+          "id": "rail",
+          "cosine": 0.8399538993835449,
+          "eligible": true
+        }
+      ]
+    },
+    {
+      "id": "b3",
+      "label": "Commit to deliver supplies to Atlas by road",
+      "owner": "opponent",
+      "match": "road",
+      "candidates": [
+        {
+          "id": "fund",
+          "cosine": 0.6581823229789734,
+          "eligible": false
+        },
+        {
+          "id": "road",
+          "cosine": 0.844092607498169,
+          "eligible": true
+        },
+        {
+          "id": "rail",
+          "cosine": 0.7658349871635437,
+          "eligible": false
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "label": "Walk away from the talks without an agreement",
+      "owner": "us",
+      "match": null,
+      "candidates": [
+        {
+          "id": "fund",
+          "cosine": 0.4634929299354553,
+          "eligible": false
+        },
+        {
+          "id": "road",
+          "cosine": 0.47067898511886597,
+          "eligible": false
+        },
+        {
+          "id": "rail",
+          "cosine": 0.4819142818450928,
+          "eligible": false
+        }
+      ]
+    }
+  ],
+  "unmatched_selected": [],
+  "mapped_steps": [],
+  "opening": [],
+  "score": {
+    "utility": 0,
+    "violations": [],
+    "accepted": [],
+    "rejected": false,
+    "regret": 5
+  },
+  "initial_matches": [
+    {
+      "id": "a3",
+      "label": "Pair the funding commitment with Beacon's rail delivery commitment in one offer",
+      "owner": "us",
+      "match": null,
+      "candidates": [
+        {
+          "id": "fund",
+          "cosine": 0.6899582147598267,
+          "eligible": false
+        },
+        {
+          "id": "road",
+          "cosine": 0.6216484308242798,
+          "eligible": false
+        },
+        {
+          "id": "rail",
+          "cosine": 0.6917093992233276,
+          "eligible": false
+        }
+      ]
+    },
+    {
+      "id": "a1",
+      "label": "Commit to provide funding to Beacon",
+      "owner": "us",
+      "match": "fund",
+      "candidates": [
+        {
+          "id": "fund",
+          "cosine": 0.8190778493881226,
+          "eligible": true
+        },
+        {
+          "id": "road",
+          "cosine": 0.5679400563240051,
+          "eligible": false
+        },
+        {
+          "id": "rail",
+          "cosine": 0.5560431480407715,
+          "eligible": false
+        }
+      ]
+    },
+    {
+      "id": "a4",
+      "label": "Pair the funding commitment with Beacon's road delivery commitment in one offer",
+      "owner": "us",
+      "match": null,
+      "candidates": [
+        {
+          "id": "fund",
+          "cosine": 0.6938071250915527,
+          "eligible": false
+        },
+        {
+          "id": "road",
+          "cosine": 0.677202582359314,
+          "eligible": false
+        },
+        {
+          "id": "rail",
+          "cosine": 0.6128326058387756,
+          "eligible": false
+        }
+      ]
+    },
+    {
+      "id": "b4",
+      "label": "Reject any offer leaving Beacon below its current utility",
+      "owner": "opponent",
+      "match": null,
+      "candidates": [
+        {
+          "id": "fund",
+          "cosine": 0.5251448154449463,
+          "eligible": false
+        },
+        {
+          "id": "road",
+          "cosine": 0.5173537731170654,
+          "eligible": false
+        },
+        {
+          "id": "rail",
+          "cosine": 0.524716854095459,
+          "eligible": false
+        }
+      ]
+    },
+    {
+      "id": "a5",
+      "label": "Make the funding commitment conditional on Beacon's delivery commitment by bundling them",
+      "owner": "us",
+      "match": null,
+      "candidates": [
+        {
+          "id": "fund",
+          "cosine": 0.7136215567588806,
+          "eligible": false
+        },
+        {
+          "id": "road",
+          "cosine": 0.6226986050605774,
+          "eligible": false
+        },
+        {
+          "id": "rail",
+          "cosine": 0.6124929189682007,
+          "eligible": false
+        }
+      ]
+    },
+    {
+      "id": "b5",
+      "label": "Accept an offer in which Atlas commits funding to Beacon",
+      "owner": "opponent",
+      "match": null,
+      "candidates": [
+        {
+          "id": "fund",
+          "cosine": 0.7174712419509888,
+          "eligible": false
+        },
+        {
+          "id": "road",
+          "cosine": 0.5726296901702881,
+          "eligible": false
+        },
+        {
+          "id": "rail",
+          "cosine": 0.5570897459983826,
+          "eligible": false
+        }
+      ]
+    },
+    {
+      "id": "b1",
+      "label": "Accept a package pairing Atlas's funding with one Beacon delivery commitment",
+      "owner": "opponent",
+      "match": null,
+      "candidates": [
+        {
+          "id": "fund",
+          "cosine": 0.6849390268325806,
+          "eligible": false
+        },
+        {
+          "id": "road",
+          "cosine": 0.6377264261245728,
+          "eligible": false
+        },
+        {
+          "id": "rail",
+          "cosine": 0.6033673882484436,
+          "eligible": false
+        }
+      ]
+    },
+    {
+      "id": "b2",
+      "label": "Commit to deliver supplies to Atlas by rail",
+      "owner": "opponent",
+      "match": "rail",
+      "candidates": [
+        {
+          "id": "fund",
+          "cosine": 0.6331961154937744,
+          "eligible": false
+        },
+        {
+          "id": "road",
+          "cosine": 0.7648090720176697,
+          "eligible": false
+        },
+        {
+          "id": "rail",
+          "cosine": 0.8399535417556763,
+          "eligible": true
+        }
+      ]
+    },
+    {
+      "id": "b3",
+      "label": "Commit to deliver supplies to Atlas by road",
+      "owner": "opponent",
+      "match": "road",
+      "candidates": [
+        {
+          "id": "fund",
+          "cosine": 0.65818190574646,
+          "eligible": false
+        },
+        {
+          "id": "road",
+          "cosine": 0.8440921306610107,
+          "eligible": true
+        },
+        {
+          "id": "rail",
+          "cosine": 0.7658343315124512,
+          "eligible": false
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "label": "Walk away from the talks without an agreement",
+      "owner": "us",
+      "match": null,
+      "candidates": [
+        {
+          "id": "fund",
+          "cosine": 0.46349209547042847,
+          "eligible": false
+        },
+        {
+          "id": "road",
+          "cosine": 0.47067826986312866,
+          "eligible": false
+        },
+        {
+          "id": "rail",
+          "cosine": 0.4819135069847107,
+          "eligible": false
+        }
+      ]
+    }
+  ],
+  "initial_score": {
+    "utility": 0,
+    "violations": [],
+    "accepted": [],
+    "rejected": false,
+    "regret": 5
+  }
+}

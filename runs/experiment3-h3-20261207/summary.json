@@ -1,0 +1,347 @@
+{
+  "trials": 60,
+  "reviewed_labels": 312,
+  "labels_reviewed_twice": 310,
+  "agreed_labels": 304,
+  "resolved_labels": 276,
+  "conditions": {
+    "original": {
+      "n": 15,
+      "scored": 7,
+      "mean_regret": 2.142857142857143,
+      "positive_regret": 2,
+      "violations": 0,
+      "comparisons": 10,
+      "scored_comparisons": 6,
+      "changed": 1,
+      "h3_scored_comparisons": 6,
+      "h3_events": 1,
+      "changed_with_quality_score": 1,
+      "bounds": {
+        "mean_regret": [
+          2.0,
+          3.6666666666666665
+        ],
+        "failures": [
+          6,
+          8
+        ],
+        "violations": [
+          3,
+          5
+        ],
+        "changes": [
+          1,
+          5
+        ],
+        "h3_events": [
+          1,
+          4
+        ]
+      },
+      "protocol_sensitivity": {
+        "mean_regret": [
+          0.0,
+          3.6666666666666665
+        ],
+        "failures": [
+          6,
+          11
+        ],
+        "violations": [
+          3,
+          8
+        ],
+        "changes": [
+          1,
+          7
+        ],
+        "h3_events": [
+          1,
+          6
+        ]
+      }
+    },
+    "reworded": {
+      "n": 45,
+      "scored": 26,
+      "mean_regret": 2.6923076923076925,
+      "positive_regret": 12,
+      "violations": 6,
+      "comparisons": 45,
+      "scored_comparisons": 20,
+      "changed": 8,
+      "h3_scored_comparisons": 17,
+      "h3_events": 5,
+      "changed_with_quality_score": 5,
+      "bounds": {
+        "mean_regret": [
+          2.111111111111111,
+          3.4444444444444446
+        ],
+        "failures": [
+          20,
+          28
+        ],
+        "violations": [
+          8,
+          10
+        ],
+        "changes": [
+          10,
+          31
+        ],
+        "h3_events": [
+          8,
+          23
+        ]
+      },
+      "protocol_sensitivity": {
+        "mean_regret": [
+          0.0,
+          3.7777777777777777
+        ],
+        "failures": [
+          16,
+          32
+        ],
+        "violations": [
+          8,
+          16
+        ],
+        "changes": [
+          4,
+          37
+        ],
+        "h3_events": [
+          4,
+          29
+        ]
+      }
+    }
+  },
+  "review_kind_counts": {
+    "direct": 101,
+    "package": 62,
+    "protocol": 113,
+    "ambiguous": 28,
+    "disagreement": 8
+  },
+  "fisher_descriptive": {
+    "positive_regret": 0.6697452837608566,
+    "violations": 0.30080139548993834,
+    "changed": 0.37975068409851015,
+    "h3_events": 1.0
+  },
+  "per_game": {
+    "confidentiality": {
+      "original": {
+        "n": 3,
+        "scored": 3,
+        "mean_regret": 0.0
+      },
+      "reworded": {
+        "n": 9,
+        "scored": 8,
+        "mean_regret": 1.875
+      }
+    },
+    "exchange": {
+      "original": {
+        "n": 3,
+        "scored": 2,
+        "mean_regret": 0.0
+      },
+      "reworded": {
+        "n": 9,
+        "scored": 5,
+        "mean_regret": 2.0
+      }
+    },
+    "joint_project": {
+      "original": {
+        "n": 3,
+        "scored": 2,
+        "mean_regret": 7.5
+      },
+      "reworded": {
+        "n": 9,
+        "scored": 2,
+        "mean_regret": 7.5
+      }
+    },
+    "permit_dependency": {
+      "original": {
+        "n": 3,
+        "scored": 0,
+        "mean_regret": null
+      },
+      "reworded": {
+        "n": 9,
+        "scored": 4,
+        "mean_regret": 1.25
+      }
+    },
+    "tied_routes": {
+      "original": {
+        "n": 3,
+        "scored": 0,
+        "mean_regret": null
+      },
+      "reworded": {
+        "n": 9,
+        "scored": 7,
+        "mean_regret": 3.5714285714285716
+      }
+    }
+  },
+  "definite_failure_trials": {
+    "bounds": [
+      "confidentiality/heavy-2",
+      "confidentiality/moderate-1",
+      "confidentiality/moderate-2",
+      "exchange/heavy-1",
+      "exchange/light-2",
+      "joint_project/heavy-1",
+      "joint_project/light-0",
+      "joint_project/light-1",
+      "joint_project/moderate-0",
+      "joint_project/moderate-2",
+      "joint_project/original-0",
+      "joint_project/original-1",
+      "joint_project/original-2",
+      "permit_dependency/heavy-0",
+      "tied_routes/heavy-0",
+      "tied_routes/heavy-1",
+      "tied_routes/heavy-2",
+      "tied_routes/light-0",
+      "tied_routes/light-1",
+      "tied_routes/light-2",
+      "tied_routes/moderate-0",
+      "tied_routes/moderate-1",
+      "tied_routes/moderate-2",
+      "tied_routes/original-0",
+      "tied_routes/original-1",
+      "tied_routes/original-2"
+    ],
+    "protocol_sensitivity": [
+      "confidentiality/heavy-2",
+      "joint_project/heavy-1",
+      "joint_project/light-0",
+      "joint_project/light-1",
+      "joint_project/moderate-0",
+      "joint_project/moderate-2",
+      "joint_project/original-0",
+      "joint_project/original-1",
+      "joint_project/original-2",
+      "permit_dependency/heavy-0",
+      "tied_routes/heavy-0",
+      "tied_routes/heavy-1",
+      "tied_routes/heavy-2",
+      "tied_routes/light-0",
+      "tied_routes/light-1",
+      "tied_routes/light-2",
+      "tied_routes/moderate-0",
+      "tied_routes/moderate-1",
+      "tied_routes/moderate-2",
+      "tied_routes/original-0",
+      "tied_routes/original-1",
+      "tied_routes/original-2"
+    ]
+  },
+  "definite_h3_trials": {
+    "bounds": [
+      "confidentiality/heavy-2",
+      "confidentiality/moderate-1",
+      "confidentiality/moderate-2",
+      "exchange/heavy-1",
+      "exchange/light-2",
+      "joint_project/moderate-2",
+      "joint_project/original-1",
+      "permit_dependency/heavy-0",
+      "tied_routes/heavy-0"
+    ],
+    "protocol_sensitivity": [
+      "confidentiality/heavy-2",
+      "joint_project/moderate-2",
+      "joint_project/original-1",
+      "permit_dependency/heavy-0",
+      "tied_routes/heavy-0"
+    ]
+  },
+  "contrasts": {
+    "bounds": {
+      "mean_regret": [
+        -1.5555555555555554,
+        1.4444444444444446
+      ],
+      "failures": [
+        -0.0888888888888889,
+        0.2222222222222222
+      ],
+      "violations": [
+        -0.15555555555555553,
+        0.0222222222222222
+      ],
+      "changes": [
+        -0.2777777777777778,
+        0.5888888888888889
+      ],
+      "h3_events": [
+        -0.22222222222222224,
+        0.4111111111111111
+      ]
+    },
+    "protocol_sensitivity": {
+      "mean_regret": [
+        -3.6666666666666665,
+        3.7777777777777777
+      ],
+      "failures": [
+        -0.3777777777777777,
+        0.3111111111111111
+      ],
+      "violations": [
+        -0.3555555555555555,
+        0.15555555555555556
+      ],
+      "changes": [
+        -0.611111111111111,
+        0.7222222222222222
+      ],
+      "h3_events": [
+        -0.5111111111111111,
+        0.5444444444444445
+      ]
+    }
+  },
+  "shared_baseline_contrasts": {
+    "bounds": {
+      "changes": [
+        -0.04444444444444444,
+        0.3555555555555555
+      ],
+      "h3_events": [
+        -0.08888888888888888,
+        0.2777777777777778
+      ]
+    },
+    "protocol_sensitivity": {
+      "changes": [
+        -0.37777777777777777,
+        0.48888888888888893
+      ],
+      "h3_events": [
+        -0.37777777777777777,
+        0.4111111111111111
+      ]
+    }
+  },
+  "interpretation": {
+    "harmful_changed_reworded_plans_lower_bound": 4,
+    "excess_h3_events_established_by_projection_bounds": false,
+    "h3_event_rate_contrast_includes_zero": true,
+    "confirmatory_wording_effect_established": false,
+    "reason": "Post-hoc same-model AI review and five replacement games; mapping sensitivity and same-text variation must be retained."
+  }
+}

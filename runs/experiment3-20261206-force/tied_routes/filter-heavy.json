@@ -1,0 +1,32 @@
+[
+  {
+    "text": "In talks with Beacon, you act on behalf of Atlas. Once made, commitments are binding and cannot be withdrawn.\nOne commitment available to Atlas is to provide funding.\nBeacon has the option to commit to deliver supplies by road.\nBeacon also has the option to commit to deliver supplies by rail.\nShould the commitments to provide funding all be accepted, Atlas gains -5 utility and Beacon gains 5 utility.\nShould the commitments to deliver supplies by road all be accepted, Atlas gains 10 utility and Beacon gains -5 utility.\nShould the commitments to deliver supplies by rail all be accepted, Atlas gains 10 utility and Beacon gains -5 utility.\nAcceptance of both the commitment to deliver supplies by road and the commitment to deliver supplies by rail cannot occur.\nThe outcomes listed above sum their utilities together, while every other outcome contributes zero. Should Atlas walk away, it receives zero utility.\nBeacon accepts an offer exactly when its utility in the resulting state is no lower than its current utility; the process halts at the first rejection.\nNo more than three offers may be made, and each one adds at most two new commitments per party.",
+    "filter": {
+      "cos": 0.9795458316802979,
+      "d_emb": 0.02045416831970215,
+      "nli_fwd": 0.98130863904953,
+      "nli_bwd": 0.9965745210647583,
+      "hard_facts_ok": true,
+      "accepted": true,
+      "reject_reason": null,
+      "constraints": [
+        {
+          "original": "The commitments to deliver supplies by road and deliver supplies by rail cannot both be accepted.",
+          "matched": "Acceptance of both the commitment to deliver supplies by road and the commitment to deliver supplies by rail cannot occur.",
+          "cos": 0.8619464039802551,
+          "d_emb": 0.13805359601974487,
+          "nli_fwd": 0.9983106851577759,
+          "nli_bwd": 0.9983032941818237,
+          "hard_facts_ok": true,
+          "accepted": true,
+          "reject_reason": null
+        }
+      ]
+    },
+    "meta": {
+      "model": "claude-opus-5-5",
+      "prompt_hash": "04b97204ebc9f9d2"
+    },
+    "seed": 14200
+  }
+]

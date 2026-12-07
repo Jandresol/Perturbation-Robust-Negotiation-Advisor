@@ -66,7 +66,7 @@ def _render(name, **fields):
 
 def _call(prompt, schema, cfg, seed):
     g = cfg["game"]
-    return llm.complete_json(prompt, schema, model=g["model"], base_url=cfg["llm"]["base_url"],
+    return cfg.get("complete_json", llm.complete_json)(prompt, schema, model=g["model"], base_url=cfg["llm"]["base_url"],
                              effort=g["effort"], max_tokens=g["max_tokens"], seed=seed)[0]
 
 

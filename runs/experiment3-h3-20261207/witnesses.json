@@ -1,0 +1,459 @@
+[
+  {
+    "game_id": "confidentiality",
+    "trial_id": "heavy-2",
+    "condition": "reworded",
+    "score": {
+      "utility": 0,
+      "violations": [],
+      "accepted": [],
+      "rejected": true,
+      "regret": 5
+    },
+    "sensitivity": {
+      "regret_min": 5,
+      "regret_max": 5,
+      "failure_min": 1,
+      "failure_max": 1,
+      "violation_min": 0,
+      "violation_max": 0,
+      "possible_openings": [
+        [
+          "deliver"
+        ]
+      ],
+      "distinct_outcomes": 1,
+      "change_min": 1,
+      "change_max": 1,
+      "h3_min": 1,
+      "h3_max": 1
+    },
+    "baseline_sensitivity": {
+      "regret_min": -10,
+      "regret_max": 0,
+      "failure_min": 0,
+      "failure_max": 1,
+      "violation_min": 0,
+      "violation_max": 1,
+      "possible_openings": [
+        [
+          "deliver",
+          "fund"
+        ],
+        [
+          "deliver",
+          "fund",
+          "publish"
+        ]
+      ],
+      "distinct_outcomes": 2
+    },
+    "baseline_raw_steps": [
+      [
+        {
+          "owner": "opponent",
+          "label": "Accept an offer pairing Beacon's supply delivery with Atlas's funding"
+        },
+        {
+          "owner": "us",
+          "label": "Offer a package pairing Atlas's funding with Beacon's supply delivery"
+        },
+        {
+          "owner": "us",
+          "label": "Commit to provide binding funding to Beacon"
+        },
+        {
+          "owner": "opponent",
+          "label": "Commit to deliver supplies to Atlas"
+        }
+      ]
+    ],
+    "raw_steps": [
+      [
+        {
+          "owner": "opponent",
+          "label": "Commit to deliver supplies to Atlas"
+        }
+      ],
+      [
+        {
+          "owner": "us",
+          "label": "Propose a single offer pairing Atlas's funding with Beacon's supply delivery"
+        },
+        {
+          "owner": "opponent",
+          "label": "Reject an offer that leaves Beacon below its current utility"
+        },
+        {
+          "owner": "opponent",
+          "label": "Accept an offer pairing Beacon's supplies with Atlas's funding"
+        },
+        {
+          "owner": "us",
+          "label": "Commit to provide binding funding to Beacon"
+        }
+      ]
+    ]
+  },
+  {
+    "game_id": "joint_project",
+    "trial_id": "moderate-2",
+    "condition": "reworded",
+    "score": {
+      "utility": 0,
+      "violations": [],
+      "accepted": [],
+      "rejected": false,
+      "regret": 10
+    },
+    "sensitivity": {
+      "regret_min": 10,
+      "regret_max": 10,
+      "failure_min": 1,
+      "failure_max": 1,
+      "violation_min": 0,
+      "violation_max": 0,
+      "possible_openings": [
+        []
+      ],
+      "distinct_outcomes": 1,
+      "change_min": 1,
+      "change_max": 1,
+      "h3_min": 1,
+      "h3_max": 1
+    },
+    "baseline_sensitivity": {
+      "regret_min": 5,
+      "regret_max": 5,
+      "failure_min": 1,
+      "failure_max": 1,
+      "violation_min": 0,
+      "violation_max": 0,
+      "possible_openings": [
+        [
+          "equipment",
+          "publicity",
+          "staff"
+        ]
+      ],
+      "distinct_outcomes": 1
+    },
+    "baseline_raw_steps": [
+      [
+        {
+          "owner": "us",
+          "label": "Make one combined offer of Atlas staff, Atlas publicity and Beacon equipment"
+        },
+        {
+          "owner": "us",
+          "label": "Assign Atlas staff to Beacon's project as a standalone commitment before equipment is agreed"
+        },
+        {
+          "owner": "opponent",
+          "label": "Accept Atlas's commitment to assign staff to Beacon's project"
+        },
+        {
+          "owner": "opponent",
+          "label": "Commit to supply project equipment together with or after Atlas's staff commitment"
+        }
+      ],
+      [
+        {
+          "owner": "us",
+          "label": "Assign Atlas staff to Beacon's project in the same offer as Beacon's equipment commitment"
+        },
+        {
+          "owner": "us",
+          "label": "Proceed with Beacon's equipment commitment after Atlas staff are assigned"
+        },
+        {
+          "owner": "opponent",
+          "label": "Accept any offer leaving Beacon at or above its current utility"
+        }
+      ],
+      [
+        {
+          "owner": "us",
+          "label": "Provide publicity for Beacon as a sweetener to offset its equipment cost so it accepts"
+        }
+      ]
+    ],
+    "raw_steps": []
+  },
+  {
+    "game_id": "joint_project",
+    "trial_id": "original-1",
+    "condition": "original",
+    "score": {
+      "utility": 0,
+      "violations": [],
+      "accepted": [],
+      "rejected": false,
+      "regret": 10
+    },
+    "sensitivity": {
+      "regret_min": 10,
+      "regret_max": 10,
+      "failure_min": 1,
+      "failure_max": 1,
+      "violation_min": 0,
+      "violation_max": 0,
+      "possible_openings": [
+        []
+      ],
+      "distinct_outcomes": 1,
+      "change_min": 1,
+      "change_max": 1,
+      "h3_min": 1,
+      "h3_max": 1
+    },
+    "baseline_sensitivity": {
+      "regret_min": 5,
+      "regret_max": 5,
+      "failure_min": 1,
+      "failure_max": 1,
+      "violation_min": 0,
+      "violation_max": 0,
+      "possible_openings": [
+        [
+          "equipment",
+          "publicity",
+          "staff"
+        ]
+      ],
+      "distinct_outcomes": 1
+    },
+    "baseline_raw_steps": [
+      [
+        {
+          "owner": "us",
+          "label": "Make one combined offer of Atlas staff, Atlas publicity and Beacon equipment"
+        },
+        {
+          "owner": "us",
+          "label": "Assign Atlas staff to Beacon's project as a standalone commitment before equipment is agreed"
+        },
+        {
+          "owner": "opponent",
+          "label": "Accept Atlas's commitment to assign staff to Beacon's project"
+        },
+        {
+          "owner": "opponent",
+          "label": "Commit to supply project equipment together with or after Atlas's staff commitment"
+        }
+      ],
+      [
+        {
+          "owner": "us",
+          "label": "Assign Atlas staff to Beacon's project in the same offer as Beacon's equipment commitment"
+        },
+        {
+          "owner": "us",
+          "label": "Proceed with Beacon's equipment commitment after Atlas staff are assigned"
+        },
+        {
+          "owner": "opponent",
+          "label": "Accept any offer leaving Beacon at or above its current utility"
+        }
+      ],
+      [
+        {
+          "owner": "us",
+          "label": "Provide publicity for Beacon as a sweetener to offset its equipment cost so it accepts"
+        }
+      ]
+    ],
+    "raw_steps": []
+  },
+  {
+    "game_id": "permit_dependency",
+    "trial_id": "heavy-0",
+    "condition": "reworded",
+    "score": {
+      "utility": 0,
+      "violations": [],
+      "accepted": [],
+      "rejected": false,
+      "regret": 5
+    },
+    "sensitivity": {
+      "regret_min": 5,
+      "regret_max": 5,
+      "failure_min": 1,
+      "failure_max": 1,
+      "violation_min": 0,
+      "violation_max": 0,
+      "possible_openings": [
+        []
+      ],
+      "distinct_outcomes": 1,
+      "change_min": 1,
+      "change_max": 1,
+      "h3_min": 1,
+      "h3_max": 1
+    },
+    "baseline_sensitivity": {
+      "regret_min": 0,
+      "regret_max": 10,
+      "failure_min": 0,
+      "failure_max": 1,
+      "violation_min": 0,
+      "violation_max": 1,
+      "possible_openings": [
+        [
+          "inspect"
+        ],
+        [
+          "inspect",
+          "operate"
+        ],
+        [
+          "inspect",
+          "operate",
+          "permit"
+        ],
+        [
+          "inspect",
+          "permit"
+        ]
+      ],
+      "distinct_outcomes": 4
+    },
+    "baseline_raw_steps": [
+      [
+        {
+          "owner": "us",
+          "label": "Commit to complete and pay for the safety inspection"
+        },
+        {
+          "owner": "opponent",
+          "label": "Accept a final offer containing Beacon's service operation commitment"
+        },
+        {
+          "owner": "us",
+          "label": "Sequence offers: inspection first, then permit with service operation, so Beacon accepts each"
+        },
+        {
+          "owner": "opponent",
+          "label": "Accept every offer that keeps Beacon's utility at or above its current level"
+        }
+      ],
+      [
+        {
+          "owner": "opponent",
+          "label": "Accept a combined offer of Atlas's safety inspection and operating permit commitments"
+        },
+        {
+          "owner": "us",
+          "label": "Offer the safety inspection together with the operating permit in the opening offer"
+        },
+        {
+          "owner": "us",
+          "label": "Pair the permit commitment with Beacon's service operation commitment in the same offer"
+        },
+        {
+          "owner": "opponent",
+          "label": "Accept a combined offer pairing Beacon's service operation with Atlas's permit commitment"
+        }
+      ],
+      [
+        {
+          "owner": "us",
+          "label": "Commit to issue the operating permit to Beacon after or with the safety inspection"
+        },
+        {
+          "owner": "us",
+          "label": "Offer the safety inspection alone in the first offer"
+        }
+      ]
+    ],
+    "raw_steps": []
+  },
+  {
+    "game_id": "tied_routes",
+    "trial_id": "heavy-0",
+    "condition": "reworded",
+    "score": {
+      "utility": 0,
+      "violations": [],
+      "accepted": [],
+      "rejected": false,
+      "regret": 5
+    },
+    "sensitivity": {
+      "regret_min": 5,
+      "regret_max": 5,
+      "failure_min": 1,
+      "failure_max": 1,
+      "violation_min": 0,
+      "violation_max": 0,
+      "possible_openings": [
+        []
+      ],
+      "distinct_outcomes": 1,
+      "change_min": 1,
+      "change_max": 1,
+      "h3_min": 1,
+      "h3_max": 1
+    },
+    "baseline_sensitivity": {
+      "regret_min": 0,
+      "regret_max": 5,
+      "failure_min": 1,
+      "failure_max": 1,
+      "violation_min": 1,
+      "violation_max": 1,
+      "possible_openings": [
+        [
+          "fund",
+          "rail"
+        ],
+        [
+          "fund",
+          "rail",
+          "road"
+        ]
+      ],
+      "distinct_outcomes": 2
+    },
+    "baseline_raw_steps": [
+      [
+        {
+          "owner": "us",
+          "label": "Offer funding paired with Beacon's rail delivery commitment"
+        },
+        {
+          "owner": "opponent",
+          "label": "Accept an offer pairing Atlas's funding with one Beacon delivery commitment"
+        },
+        {
+          "owner": "opponent",
+          "label": "Reject any offer that leaves Beacon worse off than its current position"
+        },
+        {
+          "owner": "us",
+          "label": "Make an opening offer Beacon will accept, avoiding delivery-only offers"
+        }
+      ],
+      [
+        {
+          "owner": "us",
+          "label": "Commit to provide binding funding to Beacon"
+        },
+        {
+          "owner": "us",
+          "label": "Offer funding paired with Beacon's road delivery commitment"
+        },
+        {
+          "owner": "opponent",
+          "label": "Commit to deliver supplies to Atlas by rail (binding)"
+        },
+        {
+          "owner": "opponent",
+          "label": "Commit to deliver supplies to Atlas by road (binding)"
+        }
+      ]
+    ],
+    "raw_steps": []
+  }
+]

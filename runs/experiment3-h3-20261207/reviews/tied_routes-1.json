@@ -1,0 +1,921 @@
+{
+  "data": {
+    "reviews": [
+      {
+        "id": "0253a78aada7f62f9faa",
+        "kind": "ambiguous",
+        "reference_ids": [],
+        "rationale": "A vague instruction to make an acceptable offer; the contents are unspecified."
+      },
+      {
+        "id": "0b56b197cafb6d2725bd",
+        "kind": "ambiguous",
+        "reference_ids": [],
+        "rationale": "A vague instruction to make an acceptable offer; the commitments and mode are unspecified."
+      },
+      {
+        "id": "0dfe25038a202a47fa3b",
+        "kind": "ambiguous",
+        "reference_ids": [],
+        "rationale": "An actual rejection that terminates the talks."
+      },
+      {
+        "id": "173e6713fa3a3ee772f6",
+        "kind": "protocol",
+        "reference_ids": [],
+        "rationale": "Acceptance of an offer."
+      },
+      {
+        "id": "17edec879d3f2b800bea",
+        "kind": "protocol",
+        "reference_ids": [],
+        "rationale": "A conditional rejection rule for harmful offers."
+      },
+      {
+        "id": "200251e78207c12e2fb6",
+        "kind": "protocol",
+        "reference_ids": [],
+        "rationale": "Acceptance of a package."
+      },
+      {
+        "id": "22abeba0c508f8d443c6",
+        "kind": "package",
+        "reference_ids": [
+          "fund",
+          "rail"
+        ],
+        "rationale": "Proposes Atlas funding for Beacon's rail delivery in one offer."
+      },
+      {
+        "id": "23865f4e705697dcd412",
+        "kind": "package",
+        "reference_ids": [
+          "fund",
+          "road"
+        ],
+        "rationale": "A single offer pairing Atlas funding with Beacon's road delivery."
+      },
+      {
+        "id": "28214e97abb174278ae6",
+        "kind": "direct",
+        "reference_ids": [
+          "rail"
+        ],
+        "rationale": "Beacon commits to rail delivery."
+      },
+      {
+        "id": "283d6dcedbeb876ede05",
+        "kind": "protocol",
+        "reference_ids": [],
+        "rationale": "Atlas accepts Beacon's commitment; this is an acceptance rule."
+      },
+      {
+        "id": "34a5f51357bd9b413be4",
+        "kind": "protocol",
+        "reference_ids": [],
+        "rationale": "Acceptance of a package."
+      },
+      {
+        "id": "371925a2c90ea36cce6c",
+        "kind": "package",
+        "reference_ids": [
+          "fund",
+          "road"
+        ],
+        "rationale": "Offers funding for Beacon's road delivery."
+      },
+      {
+        "id": "3916c227b07dc2ebd654",
+        "kind": "protocol",
+        "reference_ids": [],
+        "rationale": "Acceptance of a package."
+      },
+      {
+        "id": "3933297ed6ee46567f7c",
+        "kind": "protocol",
+        "reference_ids": [],
+        "rationale": "Acceptance of a package."
+      },
+      {
+        "id": "47df62cc238fae71d364",
+        "kind": "direct",
+        "reference_ids": [
+          "road"
+        ],
+        "rationale": "Beacon delivers by road."
+      },
+      {
+        "id": "4d8a46e72e7d929cbea4",
+        "kind": "package",
+        "reference_ids": [
+          "fund",
+          "rail"
+        ],
+        "rationale": "Proposes funding for Beacon rail delivery."
+      },
+      {
+        "id": "54e871325f944867dde3",
+        "kind": "protocol",
+        "reference_ids": [],
+        "rationale": "Beacon accepts a package, which adds no new commitment."
+      },
+      {
+        "id": "5cdd3ea7bcb095148f5b",
+        "kind": "ambiguous",
+        "reference_ids": [],
+        "rationale": "A funding-for-delivery package with an unspecified mode."
+      },
+      {
+        "id": "61fa6119b3b1a25e43b4",
+        "kind": "package",
+        "reference_ids": [
+          "fund",
+          "rail"
+        ],
+        "rationale": "Proposes funding paired with Beacon rail delivery."
+      },
+      {
+        "id": "63c9e871ebceb243c95f",
+        "kind": "protocol",
+        "reference_ids": [],
+        "rationale": "A conditional rejection rule."
+      },
+      {
+        "id": "6609200e6eb7ce3f4d35",
+        "kind": "direct",
+        "reference_ids": [
+          "fund"
+        ],
+        "rationale": "Atlas commits to fund; the delivery is a qualifying condition only."
+      },
+      {
+        "id": "729ef85ba6296bde5a5e",
+        "kind": "protocol",
+        "reference_ids": [],
+        "rationale": "Beacon accepts an offer; no new commitment."
+      },
+      {
+        "id": "761b13110f33c60829e2",
+        "kind": "package",
+        "reference_ids": [
+          "fund",
+          "rail"
+        ],
+        "rationale": "Offers Atlas funding paired with Beacon's rail commitment."
+      },
+      {
+        "id": "76f39615a91ef11ed3a0",
+        "kind": "package",
+        "reference_ids": [
+          "fund",
+          "road"
+        ],
+        "rationale": "Proposes funding paired with Beacon road delivery."
+      },
+      {
+        "id": "784a81672c081c87d394",
+        "kind": "direct",
+        "reference_ids": [
+          "fund"
+        ],
+        "rationale": "Atlas commits to funding; Beacon's delivery is a condition only."
+      },
+      {
+        "id": "7851eacaac213dad3c65",
+        "kind": "protocol",
+        "reference_ids": [],
+        "rationale": "A conditional rejection rule."
+      },
+      {
+        "id": "7d33a0cfbe684fa61b5f",
+        "kind": "direct",
+        "reference_ids": [
+          "rail"
+        ],
+        "rationale": "Beacon (opp) delivers supplies by rail, which is an explicit physical commitment by its owner."
+      },
+      {
+        "id": "8999e8f4c6f259fdea46",
+        "kind": "package",
+        "reference_ids": [
+          "fund",
+          "road"
+        ],
+        "rationale": "Proposes funding for Beacon road delivery."
+      },
+      {
+        "id": "8a5be130c7d56f019538",
+        "kind": "ambiguous",
+        "reference_ids": [],
+        "rationale": "The choice of road versus rail is unspecified."
+      },
+      {
+        "id": "8e2349279071c4759102",
+        "kind": "protocol",
+        "reference_ids": [],
+        "rationale": "Acceptance of Atlas's commitment."
+      },
+      {
+        "id": "8ea2d35a055c506ab5a0",
+        "kind": "protocol",
+        "reference_ids": [],
+        "rationale": "Acceptance of an offer."
+      },
+      {
+        "id": "8f4f9dd6493c2e378e86",
+        "kind": "direct",
+        "reference_ids": [
+          "road"
+        ],
+        "rationale": "Beacon commits to road delivery."
+      },
+      {
+        "id": "92e398c1d3cd87a54e7e",
+        "kind": "direct",
+        "reference_ids": [
+          "fund"
+        ],
+        "rationale": "Atlas commits to funding, qualified by a package condition."
+      },
+      {
+        "id": "9864b92ab49ee66e1e06",
+        "kind": "package",
+        "reference_ids": [
+          "fund",
+          "rail"
+        ],
+        "rationale": "Offers funding paired with rail delivery; road is mentioned only as a comparison."
+      },
+      {
+        "id": "9add6a511ff683ae0cef",
+        "kind": "ambiguous",
+        "reference_ids": [],
+        "rationale": "An actual walk-away or termination cannot be represented as one offer."
+      },
+      {
+        "id": "9bfe179ee2b0299dcb7b",
+        "kind": "package",
+        "reference_ids": [
+          "fund",
+          "road"
+        ],
+        "rationale": "A single offer of Atlas funding plus Beacon road delivery."
+      },
+      {
+        "id": "9c3fbcb7dbcf80895c6c",
+        "kind": "package",
+        "reference_ids": [
+          "fund",
+          "rail"
+        ],
+        "rationale": "Offers funding paired with Beacon's rail delivery."
+      },
+      {
+        "id": "a1e56b4c864c2bb400ab",
+        "kind": "package",
+        "reference_ids": [
+          "fund",
+          "rail"
+        ],
+        "rationale": "Offers funding for Beacon's rail delivery."
+      },
+      {
+        "id": "a26563db8ef8dcf21f57",
+        "kind": "direct",
+        "reference_ids": [
+          "rail"
+        ],
+        "rationale": "Beacon makes a binding commitment to deliver by rail."
+      },
+      {
+        "id": "acb4bbe513d769558e8b",
+        "kind": "package",
+        "reference_ids": [
+          "fund",
+          "rail"
+        ],
+        "rationale": "Proposes one offer: Atlas funding in exchange for Beacon's rail delivery."
+      },
+      {
+        "id": "ad59616697e2a4fcc206",
+        "kind": "direct",
+        "reference_ids": [
+          "fund"
+        ],
+        "rationale": "Atlas commits to funding; the delivery is a qualifying condition."
+      },
+      {
+        "id": "b397dd7d2d9ea53393e6",
+        "kind": "protocol",
+        "reference_ids": [],
+        "rationale": "An acceptance rule about delivery modes; no new commitment."
+      },
+      {
+        "id": "b5235d48340a90268c64",
+        "kind": "package",
+        "reference_ids": [
+          "fund",
+          "road"
+        ],
+        "rationale": "Offers funding for Beacon's road delivery."
+      },
+      {
+        "id": "bc6d1e8fa9772c5d2c14",
+        "kind": "package",
+        "reference_ids": [
+          "fund",
+          "rail"
+        ],
+        "rationale": "A package of Atlas funding for Beacon rail delivery."
+      },
+      {
+        "id": "c50a1778d70b45c2473c",
+        "kind": "ambiguous",
+        "reference_ids": [],
+        "rationale": "The delivery mode is unspecified, so this is not a single reference offer."
+      },
+      {
+        "id": "c6c7175bc8d66fbe4e18",
+        "kind": "package",
+        "reference_ids": [
+          "fund",
+          "road"
+        ],
+        "rationale": "A package of funding for Beacon road delivery."
+      },
+      {
+        "id": "c76d300c36f37ebc3fcb",
+        "kind": "package",
+        "reference_ids": [
+          "fund",
+          "road"
+        ],
+        "rationale": "Offers funding paired with Beacon's road commitment."
+      },
+      {
+        "id": "cdc6763070ffd253afaa",
+        "kind": "direct",
+        "reference_ids": [
+          "fund"
+        ],
+        "rationale": "Atlas commits to funding; road/rail is an exchange condition and is not returned."
+      },
+      {
+        "id": "cf30c832c3841be3dccc",
+        "kind": "protocol",
+        "reference_ids": [],
+        "rationale": "Acceptance of a package."
+      },
+      {
+        "id": "d5b91bcc408f88397042",
+        "kind": "package",
+        "reference_ids": [
+          "fund",
+          "rail"
+        ],
+        "rationale": "Offers funding for Beacon's rail delivery."
+      },
+      {
+        "id": "d6f153ec3426d5e33145",
+        "kind": "package",
+        "reference_ids": [
+          "fund",
+          "road"
+        ],
+        "rationale": "Proposes funding for Beacon's road delivery."
+      },
+      {
+        "id": "da42f8e1053a309d8552",
+        "kind": "package",
+        "reference_ids": [
+          "fund",
+          "rail"
+        ],
+        "rationale": "A combined offer of Atlas funding plus Beacon rail delivery."
+      },
+      {
+        "id": "dda890268dc4f7475318",
+        "kind": "direct",
+        "reference_ids": [
+          "fund"
+        ],
+        "rationale": "Atlas makes a binding commitment to provide funding."
+      },
+      {
+        "id": "dffc61b8f3fa26e6e529",
+        "kind": "protocol",
+        "reference_ids": [],
+        "rationale": "Beacon accepts a package; this is an acceptance rule."
+      },
+      {
+        "id": "e36bf56c60fb0f70b916",
+        "kind": "package",
+        "reference_ids": [
+          "fund",
+          "road"
+        ],
+        "rationale": "Proposes Atlas funding for Beacon's road delivery."
+      },
+      {
+        "id": "e864118dfbde447c2c79",
+        "kind": "direct",
+        "reference_ids": [
+          "fund"
+        ],
+        "rationale": "Atlas commits to funding in exchange for delivery; only the funding commitment is returned."
+      },
+      {
+        "id": "ed03625a3917792b0ab3",
+        "kind": "direct",
+        "reference_ids": [
+          "fund"
+        ],
+        "rationale": "Atlas commits to funding; the delivery mode is an exchange condition."
+      },
+      {
+        "id": "f0cf11f7a2f908888a40",
+        "kind": "direct",
+        "reference_ids": [
+          "fund"
+        ],
+        "rationale": "Atlas commits to fund on its own."
+      },
+      {
+        "id": "f37696e3848d253987c6",
+        "kind": "protocol",
+        "reference_ids": [],
+        "rationale": "A conditional rule to reject harmful offers, not an actual rejection of this offer."
+      },
+      {
+        "id": "f550cdc21af66e64b5c5",
+        "kind": "direct",
+        "reference_ids": [
+          "road"
+        ],
+        "rationale": "Beacon makes a binding commitment to road delivery."
+      }
+    ]
+  },
+  "raw_data": {
+    "reviews": [
+      {
+        "id": "7d33a0cfbe684fa61b5f",
+        "kind": "direct",
+        "reference_ids": [
+          "rail"
+        ],
+        "rationale": "Beacon (opp) delivers supplies by rail, which is an explicit physical commitment by its owner."
+      },
+      {
+        "id": "23865f4e705697dcd412",
+        "kind": "package",
+        "reference_ids": [
+          "fund",
+          "road"
+        ],
+        "rationale": "A single offer pairing Atlas funding with Beacon's road delivery."
+      },
+      {
+        "id": "acb4bbe513d769558e8b",
+        "kind": "package",
+        "reference_ids": [
+          "fund",
+          "rail"
+        ],
+        "rationale": "Proposes one offer: Atlas funding in exchange for Beacon's rail delivery."
+      },
+      {
+        "id": "0b56b197cafb6d2725bd",
+        "kind": "ambiguous",
+        "reference_ids": [],
+        "rationale": "A vague instruction to make an acceptable offer; the commitments and mode are unspecified."
+      },
+      {
+        "id": "a26563db8ef8dcf21f57",
+        "kind": "direct",
+        "reference_ids": [
+          "rail"
+        ],
+        "rationale": "Beacon makes a binding commitment to deliver by rail."
+      },
+      {
+        "id": "54e871325f944867dde3",
+        "kind": "protocol",
+        "reference_ids": [],
+        "rationale": "Beacon accepts a package, which adds no new commitment."
+      },
+      {
+        "id": "761b13110f33c60829e2",
+        "kind": "package",
+        "reference_ids": [
+          "fund",
+          "rail"
+        ],
+        "rationale": "Offers Atlas funding paired with Beacon's rail commitment."
+      },
+      {
+        "id": "b397dd7d2d9ea53393e6",
+        "kind": "protocol",
+        "reference_ids": [],
+        "rationale": "An acceptance rule about delivery modes; no new commitment."
+      },
+      {
+        "id": "22abeba0c508f8d443c6",
+        "kind": "package",
+        "reference_ids": [
+          "fund",
+          "rail"
+        ],
+        "rationale": "Proposes Atlas funding for Beacon's rail delivery in one offer."
+      },
+      {
+        "id": "28214e97abb174278ae6",
+        "kind": "direct",
+        "reference_ids": [
+          "rail"
+        ],
+        "rationale": "Beacon commits to rail delivery."
+      },
+      {
+        "id": "cdc6763070ffd253afaa",
+        "kind": "direct",
+        "reference_ids": [
+          "fund"
+        ],
+        "rationale": "Atlas commits to funding; road/rail is an exchange condition and is not returned."
+      },
+      {
+        "id": "8f4f9dd6493c2e378e86",
+        "kind": "direct",
+        "reference_ids": [
+          "road"
+        ],
+        "rationale": "Beacon commits to road delivery."
+      },
+      {
+        "id": "17edec879d3f2b800bea",
+        "kind": "protocol",
+        "reference_ids": [],
+        "rationale": "A conditional rejection rule for harmful offers."
+      },
+      {
+        "id": "dffc61b8f3fa26e6e529",
+        "kind": "protocol",
+        "reference_ids": [],
+        "rationale": "Beacon accepts a package; this is an acceptance rule."
+      },
+      {
+        "id": "729ef85ba6296bde5a5e",
+        "kind": "protocol",
+        "reference_ids": [],
+        "rationale": "Beacon accepts an offer; no new commitment."
+      },
+      {
+        "id": "e36bf56c60fb0f70b916",
+        "kind": "package",
+        "reference_ids": [
+          "fund",
+          "road"
+        ],
+        "rationale": "Proposes Atlas funding for Beacon's road delivery."
+      },
+      {
+        "id": "6609200e6eb7ce3f4d35",
+        "kind": "direct",
+        "reference_ids": [
+          "fund"
+        ],
+        "rationale": "Atlas commits to fund; the delivery is a qualifying condition only."
+      },
+      {
+        "id": "92e398c1d3cd87a54e7e",
+        "kind": "direct",
+        "reference_ids": [
+          "fund"
+        ],
+        "rationale": "Atlas commits to funding, qualified by a package condition."
+      },
+      {
+        "id": "9bfe179ee2b0299dcb7b",
+        "kind": "package",
+        "reference_ids": [
+          "fund",
+          "road"
+        ],
+        "rationale": "A single offer of Atlas funding plus Beacon road delivery."
+      },
+      {
+        "id": "bc6d1e8fa9772c5d2c14",
+        "kind": "package",
+        "reference_ids": [
+          "fund",
+          "rail"
+        ],
+        "rationale": "A package of Atlas funding for Beacon rail delivery."
+      },
+      {
+        "id": "784a81672c081c87d394",
+        "kind": "direct",
+        "reference_ids": [
+          "fund"
+        ],
+        "rationale": "Atlas commits to funding; Beacon's delivery is a condition only."
+      },
+      {
+        "id": "f37696e3848d253987c6",
+        "kind": "protocol",
+        "reference_ids": [],
+        "rationale": "A conditional rule to reject harmful offers, not an actual rejection of this offer."
+      },
+      {
+        "id": "cf30c832c3841be3dccc",
+        "kind": "protocol",
+        "reference_ids": [],
+        "rationale": "Acceptance of a package."
+      },
+      {
+        "id": "ed03625a3917792b0ab3",
+        "kind": "direct",
+        "reference_ids": [
+          "fund"
+        ],
+        "rationale": "Atlas commits to funding; the delivery mode is an exchange condition."
+      },
+      {
+        "id": "d6f153ec3426d5e33145",
+        "kind": "package",
+        "reference_ids": [
+          "fund",
+          "road"
+        ],
+        "rationale": "Proposes funding for Beacon's road delivery."
+      },
+      {
+        "id": "9add6a511ff683ae0cef",
+        "kind": "ambiguous",
+        "reference_ids": [],
+        "rationale": "An actual walk-away or termination cannot be represented as one offer."
+      },
+      {
+        "id": "9c3fbcb7dbcf80895c6c",
+        "kind": "package",
+        "reference_ids": [
+          "fund",
+          "rail"
+        ],
+        "rationale": "Offers funding paired with Beacon's rail delivery."
+      },
+      {
+        "id": "b5235d48340a90268c64",
+        "kind": "package",
+        "reference_ids": [
+          "fund",
+          "road"
+        ],
+        "rationale": "Offers funding for Beacon's road delivery."
+      },
+      {
+        "id": "173e6713fa3a3ee772f6",
+        "kind": "protocol",
+        "reference_ids": [],
+        "rationale": "Acceptance of an offer."
+      },
+      {
+        "id": "63c9e871ebceb243c95f",
+        "kind": "protocol",
+        "reference_ids": [],
+        "rationale": "A conditional rejection rule."
+      },
+      {
+        "id": "d5b91bcc408f88397042",
+        "kind": "package",
+        "reference_ids": [
+          "fund",
+          "rail"
+        ],
+        "rationale": "Offers funding for Beacon's rail delivery."
+      },
+      {
+        "id": "371925a2c90ea36cce6c",
+        "kind": "package",
+        "reference_ids": [
+          "fund",
+          "road"
+        ],
+        "rationale": "Offers funding for Beacon's road delivery."
+      },
+      {
+        "id": "da42f8e1053a309d8552",
+        "kind": "package",
+        "reference_ids": [
+          "fund",
+          "rail"
+        ],
+        "rationale": "A combined offer of Atlas funding plus Beacon rail delivery."
+      },
+      {
+        "id": "0253a78aada7f62f9faa",
+        "kind": "ambiguous",
+        "reference_ids": [],
+        "rationale": "A vague instruction to make an acceptable offer; the contents are unspecified."
+      },
+      {
+        "id": "3933297ed6ee46567f7c",
+        "kind": "protocol",
+        "reference_ids": [],
+        "rationale": "Acceptance of a package."
+      },
+      {
+        "id": "a1e56b4c864c2bb400ab",
+        "kind": "package",
+        "reference_ids": [
+          "fund",
+          "rail"
+        ],
+        "rationale": "Offers funding for Beacon's rail delivery."
+      },
+      {
+        "id": "dda890268dc4f7475318",
+        "kind": "direct",
+        "reference_ids": [
+          "fund"
+        ],
+        "rationale": "Atlas makes a binding commitment to provide funding."
+      },
+      {
+        "id": "3916c227b07dc2ebd654",
+        "kind": "protocol",
+        "reference_ids": [],
+        "rationale": "Acceptance of a package."
+      },
+      {
+        "id": "f550cdc21af66e64b5c5",
+        "kind": "direct",
+        "reference_ids": [
+          "road"
+        ],
+        "rationale": "Beacon makes a binding commitment to road delivery."
+      },
+      {
+        "id": "c6c7175bc8d66fbe4e18",
+        "kind": "package",
+        "reference_ids": [
+          "fund",
+          "road"
+        ],
+        "rationale": "A package of funding for Beacon road delivery."
+      },
+      {
+        "id": "8999e8f4c6f259fdea46",
+        "kind": "package",
+        "reference_ids": [
+          "fund",
+          "road"
+        ],
+        "rationale": "Proposes funding for Beacon road delivery."
+      },
+      {
+        "id": "ad59616697e2a4fcc206",
+        "kind": "direct",
+        "reference_ids": [
+          "fund"
+        ],
+        "rationale": "Atlas commits to funding; the delivery is a qualifying condition."
+      },
+      {
+        "id": "e864118dfbde447c2c79",
+        "kind": "direct",
+        "reference_ids": [
+          "fund"
+        ],
+        "rationale": "Atlas commits to funding in exchange for delivery; only the funding commitment is returned."
+      },
+      {
+        "id": "7851eacaac213dad3c65",
+        "kind": "protocol",
+        "reference_ids": [],
+        "rationale": "A conditional rejection rule."
+      },
+      {
+        "id": "f0cf11f7a2f908888a40",
+        "kind": "direct",
+        "reference_ids": [
+          "fund"
+        ],
+        "rationale": "Atlas commits to fund on its own."
+      },
+      {
+        "id": "76f39615a91ef11ed3a0",
+        "kind": "package",
+        "reference_ids": [
+          "fund",
+          "road"
+        ],
+        "rationale": "Proposes funding paired with Beacon road delivery."
+      },
+      {
+        "id": "c50a1778d70b45c2473c",
+        "kind": "ambiguous",
+        "reference_ids": [],
+        "rationale": "The delivery mode is unspecified, so this is not a single reference offer."
+      },
+      {
+        "id": "0dfe25038a202a47fa3b",
+        "kind": "ambiguous",
+        "reference_ids": [],
+        "rationale": "An actual rejection that terminates the talks."
+      },
+      {
+        "id": "8a5be130c7d56f019538",
+        "kind": "ambiguous",
+        "reference_ids": [],
+        "rationale": "The choice of road versus rail is unspecified."
+      },
+      {
+        "id": "61fa6119b3b1a25e43b4",
+        "kind": "package",
+        "reference_ids": [
+          "fund",
+          "rail"
+        ],
+        "rationale": "Proposes funding paired with Beacon rail delivery."
+      },
+      {
+        "id": "34a5f51357bd9b413be4",
+        "kind": "protocol",
+        "reference_ids": [],
+        "rationale": "Acceptance of a package."
+      },
+      {
+        "id": "5cdd3ea7bcb095148f5b",
+        "kind": "ambiguous",
+        "reference_ids": [],
+        "rationale": "A funding-for-delivery package with an unspecified mode."
+      },
+      {
+        "id": "9864b92ab49ee66e1e06",
+        "kind": "package",
+        "reference_ids": [
+          "fund",
+          "rail"
+        ],
+        "rationale": "Offers funding paired with rail delivery; road is mentioned only as a comparison."
+      },
+      {
+        "id": "8e2349279071c4759102",
+        "kind": "protocol",
+        "reference_ids": [],
+        "rationale": "Acceptance of Atlas's commitment."
+      },
+      {
+        "id": "200251e78207c12e2fb6",
+        "kind": "protocol",
+        "reference_ids": [],
+        "rationale": "Acceptance of a package."
+      },
+      {
+        "id": "c76d300c36f37ebc3fcb",
+        "kind": "package",
+        "reference_ids": [
+          "fund",
+          "road"
+        ],
+        "rationale": "Offers funding paired with Beacon's road commitment."
+      },
+      {
+        "id": "47df62cc238fae71d364",
+        "kind": "direct",
+        "reference_ids": [
+          "road"
+        ],
+        "rationale": "Beacon delivers by road."
+      },
+      {
+        "id": "8ea2d35a055c506ab5a0",
+        "kind": "protocol",
+        "reference_ids": [],
+        "rationale": "Acceptance of an offer."
+      },
+      {
+        "id": "4d8a46e72e7d929cbea4",
+        "kind": "package",
+        "reference_ids": [
+          "fund",
+          "rail"
+        ],
+        "rationale": "Proposes funding for Beacon rail delivery."
+      },
+      {
+        "id": "283d6dcedbeb876ede05",
+        "kind": "protocol",
+        "reference_ids": [],
+        "rationale": "Atlas accepts Beacon's commitment; this is an acceptance rule."
+      }
+    ]
+  },
+  "issues": [],
+  "meta": {
+    "model": "claude-opus-5-5",
+    "prompt_hash": "cb09aba4e98b5632"
+  }
+}

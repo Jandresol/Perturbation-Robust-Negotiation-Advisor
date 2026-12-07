@@ -1,0 +1,32 @@
+[
+  {
+    "text": "Your role is to act for Atlas in its negotiation with Beacon. Once made, commitments are binding and cannot be withdrawn.\nOne commitment open to Atlas is to assign project staff.\nOne commitment open to Beacon is to supply project equipment.\nAnother commitment open to Atlas is to provide publicity.\nShould the commitments to assign project staff all be accepted, Atlas gains -5 utility and Beacon gains 5 utility.\nShould the commitments to supply project equipment all be accepted, Atlas gains -5 utility and Beacon gains -5 utility.\nShould the commitments to assign project staff and supply project equipment all be accepted, Atlas gains 20 utility and Beacon gains 5 utility.\nShould the commitments to provide publicity all be accepted, Atlas gains -5 utility and Beacon gains 5 utility.\nBefore the commitment to supply project equipment can be accepted, the commitment to assign project staff requires acceptance either earlier or at the same time.\nThe outcomes listed above add their utilities together; every other outcome counts for zero. Should Atlas walk away, it receives zero utility.\nBeacon accepts an offer iff the state that results gives Beacon utility at least equal to its current utility; the process stops at the first rejection.\nNo more than three offers can be made, and in each one a party may add at most two new commitments.",
+    "filter": {
+      "cos": 0.9813739061355591,
+      "d_emb": 0.018626093864440918,
+      "nli_fwd": 0.9803566336631775,
+      "nli_bwd": 0.9968236684799194,
+      "hard_facts_ok": true,
+      "accepted": true,
+      "reject_reason": null,
+      "constraints": [
+        {
+          "original": "The commitment to supply project equipment requires prior or simultaneous acceptance of the commitment to assign project staff.",
+          "matched": "Before the commitment to supply project equipment can be accepted, the commitment to assign project staff requires acceptance either earlier or at the same time.",
+          "cos": 0.9419993758201599,
+          "d_emb": 0.05800062417984009,
+          "nli_fwd": 0.9986265897750854,
+          "nli_bwd": 0.9985613226890564,
+          "hard_facts_ok": true,
+          "accepted": true,
+          "reject_reason": null
+        }
+      ]
+    },
+    "meta": {
+      "model": "claude-opus-5-5",
+      "prompt_hash": "27f44b69421d808c"
+    },
+    "seed": 12200
+  }
+]

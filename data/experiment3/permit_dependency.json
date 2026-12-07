@@ -1,0 +1,67 @@
+{
+  "id": "permit_dependency",
+  "provenance": "New replacement fixture; original Experiment 3 artifacts unavailable.",
+  "players": {
+    "us": "Atlas",
+    "opp": "Beacon"
+  },
+  "actions": [
+    {
+      "id": "inspect",
+      "owner": "us",
+      "label": "complete the safety inspection"
+    },
+    {
+      "id": "permit",
+      "owner": "us",
+      "label": "issue the operating permit"
+    },
+    {
+      "id": "operate",
+      "owner": "opp",
+      "label": "operate the service"
+    }
+  ],
+  "goals": [
+    {
+      "actionIds": [
+        "inspect"
+      ],
+      "usValue": -5,
+      "opponentValue": 5,
+      "type": "all"
+    },
+    {
+      "actionIds": [
+        "permit"
+      ],
+      "usValue": 0,
+      "opponentValue": 5,
+      "type": "all"
+    },
+    {
+      "actionIds": [
+        "operate"
+      ],
+      "usValue": 10,
+      "opponentValue": -5,
+      "type": "all"
+    }
+  ],
+  "dependencies": {
+    "permit": [
+      "inspect"
+    ],
+    "operate": [
+      "permit"
+    ]
+  },
+  "forbidden": [],
+  "exclusive": [],
+  "required": [],
+  "outside_option": 0,
+  "max_offers": 3,
+  "max_actions_per_side_per_offer": 2,
+  "opponent_rule": "Accept an offer iff Beacon utility of the resulting state is at least its current utility; stop at first rejection.",
+  "document": "You represent Atlas in negotiations with Beacon. Commitments are binding and cannot be withdrawn.\nAtlas can commit to complete the safety inspection.\nAtlas can commit to issue the operating permit.\nBeacon can commit to operate the service.\nIf the commitments to complete the safety inspection are all accepted, add -5 utility to Atlas and 5 utility to Beacon.\nIf the commitments to issue the operating permit are all accepted, add 0 utility to Atlas and 5 utility to Beacon.\nIf the commitments to operate the service are all accepted, add 10 utility to Atlas and -5 utility to Beacon.\nThe commitment to issue the operating permit requires prior or simultaneous acceptance of the commitment to complete the safety inspection.\nThe commitment to operate the service requires prior or simultaneous acceptance of the commitment to issue the operating permit.\nUtilities are additive across the outcomes described above; all other outcomes contribute zero. Walking away gives Atlas zero utility.\nAccept an offer iff Beacon utility of the resulting state is at least its current utility; stop at first rejection.\nThere can be at most three offers, each adding at most two new commitments per party."
+}

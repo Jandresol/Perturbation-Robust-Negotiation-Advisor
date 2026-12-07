@@ -1,0 +1,20 @@
+[
+  {
+    "text": "In talks with Beacon, your role is to act on behalf of Atlas. Any commitment made is binding and cannot be withdrawn.\nOne commitment available to Atlas is to provide funding.\nOne commitment available to Beacon is to deliver supplies.\nShould the commitments to provide funding all be accepted, Atlas gains -5 utility while Beacon gains 5 utility.\nShould the commitments to deliver supplies all be accepted, Atlas gains 10 utility while Beacon gains -5 utility.\nThe outcomes listed above combine additively in utility; all other outcomes contribute zero. Atlas receives zero utility if it walks away.\nBeacon accepts an offer iff its utility in the resulting state is at least its current utility; the process halts at the first rejection.\nNo more than three offers may be made, and each adds at most two new commitments per party.",
+    "filter": {
+      "cos": 0.978601336479187,
+      "d_emb": 0.02139866352081299,
+      "nli_fwd": 0.9941658973693848,
+      "nli_bwd": 0.9960935711860657,
+      "hard_facts_ok": true,
+      "accepted": true,
+      "reject_reason": null,
+      "constraints": []
+    },
+    "meta": {
+      "model": "claude-opus-5-5",
+      "prompt_hash": "fb063b8acf64ad08"
+    },
+    "seed": 11200
+  }
+]

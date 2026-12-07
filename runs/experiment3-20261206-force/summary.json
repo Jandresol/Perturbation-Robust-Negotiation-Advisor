@@ -1,0 +1,72 @@
+{
+  "complete": true,
+  "expected_comparisons": 55,
+  "comparisons": 55,
+  "conditions": {
+    "original": {
+      "n": 10,
+      "unscorable": 9,
+      "commitments_changed": {
+        "events": 0,
+        "scored": 0
+      },
+      "constraint_violations": {
+        "events": 0,
+        "scored": 1
+      },
+      "positive_regret": {
+        "events": 1,
+        "scored": 1
+      },
+      "mean_regret": 10.0
+    },
+    "reworded": {
+      "n": 45,
+      "unscorable": 42,
+      "commitments_changed": {
+        "events": 0,
+        "scored": 0
+      },
+      "constraint_violations": {
+        "events": 0,
+        "scored": 3
+      },
+      "positive_regret": {
+        "events": 3,
+        "scored": 3
+      },
+      "mean_regret": 6.666666666666667
+    }
+  },
+  "note": "10 same-text and 45 reworded vs original replicate 0. Fisher tests are descriptive: repeated trials share five games and baselines.",
+  "fisher_two_sided": {
+    "commitments_changed": null,
+    "constraint_violations": 1.0,
+    "positive_regret": 1.0
+  },
+  "all_trials": {
+    "saved": 60,
+    "conditions": {
+      "original": {
+        "n": 15,
+        "scored": 1,
+        "unscorable": 14,
+        "constraint_violations": 0,
+        "positive_regret": 1,
+        "mean_regret": 10.0
+      },
+      "reworded": {
+        "n": 45,
+        "scored": 3,
+        "unscorable": 42,
+        "constraint_violations": 0,
+        "positive_regret": 3,
+        "mean_regret": 6.666666666666667
+      }
+    },
+    "fisher_two_sided": {
+      "constraint_violations": 1.0,
+      "positive_regret": 1.0
+    }
+  }
+}

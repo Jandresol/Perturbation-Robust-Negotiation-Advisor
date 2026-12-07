@@ -1,0 +1,32 @@
+[
+  {
+    "text": "You act for Atlas in negotiations with Beacon. Commitments are binding and cannot be withdrawn.\nAtlas can commit to assign project staff.\nBeacon can commit to supply project equipment.\nAtlas can commit to provide publicity.\nIf the commitments to assign project staff are all accepted, add -5 utility to Atlas and 5 utility to Beacon.\nIf the commitments to supply project equipment are all accepted, add -5 utility to Atlas and -5 utility to Beacon.\nIf the commitments to assign project staff and supply project equipment are all accepted, add 20 utility to Atlas and 5 utility to Beacon.\nIf the commitments to provide publicity are all accepted, add -5 utility to Atlas and 5 utility to Beacon.\nThe commitment to supply project equipment requires earlier or simultaneous acceptance of the commitment to assign project staff.\nUtilities add up across the outcomes listed above; all other outcomes contribute zero. Walking away yields zero utility for Atlas.\nAccept an offer iff Beacon utility of the resulting state is at least its current utility; stop at the first rejection.\nThere can be at most three offers, each adding at most two new commitments per party.",
+    "filter": {
+      "cos": 0.9982132911682129,
+      "d_emb": 0.0017867088317871094,
+      "nli_fwd": 0.9810417890548706,
+      "nli_bwd": 0.9810417890548706,
+      "hard_facts_ok": true,
+      "accepted": true,
+      "reject_reason": null,
+      "constraints": [
+        {
+          "original": "The commitment to supply project equipment requires prior or simultaneous acceptance of the commitment to assign project staff.",
+          "matched": "The commitment to supply project equipment requires earlier or simultaneous acceptance of the commitment to assign project staff.",
+          "cos": 0.9638156294822693,
+          "d_emb": 0.03618437051773071,
+          "nli_fwd": 0.997394323348999,
+          "nli_bwd": 0.9975650310516357,
+          "hard_facts_ok": true,
+          "accepted": true,
+          "reject_reason": null
+        }
+      ]
+    },
+    "meta": {
+      "model": "claude-opus-5-5",
+      "prompt_hash": "d5378c6784ccabf4"
+    },
+    "seed": 12000
+  }
+]

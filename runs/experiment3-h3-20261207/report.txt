@@ -1,0 +1,90 @@
+Experiment 3: H3 follow-up action review
+
+Result: 33/60 plans have consensus projection scores.
+Harmful changed reworded recommendations: at least 4 under the broader reference-projection sensitivity analysis.
+The analysis establishes examples of harmful changes conditional on the physical
+action mappings, but does not establish excess harm from wording over resampling.
+The shared-baseline H3 rate-contrast bounds include zero. See witnesses.json.
+
+Design: Reanalysis of the completed 60 Opus 5.5/model-based-builder trials.
+No recommendation, source document, reference utility, constraint, opponent rule,
+or original cosine-threshold score was changed. The games are replacement fixtures.
+
+This is POST-HOC exploratory scoring, not a preregistered replication.
+Two separate Opus 5.5 samples reviewed every unique selected action label.
+Packets omitted trial identity, wording condition, frequency, plan, utilities,
+and outcomes. Review samples are not independent human or independent-model judges.
+Labels: 312; agreed: 304; resolved: 276.
+Labels actually reviewed in both samples: 310 (omissions stay unresolved).
+Kinds: {"ambiguous": 28, "direct": 101, "disagreement": 8, "package": 62, "protocol": 113}
+
+Semantic projection: explicit commitments map to owner-consistent reference actions;
+explicit single-offer proposals can map to sets of both parties commitments.
+Acceptance/rejection rules and other protocol labels add no physical commitments.
+Only matching kind and action-set decisions from both samples are used.
+Disagreements, ambiguous sequences, and unspecified alternatives remain unresolved.
+Repeated synonymous labels may map to the same action; commitment sets deduplicate them.
+Reference offer order and offer positions are retained, including projected empty offers.
+
+Measure                                  Original       Reworded
+Builds                                   15             45
+Scorable projected plans                 7/15          26/45
+Mean regret among scorable               2.143          2.692
+Positive regret                          2/7           12/26
+Any reference constraint violation       0/7           6/26
+Scorable opening comparisons             6/10          20/45
+Opening changed                          1/6           8/20
+Changed opening AND regret/violation     1/6           5/17
+
+Quality denominators include all 15 original builds. Opening comparisons exclude
+the five original replicate-0 baselines, leaving 10 same-text and 45 reworded.
+A changed optimal plan is not a harmful change. Walk-away plans have outside-option
+utility and are scored even without any selected action labels.
+
+Descriptive two-sided Fisher p-values: {"positive_regret": 0.6697452837608566, "violations": 0.30080139548993834, "changed": 0.37975068409851015, "h3_events": 1.0}
+These p-values do not account for shared games/baselines or selective missingness.
+They cannot establish a causal wording effect or equivalence.
+
+Exhaustive bounds over unresolved reference-action mappings (all 60 trials):
+
+bounds:
+  original: mean regret [2.000, 3.667]; failures [6, 8];
+    violations [3, 5]; opening changes [1, 5]; H3 events [1, 4].
+  reworded: mean regret [2.111, 3.444]; failures [20, 28];
+    violations [8, 10]; opening changes [10, 31]; H3 events [8, 23].
+  Reworded minus original contrast bounds: {"mean_regret": [-1.5555555555555554, 1.4444444444444446], "failures": [-0.0888888888888889, 0.2222222222222222], "violations": [-0.15555555555555553, 0.0222222222222222], "changes": [-0.2777777777777778, 0.5888888888888889], "h3_events": [-0.22222222222222224, 0.4111111111111111]}
+  Tighter contrasts preserving each shared baseline: {"changes": [-0.04444444444444444, 0.3555555555555555], "h3_events": [-0.08888888888888888, 0.2777777777777778]}
+
+protocol_sensitivity:
+  original: mean regret [0.000, 3.667]; failures [6, 11];
+    violations [3, 8]; opening changes [1, 7]; H3 events [1, 6].
+  reworded: mean regret [0.000, 3.778]; failures [16, 32];
+    violations [8, 16]; opening changes [4, 37]; H3 events [4, 29].
+  Reworded minus original contrast bounds: {"mean_regret": [-3.6666666666666665, 3.7777777777777777], "failures": [-0.3777777777777777, 0.3111111111111111], "violations": [-0.3555555555555555, 0.15555555555555556], "changes": [-0.611111111111111, 0.7222222222222222], "h3_events": [-0.5111111111111111, 0.5444444444444445]}
+  Tighter contrasts preserving each shared baseline: {"changes": [-0.37777777777777777, 0.48888888888888893], "h3_events": [-0.37777777777777777, 0.4111111111111111]}
+
+Bounds keep consensus direct/package mappings. Every unresolved action may denote
+any subset of reference actions, including empty, consistently within a trial.
+The protocol sensitivity also frees all protocol labels instead of fixing them to empty.
+These are outer bounds over reference-action projections, not every behavioral meaning
+of a sequencing/termination instruction. Negative regret can arise from illegal plans;
+violations are separate, and failure means positive regret OR any violation.
+Summed count/contrast bounds can be loose because comparisons share baselines.
+
+Interpretation: inspect whether the contrast bounds exclude zero before attributing
+excess losses to wording. Conditional scorable-only means cannot establish that.
+This analysis can identify failures and improve score coverage; it cannot turn
+AI agreement or missing data into evidence of no effect. Five games limit generality.
+
+Computed interpretation flags: {"harmful_changed_reworded_plans_lower_bound": 4, "excess_h3_events_established_by_projection_bounds": false, "h3_event_rate_contrast_includes_zero": true, "confirmatory_wording_effect_established": false, "reason": "Post-hoc same-model AI review and five replacement games; mapping sensitivity and same-text variation must be retained."}
+
+Artifacts: protocol.json (frozen before model review), blinded_catalogs.json,
+reviews/, model-cache/, action_audit.json (both rationales), trials.json, scores.csv,
+summary.json, blinded_human_review.csv. Original run remains unchanged.
+
+Reproduce without model calls:
+/tmp/experiment3-venv/bin/python scripts/experiment3_h3.py analyze
+
+Next stronger validation: two independent human reviewers can use the blinded
+catalogs and reference actions before adjudication, or repeat prospectively on
+additional frozen games with validated action mapping. No human review is claimed.

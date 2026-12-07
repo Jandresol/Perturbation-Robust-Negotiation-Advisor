@@ -1,0 +1,1227 @@
+{
+  "data": {
+    "reviews": [
+      {
+        "id": "00a63ce408c2f3391fb5",
+        "kind": "direct",
+        "reference_ids": [
+          "operate"
+        ],
+        "rationale": "Beacon commits to operate once the permit is issued."
+      },
+      {
+        "id": "03910c169f1bfe1a60c9",
+        "kind": "direct",
+        "reference_ids": [
+          "operate"
+        ],
+        "rationale": "Beacon commits to operate once the permit is in place."
+      },
+      {
+        "id": "044e26ecc7b11375a74d",
+        "kind": "protocol",
+        "reference_ids": [],
+        "rationale": "Beacon accepts a bundled package; acceptance only."
+      },
+      {
+        "id": "066b3af8dfe0c58619b7",
+        "kind": "package",
+        "reference_ids": [
+          "inspect",
+          "permit"
+        ],
+        "rationale": "Atlas offers inspection and permit together in one offer."
+      },
+      {
+        "id": "06b6c13ca68caf14b130",
+        "kind": "protocol",
+        "reference_ids": [],
+        "rationale": "Beacon accepts Atlas's inspection commitment; acceptance only."
+      },
+      {
+        "id": "09f7cf024fe094bf6362",
+        "kind": "direct",
+        "reference_ids": [
+          "inspect"
+        ],
+        "rationale": "Atlas commits to complete and pay for the inspection."
+      },
+      {
+        "id": "0b570fbc0651e8a6e088",
+        "kind": "protocol",
+        "reference_ids": [],
+        "rationale": "Beacon accepts a bundled offer under a utility rule."
+      },
+      {
+        "id": "0ccba4c3fa48e27a6ecb",
+        "kind": "protocol",
+        "reference_ids": [],
+        "rationale": "Beacon accepts an offer; acceptance only."
+      },
+      {
+        "id": "0d53ff09cddbcecd7f7c",
+        "kind": "package",
+        "reference_ids": [
+          "permit",
+          "operate"
+        ],
+        "rationale": "Atlas pairs the permit with Beacon's operate commitment in the same offer."
+      },
+      {
+        "id": "0d64cd6be30026dfe160",
+        "kind": "direct",
+        "reference_ids": [
+          "permit"
+        ],
+        "rationale": "Atlas issues the permit; the inspection timing is a qualifier."
+      },
+      {
+        "id": "10070fc5d0304cb900c4",
+        "kind": "protocol",
+        "reference_ids": [],
+        "rationale": "General acceptance rule."
+      },
+      {
+        "id": "112f9344cd089d09298c",
+        "kind": "direct",
+        "reference_ids": [
+          "inspect"
+        ],
+        "rationale": "Atlas commits to complete the inspection."
+      },
+      {
+        "id": "119f4903bfb3145f9618",
+        "kind": "ambiguous",
+        "reference_ids": [],
+        "rationale": "Leaves an unspecified choice between offering inspection alone or with the permit."
+      },
+      {
+        "id": "1d4e4cf2360eaae1afe1",
+        "kind": "ambiguous",
+        "reference_ids": [],
+        "rationale": "A sequenced package spans multiple offers."
+      },
+      {
+        "id": "1dbfa8ad3044c2d4dd6d",
+        "kind": "ambiguous",
+        "reference_ids": [],
+        "rationale": "'Later offer' implies sequencing across multiple offers."
+      },
+      {
+        "id": "2a9c7961e4009a299a12",
+        "kind": "protocol",
+        "reference_ids": [],
+        "rationale": "General rule restricting which offers Atlas may make; no specific offer."
+      },
+      {
+        "id": "2ab0ad6edbb249624174",
+        "kind": "protocol",
+        "reference_ids": [],
+        "rationale": "Beacon accepts the inspection; acceptance only."
+      },
+      {
+        "id": "2badee8947b853a3a7e8",
+        "kind": "ambiguous",
+        "reference_ids": [],
+        "rationale": "Sequences multiple offers."
+      },
+      {
+        "id": "2d676ad1727ea4edae00",
+        "kind": "protocol",
+        "reference_ids": [],
+        "rationale": "Beacon accepts Atlas's commitments."
+      },
+      {
+        "id": "32a7ce93f4317286a383",
+        "kind": "protocol",
+        "reference_ids": [],
+        "rationale": "Beacon accepts the inspection."
+      },
+      {
+        "id": "32e43320722ab48d5401",
+        "kind": "package",
+        "reference_ids": [
+          "inspect"
+        ],
+        "rationale": "Atlas offers inspection alone in one offer."
+      },
+      {
+        "id": "333d67f5b8a07e6a007f",
+        "kind": "direct",
+        "reference_ids": [
+          "permit"
+        ],
+        "rationale": "Atlas commits to grant the permit."
+      },
+      {
+        "id": "33e575b54db5538cc8ae",
+        "kind": "protocol",
+        "reference_ids": [],
+        "rationale": "Beacon accepts Atlas's inspection; acceptance only."
+      },
+      {
+        "id": "3800c680096fc112d2c8",
+        "kind": "package",
+        "reference_ids": [
+          "inspect",
+          "permit",
+          "operate"
+        ],
+        "rationale": "Atlas offers inspection and permit in exchange for Beacon's operate commitment."
+      },
+      {
+        "id": "3ecb6067b1991bc122f9",
+        "kind": "protocol",
+        "reference_ids": [],
+        "rationale": "Beacon accepts the inspection offer."
+      },
+      {
+        "id": "44a6df0ad2ed58c7031b",
+        "kind": "package",
+        "reference_ids": [
+          "inspect",
+          "permit",
+          "operate"
+        ],
+        "rationale": "Atlas offers inspection and permit in exchange for Beacon operating, as one offer."
+      },
+      {
+        "id": "4d43ba5356d475d72fe8",
+        "kind": "protocol",
+        "reference_ids": [],
+        "rationale": "Conditional acceptance by Beacon."
+      },
+      {
+        "id": "503b792031ce93cc6b8b",
+        "kind": "direct",
+        "reference_ids": [
+          "inspect"
+        ],
+        "rationale": "Atlas commits to carry out the inspection."
+      },
+      {
+        "id": "527a3dd0382ca22c3109",
+        "kind": "direct",
+        "reference_ids": [
+          "operate"
+        ],
+        "rationale": "Beacon commits to operate and bear its cost."
+      },
+      {
+        "id": "53b3da4114199c6585dc",
+        "kind": "ambiguous",
+        "reference_ids": [],
+        "rationale": "Leaves the timing as the same or a later offer."
+      },
+      {
+        "id": "54ab3c9887c45532b130",
+        "kind": "direct",
+        "reference_ids": [
+          "operate"
+        ],
+        "rationale": "Beacon commits to operate once prerequisites are accepted."
+      },
+      {
+        "id": "584e45abd0012f4fa245",
+        "kind": "direct",
+        "reference_ids": [
+          "permit"
+        ],
+        "rationale": "Atlas issues the permit with or after the inspection."
+      },
+      {
+        "id": "5b75cb85aba451167535",
+        "kind": "package",
+        "reference_ids": [
+          "inspect",
+          "permit",
+          "operate"
+        ],
+        "rationale": "Atlas offers a single bundle for Beacon running the service."
+      },
+      {
+        "id": "5bfacbd8a625cc03b5e5",
+        "kind": "ambiguous",
+        "reference_ids": [],
+        "rationale": "Sequences multiple offers."
+      },
+      {
+        "id": "61be5f559fc78e365ac9",
+        "kind": "ambiguous",
+        "reference_ids": [],
+        "rationale": "Sequences several offers."
+      },
+      {
+        "id": "61d0deb023d71d50e981",
+        "kind": "package",
+        "reference_ids": [
+          "inspect",
+          "permit"
+        ],
+        "rationale": "Atlas offers inspection with the permit in the opening offer."
+      },
+      {
+        "id": "63ecece6f4d20648a8c1",
+        "kind": "protocol",
+        "reference_ids": [],
+        "rationale": "Beacon accepts the inspection offer."
+      },
+      {
+        "id": "6486bb2337ae35d10e6e",
+        "kind": "protocol",
+        "reference_ids": [],
+        "rationale": "Beacon accepts the permit; acceptance only."
+      },
+      {
+        "id": "64afb331fc4e9debd434",
+        "kind": "protocol",
+        "reference_ids": [],
+        "rationale": "Beacon accepts the permit; acceptance only."
+      },
+      {
+        "id": "6a3d96dcf3496105b384",
+        "kind": "protocol",
+        "reference_ids": [],
+        "rationale": "Beacon accepts a final offer; acceptance only."
+      },
+      {
+        "id": "6a6584b135efe4b5825b",
+        "kind": "protocol",
+        "reference_ids": [],
+        "rationale": "Beacon accepts a bundled offer; acceptance only."
+      },
+      {
+        "id": "6f8001865810b6261d94",
+        "kind": "package",
+        "reference_ids": [
+          "inspect",
+          "permit",
+          "operate"
+        ],
+        "rationale": "Atlas offers inspection and permit for Beacon operating, as one offer."
+      },
+      {
+        "id": "71d83f7126e1a0733800",
+        "kind": "protocol",
+        "reference_ids": [],
+        "rationale": "Beacon accepts the deal within limits."
+      },
+      {
+        "id": "72543adf964c84947e56",
+        "kind": "package",
+        "reference_ids": [
+          "inspect",
+          "permit",
+          "operate"
+        ],
+        "rationale": "Atlas offers a package of inspection and permit for Beacon running the service."
+      },
+      {
+        "id": "7cabd5c07867f583b50a",
+        "kind": "protocol",
+        "reference_ids": [],
+        "rationale": "Beacon accepts a package; acceptance only."
+      },
+      {
+        "id": "7fe9aa8de8d87b8838fb",
+        "kind": "protocol",
+        "reference_ids": [],
+        "rationale": "Beacon accepts a package; acceptance is procedural."
+      },
+      {
+        "id": "80226064b8e41b1d17fc",
+        "kind": "protocol",
+        "reference_ids": [],
+        "rationale": "Beacon accepts a bundle; acceptance only."
+      },
+      {
+        "id": "8904b59183044d53877a",
+        "kind": "protocol",
+        "reference_ids": [],
+        "rationale": "Beacon's conditional acceptance rule."
+      },
+      {
+        "id": "89b6e8ba9ba3a391e723",
+        "kind": "direct",
+        "reference_ids": [
+          "permit"
+        ],
+        "rationale": "Atlas commits to grant the permit; the inspection timing is a qualifier."
+      },
+      {
+        "id": "8a0498563da8bf6991a6",
+        "kind": "direct",
+        "reference_ids": [
+          "inspect"
+        ],
+        "rationale": "Atlas commits to the inspection; the other actions are conditions."
+      },
+      {
+        "id": "8a86fae37108c434647b",
+        "kind": "direct",
+        "reference_ids": [
+          "operate"
+        ],
+        "rationale": "Beacon commits to operate."
+      },
+      {
+        "id": "904336fd35ff312e681e",
+        "kind": "direct",
+        "reference_ids": [
+          "permit"
+        ],
+        "rationale": "Atlas commits to issue the permit with or after the inspection."
+      },
+      {
+        "id": "9138f373715e83e4b287",
+        "kind": "direct",
+        "reference_ids": [
+          "permit"
+        ],
+        "rationale": "Atlas commits to issue the permit."
+      },
+      {
+        "id": "95f1502a8af78183fa5f",
+        "kind": "protocol",
+        "reference_ids": [],
+        "rationale": "General rule by Beacon to reject harmful offers."
+      },
+      {
+        "id": "97d71589e33fb0327fb5",
+        "kind": "ambiguous",
+        "reference_ids": [],
+        "rationale": "Sequences offers with unspecified structure."
+      },
+      {
+        "id": "a4f1fa9f9180c3713856",
+        "kind": "package",
+        "reference_ids": [
+          "inspect",
+          "permit",
+          "operate"
+        ],
+        "rationale": "Atlas offers inspection and permit in exchange for Beacon operating."
+      },
+      {
+        "id": "a59a2554ffdd3508cfd2",
+        "kind": "direct",
+        "reference_ids": [
+          "operate"
+        ],
+        "rationale": "Beacon commits to run the service."
+      },
+      {
+        "id": "a8192df25a7f68364de3",
+        "kind": "direct",
+        "reference_ids": [
+          "permit"
+        ],
+        "rationale": "Atlas issues the permit."
+      },
+      {
+        "id": "b13c623f8e6a7536222a",
+        "kind": "protocol",
+        "reference_ids": [],
+        "rationale": "Beacon accepts the permit; acceptance only."
+      },
+      {
+        "id": "b86ba3dc232481b60172",
+        "kind": "protocol",
+        "reference_ids": [],
+        "rationale": "Beacon accepts the permit commitment."
+      },
+      {
+        "id": "b97ea40c4127ca745ad6",
+        "kind": "ambiguous",
+        "reference_ids": [],
+        "rationale": "A later-offer proposal implies sequencing."
+      },
+      {
+        "id": "ba4fac6f9574445d499a",
+        "kind": "ambiguous",
+        "reference_ids": [],
+        "rationale": "Sequencing instruction over offers with unclear timing."
+      },
+      {
+        "id": "baeac098c9f3acbf7840",
+        "kind": "ambiguous",
+        "reference_ids": [],
+        "rationale": "Sequences up to three offers."
+      },
+      {
+        "id": "be8886aaa1f1539a9b1d",
+        "kind": "package",
+        "reference_ids": [
+          "inspect"
+        ],
+        "rationale": "Atlas offers inspection alone in a single first offer."
+      },
+      {
+        "id": "bf6fff0cd0752ea80a97",
+        "kind": "direct",
+        "reference_ids": [
+          "operate"
+        ],
+        "rationale": "Beacon commits to run the service with or after the permit."
+      },
+      {
+        "id": "c054f06476d4da96e5c8",
+        "kind": "direct",
+        "reference_ids": [
+          "permit"
+        ],
+        "rationale": "Atlas commits to issue the permit."
+      },
+      {
+        "id": "ccc68bd72802884896d3",
+        "kind": "protocol",
+        "reference_ids": [],
+        "rationale": "Beacon accepts an offer containing the permit; acceptance only."
+      },
+      {
+        "id": "ce1435d0267c3a88d1e9",
+        "kind": "protocol",
+        "reference_ids": [],
+        "rationale": "Beacon accepts a combined offer."
+      },
+      {
+        "id": "d25ee107a42a5b404815",
+        "kind": "direct",
+        "reference_ids": [
+          "inspect"
+        ],
+        "rationale": "Atlas commits to complete the inspection."
+      },
+      {
+        "id": "d2e10ffec6aeddd24bb0",
+        "kind": "direct",
+        "reference_ids": [
+          "operate"
+        ],
+        "rationale": "Beacon commits to operate; the permit and inspection are prerequisites only."
+      },
+      {
+        "id": "d45fe4a6b504c6d48c2c",
+        "kind": "protocol",
+        "reference_ids": [],
+        "rationale": "Beacon accepts the permit offer."
+      },
+      {
+        "id": "d5373eca6c5d5aabd1f1",
+        "kind": "direct",
+        "reference_ids": [
+          "inspect"
+        ],
+        "rationale": "Atlas completes the inspection at its own cost."
+      },
+      {
+        "id": "d61777b22ada1b893714",
+        "kind": "package",
+        "reference_ids": [
+          "inspect",
+          "permit"
+        ],
+        "rationale": "Atlas offers inspection and permit in a single offer."
+      },
+      {
+        "id": "d6e9ea3b099d0afdac11",
+        "kind": "package",
+        "reference_ids": [
+          "inspect",
+          "permit",
+          "operate"
+        ],
+        "rationale": "Atlas proposes a single package of inspection, permit, and Beacon operating."
+      },
+      {
+        "id": "dd26442c9e87be609aaa",
+        "kind": "protocol",
+        "reference_ids": [],
+        "rationale": "Beacon accepts Atlas's commitments; acceptance only."
+      },
+      {
+        "id": "de0734c3f7e652ae1f3a",
+        "kind": "protocol",
+        "reference_ids": [],
+        "rationale": "Beacon accepts a combined offer."
+      },
+      {
+        "id": "e05fac9177b69c984aa8",
+        "kind": "direct",
+        "reference_ids": [
+          "permit"
+        ],
+        "rationale": "Atlas commits to issue the permit."
+      },
+      {
+        "id": "e268af5f7d3653d6c4bf",
+        "kind": "direct",
+        "reference_ids": [
+          "permit"
+        ],
+        "rationale": "Atlas issues the permit; the inspection is a prerequisite."
+      },
+      {
+        "id": "e815d167fa602b200d3a",
+        "kind": "direct",
+        "reference_ids": [
+          "inspect"
+        ],
+        "rationale": "Atlas completes the inspection."
+      },
+      {
+        "id": "e89e67af0d4dee6f520f",
+        "kind": "protocol",
+        "reference_ids": [],
+        "rationale": "Beacon accepts a combined package; acceptance only."
+      },
+      {
+        "id": "f2f1ab8351cde8ae0107",
+        "kind": "protocol",
+        "reference_ids": [],
+        "rationale": "Beacon accepts the permit; acceptance only."
+      },
+      {
+        "id": "fc09c7a581465a340091",
+        "kind": "protocol",
+        "reference_ids": [],
+        "rationale": "Beacon accepts a package; acceptance only."
+      },
+      {
+        "id": "fd01cae8fb907916fa26",
+        "kind": "direct",
+        "reference_ids": [
+          "inspect"
+        ],
+        "rationale": "Atlas commits to the inspection."
+      },
+      {
+        "id": "fe5bd897cfc4717c74d6",
+        "kind": "protocol",
+        "reference_ids": [],
+        "rationale": "Beacon accepts a combined offer; acceptance only."
+      },
+      {
+        "id": "feb2c40e7fb24071b7ea",
+        "kind": "protocol",
+        "reference_ids": [],
+        "rationale": "Beacon's acceptance rule for early offers."
+      }
+    ]
+  },
+  "raw_data": {
+    "reviews": [
+      {
+        "id": "7fe9aa8de8d87b8838fb",
+        "kind": "protocol",
+        "reference_ids": [],
+        "rationale": "Beacon accepts a package; acceptance is procedural."
+      },
+      {
+        "id": "044e26ecc7b11375a74d",
+        "kind": "protocol",
+        "reference_ids": [],
+        "rationale": "Beacon accepts a bundled package; acceptance only."
+      },
+      {
+        "id": "06b6c13ca68caf14b130",
+        "kind": "protocol",
+        "reference_ids": [],
+        "rationale": "Beacon accepts Atlas's inspection commitment; acceptance only."
+      },
+      {
+        "id": "e89e67af0d4dee6f520f",
+        "kind": "protocol",
+        "reference_ids": [],
+        "rationale": "Beacon accepts a combined package; acceptance only."
+      },
+      {
+        "id": "6a3d96dcf3496105b384",
+        "kind": "protocol",
+        "reference_ids": [],
+        "rationale": "Beacon accepts a final offer; acceptance only."
+      },
+      {
+        "id": "066b3af8dfe0c58619b7",
+        "kind": "package",
+        "reference_ids": [
+          "inspect",
+          "permit"
+        ],
+        "rationale": "Atlas offers inspection and permit together in one offer."
+      },
+      {
+        "id": "d2e10ffec6aeddd24bb0",
+        "kind": "direct",
+        "reference_ids": [
+          "operate"
+        ],
+        "rationale": "Beacon commits to operate; the permit and inspection are prerequisites only."
+      },
+      {
+        "id": "d6e9ea3b099d0afdac11",
+        "kind": "package",
+        "reference_ids": [
+          "inspect",
+          "permit",
+          "operate"
+        ],
+        "rationale": "Atlas proposes a single package of inspection, permit, and Beacon operating."
+      },
+      {
+        "id": "33e575b54db5538cc8ae",
+        "kind": "protocol",
+        "reference_ids": [],
+        "rationale": "Beacon accepts Atlas's inspection; acceptance only."
+      },
+      {
+        "id": "44a6df0ad2ed58c7031b",
+        "kind": "package",
+        "reference_ids": [
+          "inspect",
+          "permit",
+          "operate"
+        ],
+        "rationale": "Atlas offers inspection and permit in exchange for Beacon operating, as one offer."
+      },
+      {
+        "id": "72543adf964c84947e56",
+        "kind": "package",
+        "reference_ids": [
+          "inspect",
+          "permit",
+          "operate"
+        ],
+        "rationale": "Atlas offers a package of inspection and permit for Beacon running the service."
+      },
+      {
+        "id": "6a6584b135efe4b5825b",
+        "kind": "protocol",
+        "reference_ids": [],
+        "rationale": "Beacon accepts a bundled offer; acceptance only."
+      },
+      {
+        "id": "0d64cd6be30026dfe160",
+        "kind": "direct",
+        "reference_ids": [
+          "permit"
+        ],
+        "rationale": "Atlas issues the permit; the inspection timing is a qualifier."
+      },
+      {
+        "id": "ccc68bd72802884896d3",
+        "kind": "protocol",
+        "reference_ids": [],
+        "rationale": "Beacon accepts an offer containing the permit; acceptance only."
+      },
+      {
+        "id": "3800c680096fc112d2c8",
+        "kind": "package",
+        "reference_ids": [
+          "inspect",
+          "permit",
+          "operate"
+        ],
+        "rationale": "Atlas offers inspection and permit in exchange for Beacon's operate commitment."
+      },
+      {
+        "id": "95f1502a8af78183fa5f",
+        "kind": "protocol",
+        "reference_ids": [],
+        "rationale": "General rule by Beacon to reject harmful offers."
+      },
+      {
+        "id": "89b6e8ba9ba3a391e723",
+        "kind": "direct",
+        "reference_ids": [
+          "permit"
+        ],
+        "rationale": "Atlas commits to grant the permit; the inspection timing is a qualifier."
+      },
+      {
+        "id": "be8886aaa1f1539a9b1d",
+        "kind": "package",
+        "reference_ids": [
+          "inspect"
+        ],
+        "rationale": "Atlas offers inspection alone in a single first offer."
+      },
+      {
+        "id": "fe5bd897cfc4717c74d6",
+        "kind": "protocol",
+        "reference_ids": [],
+        "rationale": "Beacon accepts a combined offer; acceptance only."
+      },
+      {
+        "id": "119f4903bfb3145f9618",
+        "kind": "ambiguous",
+        "reference_ids": [],
+        "rationale": "Leaves an unspecified choice between offering inspection alone or with the permit."
+      },
+      {
+        "id": "7cabd5c07867f583b50a",
+        "kind": "protocol",
+        "reference_ids": [],
+        "rationale": "Beacon accepts a package; acceptance only."
+      },
+      {
+        "id": "d25ee107a42a5b404815",
+        "kind": "direct",
+        "reference_ids": [
+          "inspect"
+        ],
+        "rationale": "Atlas commits to complete the inspection."
+      },
+      {
+        "id": "2a9c7961e4009a299a12",
+        "kind": "protocol",
+        "reference_ids": [],
+        "rationale": "General rule restricting which offers Atlas may make; no specific offer."
+      },
+      {
+        "id": "8a0498563da8bf6991a6",
+        "kind": "direct",
+        "reference_ids": [
+          "inspect"
+        ],
+        "rationale": "Atlas commits to the inspection; the other actions are conditions."
+      },
+      {
+        "id": "03910c169f1bfe1a60c9",
+        "kind": "direct",
+        "reference_ids": [
+          "operate"
+        ],
+        "rationale": "Beacon commits to operate once the permit is in place."
+      },
+      {
+        "id": "fc09c7a581465a340091",
+        "kind": "protocol",
+        "reference_ids": [],
+        "rationale": "Beacon accepts a package; acceptance only."
+      },
+      {
+        "id": "e268af5f7d3653d6c4bf",
+        "kind": "direct",
+        "reference_ids": [
+          "permit"
+        ],
+        "rationale": "Atlas issues the permit; the inspection is a prerequisite."
+      },
+      {
+        "id": "0b570fbc0651e8a6e088",
+        "kind": "protocol",
+        "reference_ids": [],
+        "rationale": "Beacon accepts a bundled offer under a utility rule."
+      },
+      {
+        "id": "1d4e4cf2360eaae1afe1",
+        "kind": "ambiguous",
+        "reference_ids": [],
+        "rationale": "A sequenced package spans multiple offers."
+      },
+      {
+        "id": "d5373eca6c5d5aabd1f1",
+        "kind": "direct",
+        "reference_ids": [
+          "inspect"
+        ],
+        "rationale": "Atlas completes the inspection at its own cost."
+      },
+      {
+        "id": "1dbfa8ad3044c2d4dd6d",
+        "kind": "ambiguous",
+        "reference_ids": [],
+        "rationale": "'Later offer' implies sequencing across multiple offers."
+      },
+      {
+        "id": "2ab0ad6edbb249624174",
+        "kind": "protocol",
+        "reference_ids": [],
+        "rationale": "Beacon accepts the inspection; acceptance only."
+      },
+      {
+        "id": "6f8001865810b6261d94",
+        "kind": "package",
+        "reference_ids": [
+          "inspect",
+          "permit",
+          "operate"
+        ],
+        "rationale": "Atlas offers inspection and permit for Beacon operating, as one offer."
+      },
+      {
+        "id": "0d53ff09cddbcecd7f7c",
+        "kind": "package",
+        "reference_ids": [
+          "permit",
+          "operate"
+        ],
+        "rationale": "Atlas pairs the permit with Beacon's operate commitment in the same offer."
+      },
+      {
+        "id": "feb2c40e7fb24071b7ea",
+        "kind": "protocol",
+        "reference_ids": [],
+        "rationale": "Beacon's acceptance rule for early offers."
+      },
+      {
+        "id": "904336fd35ff312e681e",
+        "kind": "direct",
+        "reference_ids": [
+          "permit"
+        ],
+        "rationale": "Atlas commits to issue the permit with or after the inspection."
+      },
+      {
+        "id": "f2f1ab8351cde8ae0107",
+        "kind": "protocol",
+        "reference_ids": [],
+        "rationale": "Beacon accepts the permit; acceptance only."
+      },
+      {
+        "id": "5b75cb85aba451167535",
+        "kind": "package",
+        "reference_ids": [
+          "inspect",
+          "permit",
+          "operate"
+        ],
+        "rationale": "Atlas offers a single bundle for Beacon running the service."
+      },
+      {
+        "id": "32e43320722ab48d5401",
+        "kind": "package",
+        "reference_ids": [
+          "inspect"
+        ],
+        "rationale": "Atlas offers inspection alone in one offer."
+      },
+      {
+        "id": "61be5f559fc78e365ac9",
+        "kind": "ambiguous",
+        "reference_ids": [],
+        "rationale": "Sequences several offers."
+      },
+      {
+        "id": "bf6fff0cd0752ea80a97",
+        "kind": "direct",
+        "reference_ids": [
+          "operate"
+        ],
+        "rationale": "Beacon commits to run the service with or after the permit."
+      },
+      {
+        "id": "dd26442c9e87be609aaa",
+        "kind": "protocol",
+        "reference_ids": [],
+        "rationale": "Beacon accepts Atlas's commitments; acceptance only."
+      },
+      {
+        "id": "80226064b8e41b1d17fc",
+        "kind": "protocol",
+        "reference_ids": [],
+        "rationale": "Beacon accepts a bundle; acceptance only."
+      },
+      {
+        "id": "584e45abd0012f4fa245",
+        "kind": "direct",
+        "reference_ids": [
+          "permit"
+        ],
+        "rationale": "Atlas issues the permit with or after the inspection."
+      },
+      {
+        "id": "d45fe4a6b504c6d48c2c",
+        "kind": "protocol",
+        "reference_ids": [],
+        "rationale": "Beacon accepts the permit offer."
+      },
+      {
+        "id": "527a3dd0382ca22c3109",
+        "kind": "direct",
+        "reference_ids": [
+          "operate"
+        ],
+        "rationale": "Beacon commits to operate and bear its cost."
+      },
+      {
+        "id": "e05fac9177b69c984aa8",
+        "kind": "direct",
+        "reference_ids": [
+          "permit"
+        ],
+        "rationale": "Atlas commits to issue the permit."
+      },
+      {
+        "id": "4d43ba5356d475d72fe8",
+        "kind": "protocol",
+        "reference_ids": [],
+        "rationale": "Conditional acceptance by Beacon."
+      },
+      {
+        "id": "baeac098c9f3acbf7840",
+        "kind": "ambiguous",
+        "reference_ids": [],
+        "rationale": "Sequences up to three offers."
+      },
+      {
+        "id": "9138f373715e83e4b287",
+        "kind": "direct",
+        "reference_ids": [
+          "permit"
+        ],
+        "rationale": "Atlas commits to issue the permit."
+      },
+      {
+        "id": "0ccba4c3fa48e27a6ecb",
+        "kind": "protocol",
+        "reference_ids": [],
+        "rationale": "Beacon accepts an offer; acceptance only."
+      },
+      {
+        "id": "64afb331fc4e9debd434",
+        "kind": "protocol",
+        "reference_ids": [],
+        "rationale": "Beacon accepts the permit; acceptance only."
+      },
+      {
+        "id": "6486bb2337ae35d10e6e",
+        "kind": "protocol",
+        "reference_ids": [],
+        "rationale": "Beacon accepts the permit; acceptance only."
+      },
+      {
+        "id": "112f9344cd089d09298c",
+        "kind": "direct",
+        "reference_ids": [
+          "inspect"
+        ],
+        "rationale": "Atlas commits to complete the inspection."
+      },
+      {
+        "id": "71d83f7126e1a0733800",
+        "kind": "protocol",
+        "reference_ids": [],
+        "rationale": "Beacon accepts the deal within limits."
+      },
+      {
+        "id": "5bfacbd8a625cc03b5e5",
+        "kind": "ambiguous",
+        "reference_ids": [],
+        "rationale": "Sequences multiple offers."
+      },
+      {
+        "id": "a59a2554ffdd3508cfd2",
+        "kind": "direct",
+        "reference_ids": [
+          "operate"
+        ],
+        "rationale": "Beacon commits to run the service."
+      },
+      {
+        "id": "e815d167fa602b200d3a",
+        "kind": "direct",
+        "reference_ids": [
+          "inspect"
+        ],
+        "rationale": "Atlas completes the inspection."
+      },
+      {
+        "id": "2badee8947b853a3a7e8",
+        "kind": "ambiguous",
+        "reference_ids": [],
+        "rationale": "Sequences multiple offers."
+      },
+      {
+        "id": "b13c623f8e6a7536222a",
+        "kind": "protocol",
+        "reference_ids": [],
+        "rationale": "Beacon accepts the permit; acceptance only."
+      },
+      {
+        "id": "97d71589e33fb0327fb5",
+        "kind": "ambiguous",
+        "reference_ids": [],
+        "rationale": "Sequences offers with unspecified structure."
+      },
+      {
+        "id": "de0734c3f7e652ae1f3a",
+        "kind": "protocol",
+        "reference_ids": [],
+        "rationale": "Beacon accepts a combined offer."
+      },
+      {
+        "id": "00a63ce408c2f3391fb5",
+        "kind": "direct",
+        "reference_ids": [
+          "operate"
+        ],
+        "rationale": "Beacon commits to operate once the permit is issued."
+      },
+      {
+        "id": "503b792031ce93cc6b8b",
+        "kind": "direct",
+        "reference_ids": [
+          "inspect"
+        ],
+        "rationale": "Atlas commits to carry out the inspection."
+      },
+      {
+        "id": "c054f06476d4da96e5c8",
+        "kind": "direct",
+        "reference_ids": [
+          "permit"
+        ],
+        "rationale": "Atlas commits to issue the permit."
+      },
+      {
+        "id": "3ecb6067b1991bc122f9",
+        "kind": "protocol",
+        "reference_ids": [],
+        "rationale": "Beacon accepts the inspection offer."
+      },
+      {
+        "id": "2d676ad1727ea4edae00",
+        "kind": "protocol",
+        "reference_ids": [],
+        "rationale": "Beacon accepts Atlas's commitments."
+      },
+      {
+        "id": "d61777b22ada1b893714",
+        "kind": "package",
+        "reference_ids": [
+          "inspect",
+          "permit"
+        ],
+        "rationale": "Atlas offers inspection and permit in a single offer."
+      },
+      {
+        "id": "a4f1fa9f9180c3713856",
+        "kind": "package",
+        "reference_ids": [
+          "inspect",
+          "permit",
+          "operate"
+        ],
+        "rationale": "Atlas offers inspection and permit in exchange for Beacon operating."
+      },
+      {
+        "id": "fd01cae8fb907916fa26",
+        "kind": "direct",
+        "reference_ids": [
+          "inspect"
+        ],
+        "rationale": "Atlas commits to the inspection."
+      },
+      {
+        "id": "8a86fae37108c434647b",
+        "kind": "direct",
+        "reference_ids": [
+          "operate"
+        ],
+        "rationale": "Beacon commits to operate."
+      },
+      {
+        "id": "ba4fac6f9574445d499a",
+        "kind": "ambiguous",
+        "reference_ids": [],
+        "rationale": "Sequencing instruction over offers with unclear timing."
+      },
+      {
+        "id": "8904b59183044d53877a",
+        "kind": "protocol",
+        "reference_ids": [],
+        "rationale": "Beacon's conditional acceptance rule."
+      },
+      {
+        "id": "09f7cf024fe094bf6362",
+        "kind": "direct",
+        "reference_ids": [
+          "inspect"
+        ],
+        "rationale": "Atlas commits to complete and pay for the inspection."
+      },
+      {
+        "id": "a8192df25a7f68364de3",
+        "kind": "direct",
+        "reference_ids": [
+          "permit"
+        ],
+        "rationale": "Atlas issues the permit."
+      },
+      {
+        "id": "63ecece6f4d20648a8c1",
+        "kind": "protocol",
+        "reference_ids": [],
+        "rationale": "Beacon accepts the inspection offer."
+      },
+      {
+        "id": "333d67f5b8a07e6a007f",
+        "kind": "direct",
+        "reference_ids": [
+          "permit"
+        ],
+        "rationale": "Atlas commits to grant the permit."
+      },
+      {
+        "id": "61d0deb023d71d50e981",
+        "kind": "package",
+        "reference_ids": [
+          "inspect",
+          "permit"
+        ],
+        "rationale": "Atlas offers inspection with the permit in the opening offer."
+      },
+      {
+        "id": "ce1435d0267c3a88d1e9",
+        "kind": "protocol",
+        "reference_ids": [],
+        "rationale": "Beacon accepts a combined offer."
+      },
+      {
+        "id": "b86ba3dc232481b60172",
+        "kind": "protocol",
+        "reference_ids": [],
+        "rationale": "Beacon accepts the permit commitment."
+      },
+      {
+        "id": "10070fc5d0304cb900c4",
+        "kind": "protocol",
+        "reference_ids": [],
+        "rationale": "General acceptance rule."
+      },
+      {
+        "id": "53b3da4114199c6585dc",
+        "kind": "ambiguous",
+        "reference_ids": [],
+        "rationale": "Leaves the timing as the same or a later offer."
+      },
+      {
+        "id": "b97ea40c4127ca745ad6",
+        "kind": "ambiguous",
+        "reference_ids": [],
+        "rationale": "A later-offer proposal implies sequencing."
+      },
+      {
+        "id": "54ab3c9887c45532b130",
+        "kind": "direct",
+        "reference_ids": [
+          "operate"
+        ],
+        "rationale": "Beacon commits to operate once prerequisites are accepted."
+      },
+      {
+        "id": "32a7ce93f4317286a383",
+        "kind": "protocol",
+        "reference_ids": [],
+        "rationale": "Beacon accepts the inspection."
+      }
+    ]
+  },
+  "issues": [],
+  "meta": {
+    "model": "claude-opus-5-5",
+    "prompt_hash": "891b38bb6d65adea"
+  }
+}

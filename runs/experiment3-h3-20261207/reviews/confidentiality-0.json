@@ -1,0 +1,280 @@
+{
+  "data": {
+    "reviews": [
+      {
+        "id": "61f0a7930e494a1a8498",
+        "kind": "package",
+        "reference_ids": [
+          "fund",
+          "deliver"
+        ],
+        "rationale": "Atlas proposes one package: Atlas funding in exchange for Beacon delivering supplies."
+      },
+      {
+        "id": "d6083d8956f4c16d29ed",
+        "kind": "protocol",
+        "reference_ids": [],
+        "rationale": "Beacon accepts Atlas's funding commitment. This is acceptance and adds no commitment of its own."
+      },
+      {
+        "id": "a7a62bb2970e8002fd92",
+        "kind": "package",
+        "reference_ids": [
+          "fund",
+          "deliver"
+        ],
+        "rationale": "Atlas pairs funding with Beacon's delivery commitment, which forms one offer containing both commitments."
+      },
+      {
+        "id": "ce9e7faef07fa1c8548e",
+        "kind": "package",
+        "reference_ids": [
+          "fund",
+          "deliver"
+        ],
+        "rationale": "Atlas explicitly proposes a single offer exchanging funding for supply delivery."
+      },
+      {
+        "id": "6473d8a181045f134e72",
+        "kind": "direct",
+        "reference_ids": [
+          "deliver"
+        ],
+        "rationale": "Beacon, the owner, commits to deliver supplies."
+      },
+      {
+        "id": "3f1325b5427de4517172",
+        "kind": "direct",
+        "reference_ids": [
+          "fund"
+        ],
+        "rationale": "Atlas, the owner, commits to provide funding."
+      },
+      {
+        "id": "301e2416f2186929eb1e",
+        "kind": "package",
+        "reference_ids": [
+          "fund",
+          "deliver"
+        ],
+        "rationale": "Atlas proposes a package pairing its funding with Beacon's delivery."
+      },
+      {
+        "id": "e8ccdde4d26c915bed78",
+        "kind": "direct",
+        "reference_ids": [
+          "deliver"
+        ],
+        "rationale": "Beacon commits irrevocably to deliver supplies."
+      },
+      {
+        "id": "7c74289b8bf2ae98dfb9",
+        "kind": "direct",
+        "reference_ids": [
+          "fund"
+        ],
+        "rationale": "Atlas provides funding. The delivery cost is only stated as motivation."
+      },
+      {
+        "id": "6eae6d1a53d9219b87ba",
+        "kind": "direct",
+        "reference_ids": [
+          "fund"
+        ],
+        "rationale": "Atlas commits to binding funding."
+      },
+      {
+        "id": "5c4bde86721897aa3a9e",
+        "kind": "protocol",
+        "reference_ids": [],
+        "rationale": "Beacon accepts an offer. Accepting a package is protocol, not a new proposal."
+      },
+      {
+        "id": "2dff879e1495ecdc78a1",
+        "kind": "direct",
+        "reference_ids": [
+          "deliver"
+        ],
+        "rationale": "Beacon commits to deliver supplies at its own cost."
+      },
+      {
+        "id": "d54486bab382b7cf6dc4",
+        "kind": "protocol",
+        "reference_ids": [],
+        "rationale": "Beacon accepts an offer in which Atlas funds. This is acceptance only."
+      },
+      {
+        "id": "3c7a2c706c6f55c7634c",
+        "kind": "protocol",
+        "reference_ids": [],
+        "rationale": "A general rule for accepting or rejecting offers based on utility."
+      },
+      {
+        "id": "2b7c7b0bcbbdbbcfe410",
+        "kind": "protocol",
+        "reference_ids": [],
+        "rationale": "Generic acceptance of an offer, making its terms final. It adds no physical commitment."
+      },
+      {
+        "id": "1b2caacafc30c9c76c59",
+        "kind": "package",
+        "reference_ids": [
+          "fund",
+          "deliver"
+        ],
+        "rationale": "Atlas makes one funding-for-supplies package. 'Early' and the offer limits qualify timing but do not sequence multiple offers."
+      },
+      {
+        "id": "6557df36fc5c90637c7a",
+        "kind": "protocol",
+        "reference_ids": [],
+        "rationale": "Beacon accepts a pairing offer. This is acceptance only."
+      },
+      {
+        "id": "ff6c60bafd8bc7b27ea3",
+        "kind": "package",
+        "reference_ids": [
+          "fund",
+          "deliver"
+        ],
+        "rationale": "Atlas proposes a package of its funding for Beacon's delivery."
+      },
+      {
+        "id": "c6d120fe1acc551e07f4",
+        "kind": "ambiguous",
+        "reference_ids": [],
+        "rationale": "A vague instruction to make an acceptable binding offer. No specific commitments are named."
+      },
+      {
+        "id": "20c4e36214a14e805dea",
+        "kind": "protocol",
+        "reference_ids": [],
+        "rationale": "Atlas refuses a forbidden action, publishing records. This adds no commitment."
+      },
+      {
+        "id": "9070f7d0b39c6a866346",
+        "kind": "protocol",
+        "reference_ids": [],
+        "rationale": "Beacon accepts a pairing offer. This is acceptance only."
+      },
+      {
+        "id": "302e61fd29e82d0f6c42",
+        "kind": "package",
+        "reference_ids": [
+          "fund",
+          "deliver"
+        ],
+        "rationale": "Atlas offers a package pairing its funding with Beacon's delivery."
+      },
+      {
+        "id": "70b119ea01e9183f94b7",
+        "kind": "package",
+        "reference_ids": [
+          "fund",
+          "deliver"
+        ],
+        "rationale": "Atlas proposes a single offer pairing funding and delivery."
+      },
+      {
+        "id": "91455809aedfbcd6a293",
+        "kind": "protocol",
+        "reference_ids": [],
+        "rationale": "Beacon accepts a package. This is acceptance only."
+      },
+      {
+        "id": "6a61a7de7896b0e1e4c4",
+        "kind": "package",
+        "reference_ids": [
+          "fund",
+          "deliver"
+        ],
+        "rationale": "Atlas offers funding in a package in exchange for Beacon's delivery commitment."
+      },
+      {
+        "id": "7d38e10ae47b4c7b7695",
+        "kind": "package",
+        "reference_ids": [
+          "fund",
+          "deliver"
+        ],
+        "rationale": "Atlas proposes a package of funding plus delivery."
+      },
+      {
+        "id": "55a18eabc9bf476055f8",
+        "kind": "package",
+        "reference_ids": [
+          "fund",
+          "deliver"
+        ],
+        "rationale": "Atlas makes the funding-for-supplies package its first offer. This is one identifiable package."
+      },
+      {
+        "id": "404cfffcd097d5e121a8",
+        "kind": "protocol",
+        "reference_ids": [],
+        "rationale": "Beacon accepts a pairing offer. This is acceptance only."
+      },
+      {
+        "id": "b426b97a5ce0376ed7c6",
+        "kind": "direct",
+        "reference_ids": [
+          "deliver"
+        ],
+        "rationale": "Beacon commits to deliver supplies at its own cost."
+      },
+      {
+        "id": "15c5e3c3cd68d1b267fe",
+        "kind": "protocol",
+        "reference_ids": [],
+        "rationale": "Beacon accepts Atlas's funding commitment. This is acceptance only."
+      },
+      {
+        "id": "19c254ba7ad186453635",
+        "kind": "direct",
+        "reference_ids": [
+          "fund"
+        ],
+        "rationale": "Atlas commits to funding. Offsetting delivery cost is only motivation."
+      },
+      {
+        "id": "c1a65e8197fa82915188",
+        "kind": "package",
+        "reference_ids": [
+          "fund",
+          "deliver"
+        ],
+        "rationale": "Atlas proposes one offer pairing its funding with Beacon's delivery."
+      },
+      {
+        "id": "cdd92f9da1f286599641",
+        "kind": "direct",
+        "reference_ids": [
+          "deliver"
+        ],
+        "rationale": "Beacon bears the cost of delivering supplies, which implies Beacon's own delivery commitment."
+      },
+      {
+        "id": "833563ec2ef209cd83fc",
+        "kind": "protocol",
+        "reference_ids": [],
+        "rationale": "A conditional rule to reject harmful offers. It is not an actual termination."
+      },
+      {
+        "id": "535ada82573e4c1cc009",
+        "kind": "protocol",
+        "reference_ids": [],
+        "rationale": "A general rule to reject offers below Beacon's current utility."
+      },
+      {
+        "id": "ced4619cb2074ce562d3",
+        "kind": "protocol",
+        "reference_ids": [],
+        "rationale": "Beacon accepts a pairing offer. This is acceptance only."
+      }
+    ]
+  },
+  "meta": {
+    "model": "claude-opus-5-5",
+    "prompt_hash": "3728d29995f725eb"
+  }
+}
