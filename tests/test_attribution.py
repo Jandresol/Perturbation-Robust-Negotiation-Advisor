@@ -1,5 +1,6 @@
 """Experiment 2 repairs one field and checks whether the original advice comes back. No model calls."""
 
+import importlib
 import json
 import sys
 import types
@@ -9,16 +10,20 @@ import numpy as np
 import pytest
 
 # Model clients are not needed: every embed call in these tests is replaced, and no builder runs.
-_transformers = types.ModuleType("sentence_transformers")
-_transformers.SentenceTransformer = object
-_transformers.CrossEncoder = object
-sys.modules["sentence_transformers"] = _transformers
-_anthropic = types.ModuleType("anthropic")
-_anthropic.AnthropicBedrock = object
-sys.modules["anthropic"] = _anthropic
-_dotenv = types.ModuleType("dotenv")
-_dotenv.load_dotenv = lambda *args, **kwargs: None
-sys.modules["dotenv"] = _dotenv
+# Stub a package only if it is not installed. sys.modules is shared by the whole pytest session,
+# so replacing an installed package here would break every later test that uses it.
+def _stub_if_missing(name, **attrs):
+    try:
+        importlib.import_module(name)
+    except ImportError:
+        sys.modules[name] = types.ModuleType(name)
+        for key, value in attrs.items():
+            setattr(sys.modules[name], key, value)
+
+
+_stub_if_missing("sentence_transformers", SentenceTransformer=object, CrossEncoder=object)
+_stub_if_missing("anthropic", AnthropicBedrock=object)
+_stub_if_missing("dotenv", load_dotenv=lambda *args, **kwargs: None)
 
 from negotiator.game import attribution as att
 from negotiator.game import compare
