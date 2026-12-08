@@ -1,0 +1,192 @@
+{
+  "baseline": {
+    "sim2": {
+      "builds": 4,
+      "action_similarity": 0.7899353404839834,
+      "goal_similarity": 0.8487628996372223,
+      "goal_jaccard": 0.5005152329749104,
+      "action_jaccard": 0.26194243779383103,
+      "red_line_jaccard": 0.6666666666666666,
+      "g_us_l1": 0.04362133967397125,
+      "top_plan_jaccard": 0.26136363636363635,
+      "top_plan_regret": 0.16734611407286928,
+      "goals_per_build": [
+        25,
+        28,
+        22,
+        22
+      ],
+      "spent": 0.0
+    },
+    "sim5": {
+      "builds": 4,
+      "action_similarity": 0.7568380932013193,
+      "goal_similarity": 0.8179679115613302,
+      "goal_jaccard": 0.3332098864281883,
+      "action_jaccard": 0.24427736006683376,
+      "red_line_jaccard": 0.3611111111111111,
+      "g_us_l1": 0.0947559385059385,
+      "top_plan_jaccard": 0.25134803921568627,
+      "top_plan_regret": 0.6173983872725292,
+      "goals_per_build": [
+        25,
+        23,
+        20,
+        22
+      ],
+      "spent": 0.0
+    }
+  },
+  "action-vote-2": {
+    "sim2": {
+      "builds": 4,
+      "action_similarity": 0.8006311804056168,
+      "goal_similarity": 0.8408128917217255,
+      "goal_jaccard": 0.48654953917050686,
+      "action_jaccard": 0.2785689714482284,
+      "red_line_jaccard": 0.16666666666666666,
+      "g_us_l1": 0.05757281826360774,
+      "top_plan_jaccard": 0.21160714285714285,
+      "top_plan_regret": 0.396415770609319,
+      "goals_per_build": [
+        23,
+        25,
+        22,
+        21
+      ],
+      "spent": 1.01
+    },
+    "sim5": {
+      "builds": 4,
+      "action_similarity": 0.7805997431278229,
+      "goal_similarity": 0.8175591031710306,
+      "goal_jaccard": 0.32701210826210825,
+      "action_jaccard": 0.2982456140350877,
+      "red_line_jaccard": 0.5555555555555556,
+      "g_us_l1": 0.09415584415584416,
+      "top_plan_jaccard": 0.24415849673202616,
+      "top_plan_regret": 0.46022661323195274,
+      "goals_per_build": [
+        22,
+        23,
+        20,
+        22
+      ],
+      "spent": 1.86
+    }
+  },
+  "effort-low": {
+    "sim2": {
+      "builds": 4,
+      "action_similarity": 0.7821866522232691,
+      "goal_similarity": 0.833946039279302,
+      "goal_jaccard": 0.42331205748892065,
+      "action_jaccard": 0.2781954887218045,
+      "red_line_jaccard": 0.3333333333333333,
+      "g_us_l1": 0.1288017538017538,
+      "top_plan_jaccard": 0.11616161616161615,
+      "top_plan_regret": 0.14111990314715567,
+      "goals_per_build": [
+        23,
+        23,
+        20,
+        21
+      ],
+      "spent": 3.87
+    },
+    "sim5": {
+      "builds": 4,
+      "action_similarity": 0.7390279869238535,
+      "goal_similarity": 0.8114571472009023,
+      "goal_jaccard": 0.34647302278350667,
+      "action_jaccard": 0.19273436115541379,
+      "red_line_jaccard": 0.27777777777777773,
+      "g_us_l1": 0.11296689421689421,
+      "top_plan_jaccard": 0.18184697855750487,
+      "top_plan_regret": 0.6338202935790654,
+      "goals_per_build": [
+        26,
+        25,
+        21,
+        23
+      ],
+      "spent": 7.41
+    }
+  },
+  "system-prompt": {
+    "sim2": {
+      "builds": 4,
+      "action_similarity": 0.8303566426038742,
+      "goal_similarity": 0.868883748849233,
+      "goal_jaccard": 0.47406413634674505,
+      "action_jaccard": 0.3335626648320147,
+      "red_line_jaccard": 0.16666666666666666,
+      "g_us_l1": 0.04900030525030525,
+      "top_plan_jaccard": 0.17104377104377103,
+      "top_plan_regret": 0.13504577020202016,
+      "goals_per_build": [
+        20,
+        20,
+        20,
+        18
+      ],
+      "spent": 3.89
+    },
+    "sim5": {
+      "builds": 4,
+      "action_similarity": 0.8035276929537455,
+      "goal_similarity": 0.867706169684728,
+      "goal_jaccard": 0.4917145053014618,
+      "action_jaccard": 0.384453781512605,
+      "red_line_jaccard": 0.05555555555555555,
+      "g_us_l1": 0.0270477207977208,
+      "top_plan_jaccard": 0.1192918192918193,
+      "top_plan_regret": 0.3563251563251563,
+      "goals_per_build": [
+        17,
+        20,
+        17,
+        16
+      ],
+      "spent": 7.42
+    }
+  },
+  "effort-high": {
+    "sim2": {
+      "builds": 4,
+      "action_similarity": 0.7642454306284586,
+      "goal_similarity": 0.8403282562891642,
+      "goal_jaccard": 0.4116709336064175,
+      "action_jaccard": 0.19334700387331968,
+      "red_line_jaccard": 0.75,
+      "g_us_l1": 0.07605444324194324,
+      "top_plan_jaccard": 0.21001221001221002,
+      "top_plan_regret": 0.2507034955287643,
+      "goals_per_build": [
+        23,
+        24,
+        21,
+        23
+      ],
+      "spent": 4.33
+    },
+    "sim5": {
+      "builds": 4,
+      "action_similarity": 0.7402771164973577,
+      "goal_similarity": 0.8191832999388377,
+      "goal_jaccard": 0.34103030768459464,
+      "action_jaccard": 0.19434951013898383,
+      "red_line_jaccard": 0.13888888888888887,
+      "g_us_l1": 0.05938251563251563,
+      "top_plan_jaccard": 0.18099701869051713,
+      "top_plan_regret": 0.7300106837606837,
+      "goals_per_build": [
+        21,
+        26,
+        25,
+        23
+      ],
+      "spent": 1.43
+    }
+  }
+}

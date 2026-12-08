@@ -65,9 +65,11 @@ def prompt_hash(prompt: str) -> str:
     return hashlib.sha256(prompt.encode()).hexdigest()[:16]
 
 
-def _cache_path(prompt: str, schema: dict, model: str, effort: str, seed: int) -> Path:
-    """One slot per (prompt, schema, model, effort, seed); a new seed is a fresh sample."""
-    material = json.dumps([prompt, schema, model, effort, seed], sort_keys=True)
+def _cache_path(prompt: str, schema: dict, model: str, effort: str, seed: int, system: str | None = None) -> Path:
+    """One slot per (prompt, schema, model, effort, seed[, system]); a new seed is a fresh sample.
+    Calls without a system prompt keep their old slots."""
+    key = [prompt, schema, model, effort, seed] + ([system] if system else [])
+    material = json.dumps(key, sort_keys=True)
     return CACHE_DIR / f"{hashlib.sha256(material.encode()).hexdigest()[:16]}.json"
 
 
@@ -78,12 +80,15 @@ def _loads(text: str) -> dict:
     return json.loads(text)
 
 
-def _complete(prompt: str, schema: dict, model: str, effort: str, max_tokens: int, base_url: str):
+def _complete(prompt: str, schema: dict, model: str, effort: str, max_tokens: int, base_url: str,
+              system: str | None = None):
+    extra = {"system": system} if system else {}
     response = _get_client(base_url).messages.create(
         model=model,
         max_tokens=max_tokens,
         output_config={"effort": effort, "format": {"type": "json_schema", "schema": schema}},
         messages=[{"role": "user", "content": prompt}],
+        **extra,
     )
     if response.stop_reason == "refusal":
         raise RuntimeError(f"model refused: {response.stop_details}")
@@ -126,17 +131,20 @@ def _complete_openai(prompt: str, schema: dict, model: str, max_tokens: int, see
 
 
 def complete_json(prompt: str, schema: dict, *, model: str, base_url: str, effort: str = "low",
-                  max_tokens: int = 16000, seed: int = 0) -> tuple[dict, dict]:
+                  max_tokens: int = 16000, seed: int = 0, system: str | None = None) -> tuple[dict, dict]:
     """Return (data, meta). meta holds the served model and the prompt hash."""
     model = _served_model(model)
-    path = _cache_path(prompt, schema, model, effort, seed)
+    path = _cache_path(prompt, schema, model, effort, seed, system)
     if path.exists():
         cached = json.loads(path.read_text())
     else:
         if _provider() == "openai":
+            if system:
+                raise RuntimeError("A system prompt is only supported with HUIT_PROVIDER=bedrock.")
             data, served = _complete_openai(prompt, schema, model, max_tokens, seed)
         elif _provider() == "bedrock":
-            data, served = _complete(prompt, schema, model, effort, max_tokens, base_url)
+            data, served = _complete(prompt, schema, model, effort, max_tokens, base_url,
+                                     **({"system": system} if system else {}))
         else:
             raise RuntimeError("HUIT_PROVIDER must be openai or bedrock.")
         cached = {"data": data, "model": served}

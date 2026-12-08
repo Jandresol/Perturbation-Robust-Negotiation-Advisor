@@ -1,0 +1,75 @@
+compare:
+  align_tau: 0.8
+  alpha: 0.9
+  k: 3
+  levels:
+  - light
+  - moderate
+  - heavy
+filter:
+  encoder: BAAI/bge-base-en-v1.5
+  nli_model: cross-encoder/nli-deberta-v3-base
+  nli_threshold: 0.5
+  tau: 0.85
+  top_windows: 3
+  window_sentences: 3
+game:
+  action_min_runs: 1
+  effort: medium
+  max_actions_per_offer: 2
+  max_actions_per_side: 6
+  max_candidates_per_side: 12
+  max_goals: 16
+  max_goals_in_game: 48
+  max_offers: 3
+  max_tokens: 16000
+  min_relevance: 2
+  model: us.anthropic.claude-sonnet-5-5
+  n_runs: 3
+  opp_samples: 8
+  parallel: 3
+  stance_values:
+  - 10
+  - 5
+  - 0
+  - -5
+  - -10
+human_sample_rate: 0.05
+llm:
+  base_url: https://apis.huit.harvard.edu/ais-bedrock-llm/v2
+  effort: low
+  max_tokens: 16000
+  model: us.anthropic.claude-opus-5-5
+noise:
+  rates:
+  - 0.001
+  - 0.002
+  - 0.005
+  - 0.01
+  - 0.02
+  - 0.05
+  - 0.1
+  - 0.15
+  - 0.2
+  - 0.3
+  - 0.4
+reword:
+  independent: true
+  k: 4
+  levels:
+  - light
+  - moderate
+  - heavy
+  operators:
+  - paraphrase_fact
+  - paraphrase_doc
+  - register
+  - reorder
+  reorder_k: 4
+seed: 0
+sentence_test:
+  context_chars: 600
+  effort: low
+  model: us.anthropic.claude-opus-5-5
+  tau: 0.8
+  variants: 2

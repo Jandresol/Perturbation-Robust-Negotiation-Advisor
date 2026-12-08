@@ -1,0 +1,42 @@
+{
+  "report": {
+    "builds": 4,
+    "action_similarity": 0.8006311804056168,
+    "goal_similarity": 0.8408128917217255,
+    "goal_jaccard": 0.48654953917050686,
+    "action_jaccard": 0.2785689714482284,
+    "red_line_jaccard": 0.16666666666666666,
+    "g_us_l1": 0.05757281826360774,
+    "top_plan_jaccard": 0.21160714285714285,
+    "top_plan_regret": 0.396415770609319,
+    "goals_per_build": [
+      23,
+      25,
+      22,
+      21
+    ]
+  },
+  "game": {
+    "action_min_runs": 2,
+    "effort": "medium",
+    "max_actions_per_offer": 2,
+    "max_actions_per_side": 6,
+    "max_candidates_per_side": 12,
+    "max_goals": 16,
+    "max_goals_in_game": 48,
+    "max_offers": 3,
+    "max_tokens": 16000,
+    "min_relevance": 2,
+    "model": "us.anthropic.claude-sonnet-5-5",
+    "n_runs": 3,
+    "opp_samples": 8,
+    "parallel": 3,
+    "stance_values": [
+      10,
+      5,
+      0,
+      -5,
+      -10
+    ]
+  }
+}
