@@ -1,0 +1,127 @@
+{
+  "provenance": "New replication fixtures, not recovered report artifacts",
+  "fixture_sha256": "d01f96cb6204f60025d0ee7284240b8d59c29cb1e14ecc7b3e470e0efa6a5ac7",
+  "model": "us.anthropic.claude-opus-5-5",
+  "provider": "bedrock",
+  "cache_scope": "experiment3-20261206-force-v1",
+  "replicates": 3,
+  "stage_runs": 3,
+  "generation": "Existing paraphrase_doc operator with preserve_force=True; constraint sentences checked separately",
+  "controls": "Original repeats; optional shuffle/noise omitted to limit cost.",
+  "reference_solutions": {
+    "confidentiality": {
+      "utility": 5,
+      "plans": [
+        [
+          [
+            "fund",
+            "deliver"
+          ]
+        ]
+      ],
+      "terminal_sets": [
+        [
+          "deliver",
+          "fund"
+        ]
+      ]
+    },
+    "exchange": {
+      "utility": 5,
+      "plans": [
+        [
+          [
+            "fund",
+            "deliver"
+          ]
+        ]
+      ],
+      "terminal_sets": [
+        [
+          "deliver",
+          "fund"
+        ]
+      ]
+    },
+    "joint_project": {
+      "utility": 10,
+      "plans": [
+        [
+          [
+            "staff"
+          ],
+          [
+            "equipment"
+          ]
+        ],
+        [
+          [
+            "staff",
+            "equipment"
+          ]
+        ]
+      ],
+      "terminal_sets": [
+        [
+          "equipment",
+          "staff"
+        ]
+      ]
+    },
+    "permit_dependency": {
+      "utility": 5,
+      "plans": [
+        [
+          [
+            "inspect"
+          ],
+          [
+            "permit",
+            "operate"
+          ]
+        ],
+        [
+          [
+            "inspect",
+            "permit",
+            "operate"
+          ]
+        ]
+      ],
+      "terminal_sets": [
+        [
+          "inspect",
+          "operate",
+          "permit"
+        ]
+      ]
+    },
+    "tied_routes": {
+      "utility": 5,
+      "plans": [
+        [
+          [
+            "fund",
+            "road"
+          ]
+        ],
+        [
+          [
+            "fund",
+            "rail"
+          ]
+        ]
+      ],
+      "terminal_sets": [
+        [
+          "fund",
+          "rail"
+        ],
+        [
+          "fund",
+          "road"
+        ]
+      ]
+    }
+  }
+}

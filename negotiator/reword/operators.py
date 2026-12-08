@@ -27,9 +27,14 @@ def render(operator: str, text: str, level: str, n: int) -> str:
     return template.replace("{level}", level).replace("{n}", str(n)).replace("{text}", text)
 
 
-def reword(operator: str, text: str, level: str, n: int, llm_cfg: dict, seed: int):
+def reword(operator: str, text: str, level: str, n: int, llm_cfg: dict, seed: int, *, preserve_force: bool = False):
     """Return (candidate texts, meta) for one unit at one level."""
     prompt = render(operator, text, level, n)
+    if preserve_force:
+        prompt += ("\nAdditional hard-fact rule: preserve the exact force words (including must, may, "
+                   "only, never, cannot, all, every, and none) in the clauses they qualify. "
+                   "Do not replace a prohibition or obligation with a different modal construction. "
+                   "You may reword the surrounding content at the requested strength.\n")
     data, meta = llm.complete_json(
         prompt, _SCHEMA, model=llm_cfg["model"], base_url=llm_cfg["base_url"],
         effort=llm_cfg["effort"],

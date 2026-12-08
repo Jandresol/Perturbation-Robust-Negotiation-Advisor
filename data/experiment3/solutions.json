@@ -1,0 +1,116 @@
+{
+  "confidentiality": {
+    "utility": 5,
+    "plans": [
+      [
+        [
+          "fund",
+          "deliver"
+        ]
+      ]
+    ],
+    "terminal_sets": [
+      [
+        "deliver",
+        "fund"
+      ]
+    ]
+  },
+  "exchange": {
+    "utility": 5,
+    "plans": [
+      [
+        [
+          "fund",
+          "deliver"
+        ]
+      ]
+    ],
+    "terminal_sets": [
+      [
+        "deliver",
+        "fund"
+      ]
+    ]
+  },
+  "joint_project": {
+    "utility": 10,
+    "plans": [
+      [
+        [
+          "staff"
+        ],
+        [
+          "equipment"
+        ]
+      ],
+      [
+        [
+          "staff",
+          "equipment"
+        ]
+      ]
+    ],
+    "terminal_sets": [
+      [
+        "equipment",
+        "staff"
+      ]
+    ]
+  },
+  "permit_dependency": {
+    "utility": 5,
+    "plans": [
+      [
+        [
+          "inspect"
+        ],
+        [
+          "permit",
+          "operate"
+        ]
+      ],
+      [
+        [
+          "inspect",
+          "permit",
+          "operate"
+        ]
+      ]
+    ],
+    "terminal_sets": [
+      [
+        "inspect",
+        "operate",
+        "permit"
+      ]
+    ]
+  },
+  "tied_routes": {
+    "utility": 5,
+    "plans": [
+      [
+        [
+          "fund",
+          "road"
+        ]
+      ],
+      [
+        [
+          "fund",
+          "rail"
+        ]
+      ]
+    ],
+    "terminal_sets": [
+      [
+        "fund",
+        "rail"
+      ],
+      [
+        "fund",
+        "road"
+      ]
+    ]
+  }
+}

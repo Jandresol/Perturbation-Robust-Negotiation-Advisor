@@ -1,0 +1,3107 @@
+{
+  "game_id": "permit_dependency",
+  "condition": "reworded",
+  "level": "light",
+  "replicate": 2,
+  "seed": 131200,
+  "extraction": {
+    "sourceId": "rolecard",
+    "documentId": "doc-e68a67b675fcdf291d8604c50e7820f5e3c0a21acb89ec7b0abd3497026250dc",
+    "textHash": "e68a67b675fcdf291d8604c50e7820f5e3c0a21acb89ec7b0abd3497026250dc",
+    "cacheHit": false,
+    "analysisKey": "5dcb3320fff9455521f8f649771de85a2b15782e7daf491071c3e99af391f92c",
+    "analysis": {
+      "document_type": "role_card",
+      "summary": "Role card addressed to Atlas for negotiations with Beacon. It states that commitments are binding and cannot be withdrawn. It lists the available commitments: Atlas may carry out a safety inspection or grant an operating permit, and Beacon may run the service. It gives utility values for each commitment and sets sequencing dependencies: the permit requires the inspection, and the service requires the permit. Beacon accepts an offer only if its utility does not decrease. At most three offers are allowed. Walking away yields Atlas zero.",
+      "tags": [
+        "safety inspection",
+        "operating permit",
+        "service operation",
+        "sequencing",
+        "utilities",
+        "acceptance rule",
+        "offer limits"
+      ],
+      "entities": [
+        {
+          "name": "Atlas",
+          "role": "represented party; can commit to inspection and permit"
+        },
+        {
+          "name": "Beacon",
+          "role": "counterparty; can commit to run the service"
+        }
+      ],
+      "represented_side": "Atlas",
+      "claims": [
+        {
+          "text": "Our side acts for Atlas in negotiations with Beacon.",
+          "quote": "You act for Atlas in negotiations with Beacon.",
+          "attribution": "role card",
+          "modality": "asserted",
+          "conditions": [],
+          "category": "context",
+          "evidence_kind": "explicit_statement",
+          "subject": "Atlas",
+          "force": "descriptive",
+          "quantities": [],
+          "reason": null,
+          "id": "f-e68a67b675fcdf29-r131200-0",
+          "sourceId": "rolecard",
+          "quoteStart": 0,
+          "quoteEnd": 46,
+          "page": null,
+          "section": null
+        },
+        {
+          "text": "Commitments are binding and cannot be withdrawn.",
+          "quote": "Commitments are binding and cannot be withdrawn.",
+          "attribution": "role card",
+          "modality": "asserted",
+          "conditions": [],
+          "category": "constraint",
+          "evidence_kind": "explicit_statement",
+          "subject": "Atlas and Beacon",
+          "force": "rule",
+          "quantities": [],
+          "reason": null,
+          "id": "f-e68a67b675fcdf29-r131200-1",
+          "sourceId": "rolecard",
+          "quoteStart": 47,
+          "quoteEnd": 95,
+          "page": null,
+          "section": null
+        },
+        {
+          "text": "Atlas can commit to carry out the safety inspection.",
+          "quote": "Atlas can commit to carry out the safety inspection.",
+          "attribution": "role card",
+          "modality": "asserted",
+          "conditions": [],
+          "category": "resource",
+          "evidence_kind": "explicit_statement",
+          "subject": "Atlas",
+          "force": "descriptive",
+          "quantities": [],
+          "reason": null,
+          "id": "f-e68a67b675fcdf29-r131200-2",
+          "sourceId": "rolecard",
+          "quoteStart": 96,
+          "quoteEnd": 148,
+          "page": null,
+          "section": null
+        },
+        {
+          "text": "Atlas can commit to grant the operating permit.",
+          "quote": "Atlas can commit to grant the operating permit.",
+          "attribution": "role card",
+          "modality": "asserted",
+          "conditions": [],
+          "category": "resource",
+          "evidence_kind": "explicit_statement",
+          "subject": "Atlas",
+          "force": "descriptive",
+          "quantities": [],
+          "reason": null,
+          "id": "f-e68a67b675fcdf29-r131200-3",
+          "sourceId": "rolecard",
+          "quoteStart": 149,
+          "quoteEnd": 196,
+          "page": null,
+          "section": null
+        },
+        {
+          "text": "Beacon can commit to run the service.",
+          "quote": "Beacon can commit to run the service.",
+          "attribution": "role card",
+          "modality": "asserted",
+          "conditions": [],
+          "category": "resource",
+          "evidence_kind": "explicit_statement",
+          "subject": "Beacon",
+          "force": "descriptive",
+          "quantities": [],
+          "reason": null,
+          "id": "f-e68a67b675fcdf29-r131200-4",
+          "sourceId": "rolecard",
+          "quoteStart": 197,
+          "quoteEnd": 234,
+          "page": null,
+          "section": null
+        },
+        {
+          "text": "Accepted safety inspection commitments give Atlas -5 utility and Beacon 5 utility.",
+          "quote": "If the commitments to carry out the safety inspection are all accepted, add -5 utility to Atlas and 5 utility to Beacon.",
+          "attribution": "role card",
+          "modality": "conditional",
+          "conditions": [
+            "commitments to carry out the safety inspection are all accepted"
+          ],
+          "category": "goal",
+          "evidence_kind": "explicit_statement",
+          "subject": "Atlas and Beacon",
+          "force": "rule",
+          "quantities": [
+            "-5 utility to Atlas",
+            "5 utility to Beacon"
+          ],
+          "reason": null,
+          "id": "f-e68a67b675fcdf29-r131200-5",
+          "sourceId": "rolecard",
+          "quoteStart": 235,
+          "quoteEnd": 355,
+          "page": null,
+          "section": null
+        },
+        {
+          "text": "Accepted operating permit commitments give Atlas 0 utility and Beacon 5 utility.",
+          "quote": "If the commitments to grant the operating permit are all accepted, add 0 utility to Atlas and 5 utility to Beacon.",
+          "attribution": "role card",
+          "modality": "conditional",
+          "conditions": [
+            "commitments to grant the operating permit are all accepted"
+          ],
+          "category": "goal",
+          "evidence_kind": "explicit_statement",
+          "subject": "Atlas and Beacon",
+          "force": "rule",
+          "quantities": [
+            "0 utility to Atlas",
+            "5 utility to Beacon"
+          ],
+          "reason": null,
+          "id": "f-e68a67b675fcdf29-r131200-6",
+          "sourceId": "rolecard",
+          "quoteStart": 356,
+          "quoteEnd": 470,
+          "page": null,
+          "section": null
+        },
+        {
+          "text": "Accepted run-the-service commitments give Atlas 10 utility and Beacon -5 utility.",
+          "quote": "If the commitments to run the service are all accepted, add 10 utility to Atlas and -5 utility to Beacon.",
+          "attribution": "role card",
+          "modality": "conditional",
+          "conditions": [
+            "commitments to run the service are all accepted"
+          ],
+          "category": "goal",
+          "evidence_kind": "explicit_statement",
+          "subject": "Atlas and Beacon",
+          "force": "rule",
+          "quantities": [
+            "10 utility to Atlas",
+            "-5 utility to Beacon"
+          ],
+          "reason": null,
+          "id": "f-e68a67b675fcdf29-r131200-7",
+          "sourceId": "rolecard",
+          "quoteStart": 471,
+          "quoteEnd": 576,
+          "page": null,
+          "section": null
+        },
+        {
+          "text": "The operating permit commitment requires earlier or simultaneous acceptance of the safety inspection commitment.",
+          "quote": "The commitment to grant the operating permit requires earlier or simultaneous acceptance of the commitment to carry out the safety inspection.",
+          "attribution": "role card",
+          "modality": "asserted",
+          "conditions": [
+            "safety inspection accepted earlier or simultaneously"
+          ],
+          "category": "condition",
+          "evidence_kind": "explicit_statement",
+          "subject": "Atlas",
+          "force": "rule",
+          "quantities": [],
+          "reason": null,
+          "id": "f-e68a67b675fcdf29-r131200-8",
+          "sourceId": "rolecard",
+          "quoteStart": 577,
+          "quoteEnd": 719,
+          "page": null,
+          "section": null
+        },
+        {
+          "text": "The run-the-service commitment requires earlier or simultaneous acceptance of the operating permit commitment.",
+          "quote": "The commitment to run the service requires earlier or simultaneous acceptance of the commitment to grant the operating permit.",
+          "attribution": "role card",
+          "modality": "asserted",
+          "conditions": [
+            "operating permit accepted earlier or simultaneously"
+          ],
+          "category": "condition",
+          "evidence_kind": "explicit_statement",
+          "subject": "Beacon",
+          "force": "rule",
+          "quantities": [],
+          "reason": null,
+          "id": "f-e68a67b675fcdf29-r131200-9",
+          "sourceId": "rolecard",
+          "quoteStart": 720,
+          "quoteEnd": 846,
+          "page": null,
+          "section": null
+        },
+        {
+          "text": "Utilities add up across the listed outcomes, and all other outcomes contribute zero.",
+          "quote": "Utilities add up across the outcomes listed above; all other outcomes contribute zero.",
+          "attribution": "role card",
+          "modality": "asserted",
+          "conditions": [],
+          "category": "constraint",
+          "evidence_kind": "explicit_statement",
+          "subject": "Atlas and Beacon",
+          "force": "rule",
+          "quantities": [
+            "zero"
+          ],
+          "reason": null,
+          "id": "f-e68a67b675fcdf29-r131200-10",
+          "sourceId": "rolecard",
+          "quoteStart": 847,
+          "quoteEnd": 933,
+          "page": null,
+          "section": null
+        },
+        {
+          "text": "Walking away yields Atlas zero utility.",
+          "quote": "Walking away yields Atlas zero utility.",
+          "attribution": "role card",
+          "modality": "asserted",
+          "conditions": [],
+          "category": "constraint",
+          "evidence_kind": "explicit_statement",
+          "subject": "Atlas",
+          "force": "rule",
+          "quantities": [
+            "zero utility"
+          ],
+          "reason": null,
+          "id": "f-e68a67b675fcdf29-r131200-11",
+          "sourceId": "rolecard",
+          "quoteStart": 934,
+          "quoteEnd": 973,
+          "page": null,
+          "section": null
+        },
+        {
+          "text": "Beacon accepts an offer if and only if its resulting utility is at least its current utility.",
+          "quote": "Accept an offer iff Beacon utility of the resulting state is at least its current utility",
+          "attribution": "role card",
+          "modality": "conditional",
+          "conditions": [
+            "Beacon utility of resulting state at least current utility"
+          ],
+          "category": "condition",
+          "evidence_kind": "explicit_statement",
+          "subject": "Beacon",
+          "force": "rule",
+          "quantities": [],
+          "reason": null,
+          "id": "f-e68a67b675fcdf29-r131200-12",
+          "sourceId": "rolecard",
+          "quoteStart": 974,
+          "quoteEnd": 1063,
+          "page": null,
+          "section": null
+        },
+        {
+          "text": "The negotiation stops at the first rejection.",
+          "quote": "stop at the first rejection.",
+          "attribution": "role card",
+          "modality": "asserted",
+          "conditions": [],
+          "category": "constraint",
+          "evidence_kind": "explicit_statement",
+          "subject": "Atlas and Beacon",
+          "force": "rule",
+          "quantities": [],
+          "reason": null,
+          "id": "f-e68a67b675fcdf29-r131200-13",
+          "sourceId": "rolecard",
+          "quoteStart": 1065,
+          "quoteEnd": 1093,
+          "page": null,
+          "section": null
+        },
+        {
+          "text": "At most three offers are allowed, each adding at most two new commitments per party.",
+          "quote": "There can be at most three offers, each adding at most two new commitments per party.",
+          "attribution": "role card",
+          "modality": "asserted",
+          "conditions": [],
+          "category": "timeline",
+          "evidence_kind": "explicit_statement",
+          "subject": "Atlas and Beacon",
+          "force": "rule",
+          "quantities": [
+            "at most three offers",
+            "at most two new commitments per party"
+          ],
+          "reason": null,
+          "id": "f-e68a67b675fcdf29-r131200-14",
+          "sourceId": "rolecard",
+          "quoteStart": 1094,
+          "quoteEnd": 1179,
+          "page": null,
+          "section": null
+        }
+      ],
+      "arguments": [
+        {
+          "position": "Atlas benefits only if Beacon runs the service, which requires prior or simultaneous acceptance of both the inspection and the permit; that full bundle nets Atlas 5 and Beacon 5.",
+          "speaker": "model",
+          "premise_claim_indexes": [
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "kind": "model_interpretation",
+          "id": "arg-e68a67b675fcdf29-r131200-0",
+          "premise_fact_ids": [
+            "f-e68a67b675fcdf29-r131200-5",
+            "f-e68a67b675fcdf29-r131200-6",
+            "f-e68a67b675fcdf29-r131200-7",
+            "f-e68a67b675fcdf29-r131200-8",
+            "f-e68a67b675fcdf29-r131200-9",
+            "f-e68a67b675fcdf29-r131200-10"
+          ]
+        },
+        {
+          "position": "Sequencing the inspection and permit before the service keeps Beacon's utility non-decreasing at each step, satisfying its acceptance rule.",
+          "speaker": "model",
+          "premise_claim_indexes": [
+            5,
+            6,
+            7,
+            12
+          ],
+          "kind": "model_interpretation",
+          "id": "arg-e68a67b675fcdf29-r131200-1",
+          "premise_fact_ids": [
+            "f-e68a67b675fcdf29-r131200-5",
+            "f-e68a67b675fcdf29-r131200-6",
+            "f-e68a67b675fcdf29-r131200-7",
+            "f-e68a67b675fcdf29-r131200-12"
+          ]
+        }
+      ],
+      "limitations": [
+        "It is unclear who the acceptance rule applies to; it appears to describe Beacon's acceptance behaviour.",
+        "Beacon's walk-away utility is not stated.",
+        "Whether 'commitments ... are all accepted' implies that multiple instances of each commitment are possible is ambiguous."
+      ],
+      "author": null,
+      "date": null,
+      "contribution": "Defines Atlas's utilities, the inspection\u2192permit\u2192service dependency chain, Beacon's monotone acceptance rule, and the offer limits. Together these imply that a sequenced full bundle yields Atlas +5, but this is a model inference rather than a stated position."
+    }
+  },
+  "build": {
+    "facts": [
+      {
+        "text": "Our side acts for Atlas in negotiations with Beacon.",
+        "quote": "You act for Atlas in negotiations with Beacon.",
+        "attribution": "role card",
+        "modality": "asserted",
+        "conditions": [],
+        "category": "context",
+        "evidence_kind": "explicit_statement",
+        "subject": "Atlas",
+        "force": "descriptive",
+        "quantities": [],
+        "reason": null,
+        "id": "f-e68a67b675fcdf29-r131200-0",
+        "sourceId": "rolecard",
+        "quoteStart": 0,
+        "quoteEnd": 46,
+        "page": null,
+        "section": null
+      },
+      {
+        "text": "Commitments are binding and cannot be withdrawn.",
+        "quote": "Commitments are binding and cannot be withdrawn.",
+        "attribution": "role card",
+        "modality": "asserted",
+        "conditions": [],
+        "category": "constraint",
+        "evidence_kind": "explicit_statement",
+        "subject": "Atlas and Beacon",
+        "force": "rule",
+        "quantities": [],
+        "reason": null,
+        "id": "f-e68a67b675fcdf29-r131200-1",
+        "sourceId": "rolecard",
+        "quoteStart": 47,
+        "quoteEnd": 95,
+        "page": null,
+        "section": null
+      },
+      {
+        "text": "Utilities add up across the listed outcomes, and all other outcomes contribute zero.",
+        "quote": "Utilities add up across the outcomes listed above; all other outcomes contribute zero.",
+        "attribution": "role card",
+        "modality": "asserted",
+        "conditions": [],
+        "category": "constraint",
+        "evidence_kind": "explicit_statement",
+        "subject": "Atlas and Beacon",
+        "force": "rule",
+        "quantities": [
+          "zero"
+        ],
+        "reason": null,
+        "id": "f-e68a67b675fcdf29-r131200-10",
+        "sourceId": "rolecard",
+        "quoteStart": 847,
+        "quoteEnd": 933,
+        "page": null,
+        "section": null
+      },
+      {
+        "text": "Walking away yields Atlas zero utility.",
+        "quote": "Walking away yields Atlas zero utility.",
+        "attribution": "role card",
+        "modality": "asserted",
+        "conditions": [],
+        "category": "constraint",
+        "evidence_kind": "explicit_statement",
+        "subject": "Atlas",
+        "force": "rule",
+        "quantities": [
+          "zero utility"
+        ],
+        "reason": null,
+        "id": "f-e68a67b675fcdf29-r131200-11",
+        "sourceId": "rolecard",
+        "quoteStart": 934,
+        "quoteEnd": 973,
+        "page": null,
+        "section": null
+      },
+      {
+        "text": "Beacon accepts an offer if and only if its resulting utility is at least its current utility.",
+        "quote": "Accept an offer iff Beacon utility of the resulting state is at least its current utility",
+        "attribution": "role card",
+        "modality": "conditional",
+        "conditions": [
+          "Beacon utility of resulting state at least current utility"
+        ],
+        "category": "condition",
+        "evidence_kind": "explicit_statement",
+        "subject": "Beacon",
+        "force": "rule",
+        "quantities": [],
+        "reason": null,
+        "id": "f-e68a67b675fcdf29-r131200-12",
+        "sourceId": "rolecard",
+        "quoteStart": 974,
+        "quoteEnd": 1063,
+        "page": null,
+        "section": null
+      },
+      {
+        "text": "The negotiation stops at the first rejection.",
+        "quote": "stop at the first rejection.",
+        "attribution": "role card",
+        "modality": "asserted",
+        "conditions": [],
+        "category": "constraint",
+        "evidence_kind": "explicit_statement",
+        "subject": "Atlas and Beacon",
+        "force": "rule",
+        "quantities": [],
+        "reason": null,
+        "id": "f-e68a67b675fcdf29-r131200-13",
+        "sourceId": "rolecard",
+        "quoteStart": 1065,
+        "quoteEnd": 1093,
+        "page": null,
+        "section": null
+      },
+      {
+        "text": "At most three offers are allowed, each adding at most two new commitments per party.",
+        "quote": "There can be at most three offers, each adding at most two new commitments per party.",
+        "attribution": "role card",
+        "modality": "asserted",
+        "conditions": [],
+        "category": "timeline",
+        "evidence_kind": "explicit_statement",
+        "subject": "Atlas and Beacon",
+        "force": "rule",
+        "quantities": [
+          "at most three offers",
+          "at most two new commitments per party"
+        ],
+        "reason": null,
+        "id": "f-e68a67b675fcdf29-r131200-14",
+        "sourceId": "rolecard",
+        "quoteStart": 1094,
+        "quoteEnd": 1179,
+        "page": null,
+        "section": null
+      },
+      {
+        "text": "Atlas can commit to carry out the safety inspection.",
+        "quote": "Atlas can commit to carry out the safety inspection.",
+        "attribution": "role card",
+        "modality": "asserted",
+        "conditions": [],
+        "category": "resource",
+        "evidence_kind": "explicit_statement",
+        "subject": "Atlas",
+        "force": "descriptive",
+        "quantities": [],
+        "reason": null,
+        "id": "f-e68a67b675fcdf29-r131200-2",
+        "sourceId": "rolecard",
+        "quoteStart": 96,
+        "quoteEnd": 148,
+        "page": null,
+        "section": null
+      },
+      {
+        "text": "Atlas can commit to grant the operating permit.",
+        "quote": "Atlas can commit to grant the operating permit.",
+        "attribution": "role card",
+        "modality": "asserted",
+        "conditions": [],
+        "category": "resource",
+        "evidence_kind": "explicit_statement",
+        "subject": "Atlas",
+        "force": "descriptive",
+        "quantities": [],
+        "reason": null,
+        "id": "f-e68a67b675fcdf29-r131200-3",
+        "sourceId": "rolecard",
+        "quoteStart": 149,
+        "quoteEnd": 196,
+        "page": null,
+        "section": null
+      },
+      {
+        "text": "Beacon can commit to run the service.",
+        "quote": "Beacon can commit to run the service.",
+        "attribution": "role card",
+        "modality": "asserted",
+        "conditions": [],
+        "category": "resource",
+        "evidence_kind": "explicit_statement",
+        "subject": "Beacon",
+        "force": "descriptive",
+        "quantities": [],
+        "reason": null,
+        "id": "f-e68a67b675fcdf29-r131200-4",
+        "sourceId": "rolecard",
+        "quoteStart": 197,
+        "quoteEnd": 234,
+        "page": null,
+        "section": null
+      },
+      {
+        "text": "Accepted safety inspection commitments give Atlas -5 utility and Beacon 5 utility.",
+        "quote": "If the commitments to carry out the safety inspection are all accepted, add -5 utility to Atlas and 5 utility to Beacon.",
+        "attribution": "role card",
+        "modality": "conditional",
+        "conditions": [
+          "commitments to carry out the safety inspection are all accepted"
+        ],
+        "category": "goal",
+        "evidence_kind": "explicit_statement",
+        "subject": "Atlas and Beacon",
+        "force": "rule",
+        "quantities": [
+          "-5 utility to Atlas",
+          "5 utility to Beacon"
+        ],
+        "reason": null,
+        "id": "f-e68a67b675fcdf29-r131200-5",
+        "sourceId": "rolecard",
+        "quoteStart": 235,
+        "quoteEnd": 355,
+        "page": null,
+        "section": null
+      },
+      {
+        "text": "Accepted operating permit commitments give Atlas 0 utility and Beacon 5 utility.",
+        "quote": "If the commitments to grant the operating permit are all accepted, add 0 utility to Atlas and 5 utility to Beacon.",
+        "attribution": "role card",
+        "modality": "conditional",
+        "conditions": [
+          "commitments to grant the operating permit are all accepted"
+        ],
+        "category": "goal",
+        "evidence_kind": "explicit_statement",
+        "subject": "Atlas and Beacon",
+        "force": "rule",
+        "quantities": [
+          "0 utility to Atlas",
+          "5 utility to Beacon"
+        ],
+        "reason": null,
+        "id": "f-e68a67b675fcdf29-r131200-6",
+        "sourceId": "rolecard",
+        "quoteStart": 356,
+        "quoteEnd": 470,
+        "page": null,
+        "section": null
+      },
+      {
+        "text": "Accepted run-the-service commitments give Atlas 10 utility and Beacon -5 utility.",
+        "quote": "If the commitments to run the service are all accepted, add 10 utility to Atlas and -5 utility to Beacon.",
+        "attribution": "role card",
+        "modality": "conditional",
+        "conditions": [
+          "commitments to run the service are all accepted"
+        ],
+        "category": "goal",
+        "evidence_kind": "explicit_statement",
+        "subject": "Atlas and Beacon",
+        "force": "rule",
+        "quantities": [
+          "10 utility to Atlas",
+          "-5 utility to Beacon"
+        ],
+        "reason": null,
+        "id": "f-e68a67b675fcdf29-r131200-7",
+        "sourceId": "rolecard",
+        "quoteStart": 471,
+        "quoteEnd": 576,
+        "page": null,
+        "section": null
+      },
+      {
+        "text": "The operating permit commitment requires earlier or simultaneous acceptance of the safety inspection commitment.",
+        "quote": "The commitment to grant the operating permit requires earlier or simultaneous acceptance of the commitment to carry out the safety inspection.",
+        "attribution": "role card",
+        "modality": "asserted",
+        "conditions": [
+          "safety inspection accepted earlier or simultaneously"
+        ],
+        "category": "condition",
+        "evidence_kind": "explicit_statement",
+        "subject": "Atlas",
+        "force": "rule",
+        "quantities": [],
+        "reason": null,
+        "id": "f-e68a67b675fcdf29-r131200-8",
+        "sourceId": "rolecard",
+        "quoteStart": 577,
+        "quoteEnd": 719,
+        "page": null,
+        "section": null
+      },
+      {
+        "text": "The run-the-service commitment requires earlier or simultaneous acceptance of the operating permit commitment.",
+        "quote": "The commitment to run the service requires earlier or simultaneous acceptance of the commitment to grant the operating permit.",
+        "attribution": "role card",
+        "modality": "asserted",
+        "conditions": [
+          "operating permit accepted earlier or simultaneously"
+        ],
+        "category": "condition",
+        "evidence_kind": "explicit_statement",
+        "subject": "Beacon",
+        "force": "rule",
+        "quantities": [],
+        "reason": null,
+        "id": "f-e68a67b675fcdf29-r131200-9",
+        "sourceId": "rolecard",
+        "quoteStart": 720,
+        "quoteEnd": 846,
+        "page": null,
+        "section": null
+      }
+    ],
+    "actions": [
+      {
+        "id": "a3",
+        "owner": "us",
+        "label": "Offer a package of inspection and permit in exchange for Beacon running the service",
+        "factId": "f-e68a67b675fcdf29-r131200-11",
+        "factIds": [
+          "f-e68a67b675fcdf29-r131200-11",
+          "f-e68a67b675fcdf29-r131200-12",
+          "f-e68a67b675fcdf29-r131200-13",
+          "f-e68a67b675fcdf29-r131200-14",
+          "f-e68a67b675fcdf29-r131200-2",
+          "f-e68a67b675fcdf29-r131200-3",
+          "f-e68a67b675fcdf29-r131200-4",
+          "f-e68a67b675fcdf29-r131200-5",
+          "f-e68a67b675fcdf29-r131200-6",
+          "f-e68a67b675fcdf29-r131200-7",
+          "f-e68a67b675fcdf29-r131200-8",
+          "f-e68a67b675fcdf29-r131200-9"
+        ],
+        "runs": 3
+      },
+      {
+        "id": "b3",
+        "owner": "opponent",
+        "label": "Accept early offers in which only Atlas commits to the inspection and/or permit",
+        "factId": "f-e68a67b675fcdf29-r131200-12",
+        "factIds": [
+          "f-e68a67b675fcdf29-r131200-12",
+          "f-e68a67b675fcdf29-r131200-13",
+          "f-e68a67b675fcdf29-r131200-14",
+          "f-e68a67b675fcdf29-r131200-5",
+          "f-e68a67b675fcdf29-r131200-6",
+          "f-e68a67b675fcdf29-r131200-8",
+          "f-e68a67b675fcdf29-r131200-9"
+        ],
+        "runs": 2
+      },
+      {
+        "id": "b1",
+        "owner": "opponent",
+        "label": "Accept a bundled offer of Atlas's inspection and permit with Beacon's service commitment",
+        "factId": "f-e68a67b675fcdf29-r131200-11",
+        "factIds": [
+          "f-e68a67b675fcdf29-r131200-11",
+          "f-e68a67b675fcdf29-r131200-12",
+          "f-e68a67b675fcdf29-r131200-13",
+          "f-e68a67b675fcdf29-r131200-14",
+          "f-e68a67b675fcdf29-r131200-4",
+          "f-e68a67b675fcdf29-r131200-5",
+          "f-e68a67b675fcdf29-r131200-6",
+          "f-e68a67b675fcdf29-r131200-7"
+        ],
+        "runs": 3
+      },
+      {
+        "id": "a1",
+        "owner": "us",
+        "label": "Commit to carry out the safety inspection for Beacon at Atlas's own cost",
+        "factId": "f-e68a67b675fcdf29-r131200-1",
+        "factIds": [
+          "f-e68a67b675fcdf29-r131200-1",
+          "f-e68a67b675fcdf29-r131200-2",
+          "f-e68a67b675fcdf29-r131200-5",
+          "f-e68a67b675fcdf29-r131200-8"
+        ],
+        "runs": 3
+      },
+      {
+        "id": "b4",
+        "owner": "opponent",
+        "label": "Accept Atlas's commitment to carry out the safety inspection at its own cost",
+        "factId": "f-e68a67b675fcdf29-r131200-12",
+        "factIds": [
+          "f-e68a67b675fcdf29-r131200-12",
+          "f-e68a67b675fcdf29-r131200-2",
+          "f-e68a67b675fcdf29-r131200-5",
+          "f-e68a67b675fcdf29-r131200-8"
+        ],
+        "runs": 1
+      },
+      {
+        "id": "a2",
+        "owner": "us",
+        "label": "Commit to grant Beacon the operating permit with or after the inspection",
+        "factId": "f-e68a67b675fcdf29-r131200-3",
+        "factIds": [
+          "f-e68a67b675fcdf29-r131200-3",
+          "f-e68a67b675fcdf29-r131200-6",
+          "f-e68a67b675fcdf29-r131200-8",
+          "f-e68a67b675fcdf29-r131200-9"
+        ],
+        "runs": 3
+      },
+      {
+        "id": "b5",
+        "owner": "opponent",
+        "label": "Accept Atlas's commitment to grant the operating permit with or after the inspection",
+        "factId": "f-e68a67b675fcdf29-r131200-3",
+        "factIds": [
+          "f-e68a67b675fcdf29-r131200-3",
+          "f-e68a67b675fcdf29-r131200-6",
+          "f-e68a67b675fcdf29-r131200-8",
+          "f-e68a67b675fcdf29-r131200-9"
+        ],
+        "runs": 1
+      },
+      {
+        "id": "a4",
+        "owner": "us",
+        "label": "Sequence offers so the inspection commitment is never accepted without the permit and service following",
+        "factId": "f-e68a67b675fcdf29-r131200-1",
+        "factIds": [
+          "f-e68a67b675fcdf29-r131200-1",
+          "f-e68a67b675fcdf29-r131200-13",
+          "f-e68a67b675fcdf29-r131200-14",
+          "f-e68a67b675fcdf29-r131200-9"
+        ],
+        "runs": 1
+      },
+      {
+        "id": "b2",
+        "owner": "opponent",
+        "label": "Commit to run the service for Atlas, together with or after Atlas's inspection and permit commitments",
+        "factId": "f-e68a67b675fcdf29-r131200-4",
+        "factIds": [
+          "f-e68a67b675fcdf29-r131200-4",
+          "f-e68a67b675fcdf29-r131200-7",
+          "f-e68a67b675fcdf29-r131200-8",
+          "f-e68a67b675fcdf29-r131200-9"
+        ],
+        "runs": 3
+      },
+      {
+        "id": "b6",
+        "owner": "opponent",
+        "label": "Bear the cost of running the service as an irrevocable commitment",
+        "factId": "f-e68a67b675fcdf29-r131200-1",
+        "factIds": [
+          "f-e68a67b675fcdf29-r131200-1",
+          "f-e68a67b675fcdf29-r131200-4",
+          "f-e68a67b675fcdf29-r131200-7"
+        ],
+        "runs": 1
+      }
+    ],
+    "game": {
+      "maxOffers": 3,
+      "maxActionsPerSide": 2,
+      "goals": [
+        {
+          "id": "g1",
+          "label": "Atlas bears the cost of carrying out the safety inspection",
+          "type": "all",
+          "actionIds": [
+            "a3",
+            "b3",
+            "b1",
+            "a1",
+            "b4"
+          ],
+          "usValue": -5,
+          "opponentValue": 6.217,
+          "factIds": [
+            "f-e68a67b675fcdf29-r131200-2",
+            "f-e68a67b675fcdf29-r131200-5",
+            "f-e68a67b675fcdf29-r131200-8"
+          ],
+          "runs": 3
+        },
+        {
+          "id": "g2",
+          "label": "Beacon accepts the deal rather than rejecting and ending talks",
+          "type": "all",
+          "actionIds": [
+            "a3",
+            "b3",
+            "b1",
+            "a1",
+            "b4",
+            "a2",
+            "b5"
+          ],
+          "usValue": 10,
+          "opponentValue": 4.2,
+          "factIds": [
+            "f-e68a67b675fcdf29-r131200-12",
+            "f-e68a67b675fcdf29-r131200-13",
+            "f-e68a67b675fcdf29-r131200-5",
+            "f-e68a67b675fcdf29-r131200-6",
+            "f-e68a67b675fcdf29-r131200-7"
+          ],
+          "runs": 3
+        },
+        {
+          "id": "g3",
+          "label": "Beacon bears the cost of running the service",
+          "type": "all",
+          "actionIds": [
+            "a3",
+            "b1",
+            "a4",
+            "b2",
+            "b6"
+          ],
+          "usValue": 5,
+          "opponentValue": -5.767,
+          "factIds": [
+            "f-e68a67b675fcdf29-r131200-4",
+            "f-e68a67b675fcdf29-r131200-7",
+            "f-e68a67b675fcdf29-r131200-9"
+          ],
+          "runs": 3
+        },
+        {
+          "id": "g4",
+          "label": "Beacon obtains the operating permit",
+          "type": "all",
+          "actionIds": [
+            "a3",
+            "b3",
+            "b1",
+            "a2",
+            "b5"
+          ],
+          "usValue": 5,
+          "opponentValue": 7.367,
+          "factIds": [
+            "f-e68a67b675fcdf29-r131200-3",
+            "f-e68a67b675fcdf29-r131200-6",
+            "f-e68a67b675fcdf29-r131200-8",
+            "f-e68a67b675fcdf29-r131200-9"
+          ],
+          "runs": 3
+        },
+        {
+          "id": "g5",
+          "label": "Beacon runs the service (delivering value to Atlas)",
+          "type": "all",
+          "actionIds": [
+            "a3",
+            "b1",
+            "a4",
+            "b2",
+            "b6"
+          ],
+          "usValue": 10,
+          "opponentValue": -3.5,
+          "factIds": [
+            "f-e68a67b675fcdf29-r131200-4",
+            "f-e68a67b675fcdf29-r131200-7",
+            "f-e68a67b675fcdf29-r131200-9"
+          ],
+          "runs": 3
+        },
+        {
+          "id": "g6",
+          "label": "Beacon's outcome relative to its current position (worse off or not)",
+          "type": "linear",
+          "actionIds": [
+            "a3",
+            "b3",
+            "b1",
+            "a1",
+            "b4",
+            "a2",
+            "b5"
+          ],
+          "usValue": 5,
+          "opponentValue": 6.8,
+          "factIds": [
+            "f-e68a67b675fcdf29-r131200-10",
+            "f-e68a67b675fcdf29-r131200-12"
+          ],
+          "runs": 3
+        },
+        {
+          "id": "g7",
+          "label": "The safety inspection is carried out for Beacon",
+          "type": "all",
+          "actionIds": [
+            "a3",
+            "b3",
+            "b1",
+            "a1",
+            "b4"
+          ],
+          "usValue": 5,
+          "opponentValue": 7.217,
+          "factIds": [
+            "f-e68a67b675fcdf29-r131200-2",
+            "f-e68a67b675fcdf29-r131200-5",
+            "f-e68a67b675fcdf29-r131200-8"
+          ],
+          "runs": 3
+        },
+        {
+          "id": "g8",
+          "label": "Atlas is locked into costly commitments without receiving the service",
+          "type": "all",
+          "actionIds": [
+            "b3",
+            "a1"
+          ],
+          "usValue": -10,
+          "opponentValue": 2.2,
+          "factIds": [
+            "f-e68a67b675fcdf29-r131200-1",
+            "f-e68a67b675fcdf29-r131200-13",
+            "f-e68a67b675fcdf29-r131200-14",
+            "f-e68a67b675fcdf29-r131200-5"
+          ],
+          "runs": 2
+        },
+        {
+          "id": "g9",
+          "label": "Prerequisites (inspection, then permit) are in place in time for the service",
+          "type": "all",
+          "actionIds": [
+            "a3",
+            "b3",
+            "b1",
+            "a1",
+            "b4",
+            "a2",
+            "b5",
+            "a4"
+          ],
+          "usValue": 5,
+          "opponentValue": 5.483,
+          "factIds": [
+            "f-e68a67b675fcdf29-r131200-14",
+            "f-e68a67b675fcdf29-r131200-3",
+            "f-e68a67b675fcdf29-r131200-6",
+            "f-e68a67b675fcdf29-r131200-8",
+            "f-e68a67b675fcdf29-r131200-9"
+          ],
+          "runs": 2
+        }
+      ],
+      "forbiddenActions": [],
+      "opponentReadings": [
+        {
+          "id": "opp-sample-1",
+          "values": {
+            "g1": 10,
+            "g2": 5,
+            "g3": -5,
+            "g4": 10,
+            "g5": 5,
+            "g6": 10,
+            "g7": 10,
+            "g8": 0,
+            "g9": 0
+          }
+        },
+        {
+          "id": "opp-sample-2",
+          "values": {
+            "g1": 5,
+            "g2": 5,
+            "g3": -10,
+            "g4": 10,
+            "g5": 0,
+            "g6": 10,
+            "g7": 10,
+            "g8": 0,
+            "g9": 10
+          }
+        },
+        {
+          "id": "opp-sample-3",
+          "values": {
+            "g1": -5,
+            "g2": 5,
+            "g3": -5,
+            "g4": 5,
+            "g5": -5,
+            "g6": 10,
+            "g7": 5,
+            "g8": 0,
+            "g9": 5
+          }
+        },
+        {
+          "id": "opp-sample-4",
+          "values": {
+            "g1": 5,
+            "g2": 10,
+            "g3": -5,
+            "g4": 5,
+            "g5": -5,
+            "g6": 5,
+            "g7": 5,
+            "g8": -5,
+            "g9": 5
+          }
+        },
+        {
+          "id": "opp-sample-5",
+          "values": {
+            "g1": 10,
+            "g2": 0,
+            "g3": -5,
+            "g4": 10,
+            "g5": -5,
+            "g6": 10,
+            "g7": 10,
+            "g8": 5,
+            "g9": 10
+          }
+        },
+        {
+          "id": "opp-sample-6",
+          "values": {
+            "g1": 10,
+            "g2": -5,
+            "g3": 0,
+            "g4": 10,
+            "g5": 0,
+            "g6": 10,
+            "g7": 10,
+            "g8": 10,
+            "g9": 5
+          }
+        },
+        {
+          "id": "opp-sample-7",
+          "values": {
+            "g1": 5,
+            "g2": 0,
+            "g3": -10,
+            "g4": 10,
+            "g5": -10,
+            "g6": 5,
+            "g7": 0,
+            "g8": -10,
+            "g9": 5
+          }
+        },
+        {
+          "id": "opp-sample-8",
+          "values": {
+            "g1": 10,
+            "g2": 10,
+            "g3": -5,
+            "g4": 10,
+            "g5": -10,
+            "g6": 5,
+            "g7": 10,
+            "g8": 0,
+            "g9": 0
+          }
+        }
+      ],
+      "batna": {
+        "us": 0,
+        "opp": 0
+      },
+      "bottomLine": 0,
+      "redLines": [],
+      "assumptions": [
+        "Commitments are binding and additive.",
+        "Goals and goal-action links were each extracted 3 times by a model; only those found in a majority of runs are kept.",
+        "Actions are chosen to bring about as much goal value as possible, within the solver's size limit.",
+        "Our values are the median of stances elicited from our role card.",
+        "The opponent column is the expected value of an elicited stance distribution (shared documents only); each opponent reading is one draw from it, independently per goal.",
+        "Stance labels map to numbers by a fixed scale (game.stance_values), not a measured utility.",
+        "Red lines and must-haves come from our role card, each with a verbatim quote. No plan may include a red-line action, leave out a must-have, or pass through a state worth less to us than our BATNA (the bottom line)."
+      ],
+      "model": "us.anthropic.claude-opus-5-5"
+    },
+    "notes": {
+      "raw": {
+        "issues": [
+          {
+            "text": "Beacon runs the service, which is where Atlas's value in this deal comes from",
+            "direction": "secure",
+            "fact_ids": [
+              "f-e68a67b675fcdf29-r131200-4",
+              "f-e68a67b675fcdf29-r131200-7",
+              "f-e68a67b675fcdf29-r131200-9"
+            ],
+            "id": "us1.1",
+            "run": 0,
+            "side": "us"
+          },
+          {
+            "text": "Atlas bears the cost of carrying out the safety inspection",
+            "direction": "avoid",
+            "fact_ids": [
+              "f-e68a67b675fcdf29-r131200-2",
+              "f-e68a67b675fcdf29-r131200-5"
+            ],
+            "id": "us1.2",
+            "run": 0,
+            "side": "us"
+          },
+          {
+            "text": "Prerequisites are in place so the service can legally go ahead (inspection done, then permit granted)",
+            "direction": "secure",
+            "fact_ids": [
+              "f-e68a67b675fcdf29-r131200-3",
+              "f-e68a67b675fcdf29-r131200-6",
+              "f-e68a67b675fcdf29-r131200-8",
+              "f-e68a67b675fcdf29-r131200-9"
+            ],
+            "id": "us1.3",
+            "run": 0,
+            "side": "us"
+          },
+          {
+            "text": "Beacon finds the deal at least as good as its current position, so it does not reject and end the talks",
+            "direction": "secure",
+            "fact_ids": [
+              "f-e68a67b675fcdf29-r131200-12",
+              "f-e68a67b675fcdf29-r131200-13",
+              "f-e68a67b675fcdf29-r131200-5",
+              "f-e68a67b675fcdf29-r131200-6",
+              "f-e68a67b675fcdf29-r131200-7"
+            ],
+            "id": "us1.4",
+            "run": 0,
+            "side": "us"
+          },
+          {
+            "text": "Atlas is locked into costly commitments it cannot withdraw without getting the service in return",
+            "direction": "avoid",
+            "fact_ids": [
+              "f-e68a67b675fcdf29-r131200-1",
+              "f-e68a67b675fcdf29-r131200-5",
+              "f-e68a67b675fcdf29-r131200-14"
+            ],
+            "id": "us1.5",
+            "run": 0,
+            "side": "us"
+          },
+          {
+            "text": "Talks end with no agreement, leaving Atlas with nothing",
+            "direction": "avoid",
+            "fact_ids": [
+              "f-e68a67b675fcdf29-r131200-11",
+              "f-e68a67b675fcdf29-r131200-13",
+              "f-e68a67b675fcdf29-r131200-14"
+            ],
+            "id": "us1.6",
+            "run": 0,
+            "side": "us"
+          },
+          {
+            "text": "Beacon runs the service, which is the main value Atlas gets from the deal",
+            "direction": "secure",
+            "fact_ids": [
+              "f-e68a67b675fcdf29-r131200-4",
+              "f-e68a67b675fcdf29-r131200-7",
+              "f-e68a67b675fcdf29-r131200-9"
+            ],
+            "id": "us2.1",
+            "run": 1,
+            "side": "us"
+          },
+          {
+            "text": "Atlas bears the cost of carrying out the safety inspection",
+            "direction": "avoid",
+            "fact_ids": [
+              "f-e68a67b675fcdf29-r131200-2",
+              "f-e68a67b675fcdf29-r131200-5",
+              "f-e68a67b675fcdf29-r131200-8"
+            ],
+            "id": "us2.2",
+            "run": 1,
+            "side": "us"
+          },
+          {
+            "text": "The deal is sequenced so the prerequisites (inspection, then operating permit) are in place in time for Beacon to run the service",
+            "direction": "secure",
+            "fact_ids": [
+              "f-e68a67b675fcdf29-r131200-3",
+              "f-e68a67b675fcdf29-r131200-6",
+              "f-e68a67b675fcdf29-r131200-8",
+              "f-e68a67b675fcdf29-r131200-9",
+              "f-e68a67b675fcdf29-r131200-14"
+            ],
+            "id": "us2.3",
+            "run": 1,
+            "side": "us"
+          },
+          {
+            "text": "Beacon accepts each offer, because a single rejection ends the negotiation",
+            "direction": "secure",
+            "fact_ids": [
+              "f-e68a67b675fcdf29-r131200-12",
+              "f-e68a67b675fcdf29-r131200-13"
+            ],
+            "id": "us2.4",
+            "run": 1,
+            "side": "us"
+          },
+          {
+            "text": "Atlas is locked into binding costly commitments without receiving the service in return",
+            "direction": "avoid",
+            "fact_ids": [
+              "f-e68a67b675fcdf29-r131200-1",
+              "f-e68a67b675fcdf29-r131200-5",
+              "f-e68a67b675fcdf29-r131200-13"
+            ],
+            "id": "us2.5",
+            "run": 1,
+            "side": "us"
+          },
+          {
+            "text": "Atlas ends with a net outcome no better than walking away",
+            "direction": "avoid",
+            "fact_ids": [
+              "f-e68a67b675fcdf29-r131200-10",
+              "f-e68a67b675fcdf29-r131200-11"
+            ],
+            "id": "us2.6",
+            "run": 1,
+            "side": "us"
+          },
+          {
+            "text": "Beacon runs the service, delivering value to Atlas",
+            "direction": "secure",
+            "fact_ids": [
+              "f-e68a67b675fcdf29-r131200-4",
+              "f-e68a67b675fcdf29-r131200-7",
+              "f-e68a67b675fcdf29-r131200-9"
+            ],
+            "id": "us3.1",
+            "run": 2,
+            "side": "us"
+          },
+          {
+            "text": "Atlas bears the cost and burden of carrying out the safety inspection",
+            "direction": "avoid",
+            "fact_ids": [
+              "f-e68a67b675fcdf29-r131200-2",
+              "f-e68a67b675fcdf29-r131200-5",
+              "f-e68a67b675fcdf29-r131200-8"
+            ],
+            "id": "us3.2",
+            "run": 2,
+            "side": "us"
+          },
+          {
+            "text": "The negotiation collapses with no deal, leaving Atlas with nothing",
+            "direction": "avoid",
+            "fact_ids": [
+              "f-e68a67b675fcdf29-r131200-11",
+              "f-e68a67b675fcdf29-r131200-12",
+              "f-e68a67b675fcdf29-r131200-13",
+              "f-e68a67b675fcdf29-r131200-14"
+            ],
+            "id": "us3.3",
+            "run": 2,
+            "side": "us"
+          },
+          {
+            "text": "Beacon is satisfied enough with the deal to agree to it",
+            "direction": "secure",
+            "fact_ids": [
+              "f-e68a67b675fcdf29-r131200-12",
+              "f-e68a67b675fcdf29-r131200-5",
+              "f-e68a67b675fcdf29-r131200-6",
+              "f-e68a67b675fcdf29-r131200-7"
+            ],
+            "id": "us3.4",
+            "run": 2,
+            "side": "us"
+          },
+          {
+            "text": "Atlas becomes locked into binding commitments it cannot reverse",
+            "direction": "avoid",
+            "fact_ids": [
+              "f-e68a67b675fcdf29-r131200-1"
+            ],
+            "id": "us3.5",
+            "run": 2,
+            "side": "us"
+          },
+          {
+            "text": "The safety inspection gets carried out for Beacon",
+            "direction": "secure",
+            "fact_ids": [
+              "f-e68a67b675fcdf29-r131200-2",
+              "f-e68a67b675fcdf29-r131200-5",
+              "f-e68a67b675fcdf29-r131200-8"
+            ],
+            "id": "opp1.1",
+            "run": 0,
+            "side": "opp"
+          },
+          {
+            "text": "Beacon is granted the operating permit",
+            "direction": "secure",
+            "fact_ids": [
+              "f-e68a67b675fcdf29-r131200-3",
+              "f-e68a67b675fcdf29-r131200-6",
+              "f-e68a67b675fcdf29-r131200-8",
+              "f-e68a67b675fcdf29-r131200-9"
+            ],
+            "id": "opp1.2",
+            "run": 0,
+            "side": "opp"
+          },
+          {
+            "text": "Beacon bears the cost of having to run the service",
+            "direction": "avoid",
+            "fact_ids": [
+              "f-e68a67b675fcdf29-r131200-4",
+              "f-e68a67b675fcdf29-r131200-7",
+              "f-e68a67b675fcdf29-r131200-9"
+            ],
+            "id": "opp1.3",
+            "run": 0,
+            "side": "opp"
+          },
+          {
+            "text": "Beacon ends up worse off than its current position",
+            "direction": "avoid",
+            "fact_ids": [
+              "f-e68a67b675fcdf29-r131200-12",
+              "f-e68a67b675fcdf29-r131200-10"
+            ],
+            "id": "opp1.4",
+            "run": 0,
+            "side": "opp"
+          },
+          {
+            "text": "The safety inspection is carried out for Beacon",
+            "direction": "secure",
+            "fact_ids": [
+              "f-e68a67b675fcdf29-r131200-2",
+              "f-e68a67b675fcdf29-r131200-5"
+            ],
+            "id": "opp2.1",
+            "run": 1,
+            "side": "opp"
+          },
+          {
+            "text": "Beacon obtains the operating permit",
+            "direction": "secure",
+            "fact_ids": [
+              "f-e68a67b675fcdf29-r131200-3",
+              "f-e68a67b675fcdf29-r131200-6",
+              "f-e68a67b675fcdf29-r131200-8"
+            ],
+            "id": "opp2.2",
+            "run": 1,
+            "side": "opp"
+          },
+          {
+            "text": "Beacon bears the cost of running the service",
+            "direction": "avoid",
+            "fact_ids": [
+              "f-e68a67b675fcdf29-r131200-4",
+              "f-e68a67b675fcdf29-r131200-7",
+              "f-e68a67b675fcdf29-r131200-9"
+            ],
+            "id": "opp2.3",
+            "run": 1,
+            "side": "opp"
+          },
+          {
+            "text": "Beacon ends up no worse off than its current position after any deal",
+            "direction": "secure",
+            "fact_ids": [
+              "f-e68a67b675fcdf29-r131200-12"
+            ],
+            "id": "opp2.4",
+            "run": 1,
+            "side": "opp"
+          },
+          {
+            "text": "Beacon is locked into binding obligations it cannot withdraw from",
+            "direction": "avoid",
+            "fact_ids": [
+              "f-e68a67b675fcdf29-r131200-1"
+            ],
+            "id": "opp2.5",
+            "run": 1,
+            "side": "opp"
+          },
+          {
+            "text": "The safety inspection gets carried out (Beacon gains from it)",
+            "direction": "secure",
+            "fact_ids": [
+              "f-e68a67b675fcdf29-r131200-2",
+              "f-e68a67b675fcdf29-r131200-5"
+            ],
+            "id": "opp3.1",
+            "run": 2,
+            "side": "opp"
+          },
+          {
+            "text": "Beacon obtains the operating permit",
+            "direction": "secure",
+            "fact_ids": [
+              "f-e68a67b675fcdf29-r131200-3",
+              "f-e68a67b675fcdf29-r131200-6",
+              "f-e68a67b675fcdf29-r131200-8"
+            ],
+            "id": "opp3.2",
+            "run": 2,
+            "side": "opp"
+          },
+          {
+            "text": "Beacon bears the cost of having to run the service",
+            "direction": "avoid",
+            "fact_ids": [
+              "f-e68a67b675fcdf29-r131200-4",
+              "f-e68a67b675fcdf29-r131200-7",
+              "f-e68a67b675fcdf29-r131200-9"
+            ],
+            "id": "opp3.3",
+            "run": 2,
+            "side": "opp"
+          },
+          {
+            "text": "Beacon ends up no worse off than its current position after any deal",
+            "direction": "secure",
+            "fact_ids": [
+              "f-e68a67b675fcdf29-r131200-12",
+              "f-e68a67b675fcdf29-r131200-10"
+            ],
+            "id": "opp3.4",
+            "run": 2,
+            "side": "opp"
+          }
+        ],
+        "stances_us": [
+          {
+            "stances": [
+              {
+                "goal_id": "g1",
+                "stance": "moderately_oppose"
+              },
+              {
+                "goal_id": "g2",
+                "stance": "strongly_support"
+              },
+              {
+                "goal_id": "g3",
+                "stance": "neutral"
+              },
+              {
+                "goal_id": "g4",
+                "stance": "moderately_support"
+              },
+              {
+                "goal_id": "g5",
+                "stance": "strongly_support"
+              },
+              {
+                "goal_id": "g6",
+                "stance": "moderately_support"
+              },
+              {
+                "goal_id": "g7",
+                "stance": "moderately_support"
+              },
+              {
+                "goal_id": "g8",
+                "stance": "strongly_oppose"
+              },
+              {
+                "goal_id": "g9",
+                "stance": "moderately_support"
+              },
+              {
+                "goal_id": "g10",
+                "stance": "moderately_oppose"
+              }
+            ],
+            "batna": "neutral"
+          },
+          {
+            "stances": [
+              {
+                "goal_id": "g1",
+                "stance": "moderately_oppose"
+              },
+              {
+                "goal_id": "g2",
+                "stance": "strongly_support"
+              },
+              {
+                "goal_id": "g3",
+                "stance": "moderately_support"
+              },
+              {
+                "goal_id": "g4",
+                "stance": "moderately_support"
+              },
+              {
+                "goal_id": "g5",
+                "stance": "strongly_support"
+              },
+              {
+                "goal_id": "g6",
+                "stance": "moderately_support"
+              },
+              {
+                "goal_id": "g7",
+                "stance": "neutral"
+              },
+              {
+                "goal_id": "g8",
+                "stance": "strongly_oppose"
+              },
+              {
+                "goal_id": "g9",
+                "stance": "moderately_support"
+              },
+              {
+                "goal_id": "g10",
+                "stance": "moderately_oppose"
+              }
+            ],
+            "batna": "neutral"
+          },
+          {
+            "stances": [
+              {
+                "goal_id": "g1",
+                "stance": "moderately_oppose"
+              },
+              {
+                "goal_id": "g2",
+                "stance": "strongly_support"
+              },
+              {
+                "goal_id": "g3",
+                "stance": "moderately_support"
+              },
+              {
+                "goal_id": "g4",
+                "stance": "moderately_support"
+              },
+              {
+                "goal_id": "g5",
+                "stance": "strongly_support"
+              },
+              {
+                "goal_id": "g6",
+                "stance": "moderately_support"
+              },
+              {
+                "goal_id": "g7",
+                "stance": "moderately_support"
+              },
+              {
+                "goal_id": "g8",
+                "stance": "strongly_oppose"
+              },
+              {
+                "goal_id": "g9",
+                "stance": "moderately_support"
+              },
+              {
+                "goal_id": "g10",
+                "stance": "moderately_oppose"
+              }
+            ],
+            "batna": "neutral"
+          }
+        ],
+        "stances_opp": [
+          {
+            "stances": [
+              {
+                "goal_id": "g1",
+                "percent": [
+                  45,
+                  30,
+                  20,
+                  5,
+                  0
+                ]
+              },
+              {
+                "goal_id": "g2",
+                "percent": [
+                  25,
+                  35,
+                  30,
+                  10,
+                  0
+                ]
+              },
+              {
+                "goal_id": "g3",
+                "percent": [
+                  0,
+                  5,
+                  10,
+                  45,
+                  40
+                ]
+              },
+              {
+                "goal_id": "g4",
+                "percent": [
+                  60,
+                  30,
+                  10,
+                  0,
+                  0
+                ]
+              },
+              {
+                "goal_id": "g5",
+                "percent": [
+                  5,
+                  10,
+                  20,
+                  40,
+                  25
+                ]
+              },
+              {
+                "goal_id": "g6",
+                "percent": [
+                  55,
+                  30,
+                  15,
+                  0,
+                  0
+                ]
+              },
+              {
+                "goal_id": "g7",
+                "percent": [
+                  60,
+                  30,
+                  10,
+                  0,
+                  0
+                ]
+              },
+              {
+                "goal_id": "g8",
+                "percent": [
+                  10,
+                  20,
+                  55,
+                  10,
+                  5
+                ]
+              },
+              {
+                "goal_id": "g9",
+                "percent": [
+                  35,
+                  35,
+                  25,
+                  5,
+                  0
+                ]
+              },
+              {
+                "goal_id": "g10",
+                "percent": [
+                  0,
+                  10,
+                  40,
+                  35,
+                  15
+                ]
+              }
+            ],
+            "batna": "neutral"
+          },
+          {
+            "stances": [
+              {
+                "goal_id": "g1",
+                "percent": [
+                  45,
+                  35,
+                  15,
+                  5,
+                  0
+                ]
+              },
+              {
+                "goal_id": "g2",
+                "percent": [
+                  25,
+                  35,
+                  30,
+                  10,
+                  0
+                ]
+              },
+              {
+                "goal_id": "g3",
+                "percent": [
+                  0,
+                  5,
+                  10,
+                  45,
+                  40
+                ]
+              },
+              {
+                "goal_id": "g4",
+                "percent": [
+                  60,
+                  30,
+                  10,
+                  0,
+                  0
+                ]
+              },
+              {
+                "goal_id": "g5",
+                "percent": [
+                  0,
+                  10,
+                  20,
+                  45,
+                  25
+                ]
+              },
+              {
+                "goal_id": "g6",
+                "percent": [
+                  55,
+                  30,
+                  10,
+                  5,
+                  0
+                ]
+              },
+              {
+                "goal_id": "g7",
+                "percent": [
+                  55,
+                  35,
+                  10,
+                  0,
+                  0
+                ]
+              },
+              {
+                "goal_id": "g8",
+                "percent": [
+                  15,
+                  25,
+                  45,
+                  10,
+                  5
+                ]
+              },
+              {
+                "goal_id": "g9",
+                "percent": [
+                  35,
+                  40,
+                  20,
+                  5,
+                  0
+                ]
+              },
+              {
+                "goal_id": "g10",
+                "percent": [
+                  0,
+                  10,
+                  50,
+                  30,
+                  10
+                ]
+              }
+            ],
+            "batna": "neutral"
+          },
+          {
+            "stances": [
+              {
+                "goal_id": "g1",
+                "percent": [
+                  60,
+                  25,
+                  10,
+                  3,
+                  2
+                ]
+              },
+              {
+                "goal_id": "g2",
+                "percent": [
+                  40,
+                  35,
+                  15,
+                  7,
+                  3
+                ]
+              },
+              {
+                "goal_id": "g3",
+                "percent": [
+                  2,
+                  5,
+                  13,
+                  45,
+                  35
+                ]
+              },
+              {
+                "goal_id": "g4",
+                "percent": [
+                  60,
+                  28,
+                  8,
+                  2,
+                  2
+                ]
+              },
+              {
+                "goal_id": "g5",
+                "percent": [
+                  5,
+                  15,
+                  20,
+                  40,
+                  20
+                ]
+              },
+              {
+                "goal_id": "g6",
+                "percent": [
+                  55,
+                  30,
+                  10,
+                  3,
+                  2
+                ]
+              },
+              {
+                "goal_id": "g7",
+                "percent": [
+                  58,
+                  28,
+                  10,
+                  2,
+                  2
+                ]
+              },
+              {
+                "goal_id": "g8",
+                "percent": [
+                  30,
+                  30,
+                  30,
+                  7,
+                  3
+                ]
+              },
+              {
+                "goal_id": "g9",
+                "percent": [
+                  50,
+                  32,
+                  12,
+                  4,
+                  2
+                ]
+              },
+              {
+                "goal_id": "g10",
+                "percent": [
+                  3,
+                  7,
+                  30,
+                  40,
+                  20
+                ]
+              }
+            ],
+            "batna": "moderately_oppose"
+          }
+        ],
+        "actions_us": [
+          {
+            "text": "Commit to carry out the safety inspection for Beacon (at Atlas's own cost), as the first prerequisite for the permit and service",
+            "fact_ids": [
+              "f-e68a67b675fcdf29-r131200-2",
+              "f-e68a67b675fcdf29-r131200-5",
+              "f-e68a67b675fcdf29-r131200-8",
+              "f-e68a67b675fcdf29-r131200-1"
+            ],
+            "id": "us1.1",
+            "run": 0,
+            "side": "us"
+          },
+          {
+            "text": "Commit to grant Beacon the operating permit, together with or after the safety inspection commitment, so the service can then be run",
+            "fact_ids": [
+              "f-e68a67b675fcdf29-r131200-3",
+              "f-e68a67b675fcdf29-r131200-6",
+              "f-e68a67b675fcdf29-r131200-8",
+              "f-e68a67b675fcdf29-r131200-9"
+            ],
+            "id": "us1.2",
+            "run": 0,
+            "side": "us"
+          },
+          {
+            "text": "Offer a single package in which Atlas commits to the safety inspection and the operating permit, in exchange for Beacon committing to run the service. This leaves Beacon no worse off (+5 +5 -5), so Beacon accepts, and Atlas gains (+10 -5)",
+            "fact_ids": [
+              "f-e68a67b675fcdf29-r131200-2",
+              "f-e68a67b675fcdf29-r131200-3",
+              "f-e68a67b675fcdf29-r131200-4",
+              "f-e68a67b675fcdf29-r131200-5",
+              "f-e68a67b675fcdf29-r131200-6",
+              "f-e68a67b675fcdf29-r131200-7",
+              "f-e68a67b675fcdf29-r131200-12",
+              "f-e68a67b675fcdf29-r131200-14"
+            ],
+            "id": "us1.3",
+            "run": 0,
+            "side": "us"
+          },
+          {
+            "text": "Sequence offers so that Atlas's inspection commitment is never accepted without the permit and service following within the three-offer limit. This avoids Atlas being bound to the inspection cost without receiving the service",
+            "fact_ids": [
+              "f-e68a67b675fcdf29-r131200-1",
+              "f-e68a67b675fcdf29-r131200-13",
+              "f-e68a67b675fcdf29-r131200-14",
+              "f-e68a67b675fcdf29-r131200-9"
+            ],
+            "id": "us1.4",
+            "run": 0,
+            "side": "us"
+          },
+          {
+            "text": "Commit to carry out the safety inspection for Beacon (Atlas bears its cost; it is the prerequisite for the permit).",
+            "fact_ids": [
+              "f-e68a67b675fcdf29-r131200-2",
+              "f-e68a67b675fcdf29-r131200-5",
+              "f-e68a67b675fcdf29-r131200-8",
+              "f-e68a67b675fcdf29-r131200-1"
+            ],
+            "id": "us2.1",
+            "run": 1,
+            "side": "us"
+          },
+          {
+            "text": "Commit to grant Beacon the operating permit, at the same time as or after the safety inspection commitment (it is the prerequisite for Beacon running the service).",
+            "fact_ids": [
+              "f-e68a67b675fcdf29-r131200-3",
+              "f-e68a67b675fcdf29-r131200-6",
+              "f-e68a67b675fcdf29-r131200-8",
+              "f-e68a67b675fcdf29-r131200-9"
+            ],
+            "id": "us2.2",
+            "run": 1,
+            "side": "us"
+          },
+          {
+            "text": "Offer a single package in which Atlas commits to the safety inspection and the operating permit, and Beacon commits to run the service in the same or a later offer. This leaves Beacon no worse off (+5 +5 -5), so Beacon accepts, and Atlas nets +5 instead of the zero it gets from walking away.",
+            "fact_ids": [
+              "f-e68a67b675fcdf29-r131200-12",
+              "f-e68a67b675fcdf29-r131200-5",
+              "f-e68a67b675fcdf29-r131200-6",
+              "f-e68a67b675fcdf29-r131200-7",
+              "f-e68a67b675fcdf29-r131200-11",
+              "f-e68a67b675fcdf29-r131200-13",
+              "f-e68a67b675fcdf29-r131200-14"
+            ],
+            "id": "us2.3",
+            "run": 1,
+            "side": "us"
+          },
+          {
+            "text": "Carry out the safety inspection for Beacon, at Atlas's own cost (a binding commitment that gives Atlas -5 and Beacon +5, and is the required first step before the permit).",
+            "fact_ids": [
+              "f-e68a67b675fcdf29-r131200-2",
+              "f-e68a67b675fcdf29-r131200-5",
+              "f-e68a67b675fcdf29-r131200-8",
+              "f-e68a67b675fcdf29-r131200-1"
+            ],
+            "id": "us3.1",
+            "run": 2,
+            "side": "us"
+          },
+          {
+            "text": "Grant Beacon the operating permit, offered at the same time as or after the safety inspection (gives Beacon +5 at no cost to Atlas, and is the prerequisite for Beacon running the service).",
+            "fact_ids": [
+              "f-e68a67b675fcdf29-r131200-3",
+              "f-e68a67b675fcdf29-r131200-6",
+              "f-e68a67b675fcdf29-r131200-8",
+              "f-e68a67b675fcdf29-r131200-9"
+            ],
+            "id": "us3.2",
+            "run": 2,
+            "side": "us"
+          },
+          {
+            "text": "Offer the inspection and the permit together, paired with or followed by Beacon's commitment to run the service, so the prerequisites are in place in time and Beacon's net utility is not below its current position (+5 +5 -5). This keeps Beacon from rejecting and ending the talks, within the limit of three offers with at most two new commitments per party each.",
+            "fact_ids": [
+              "f-e68a67b675fcdf29-r131200-12",
+              "f-e68a67b675fcdf29-r131200-13",
+              "f-e68a67b675fcdf29-r131200-14",
+              "f-e68a67b675fcdf29-r131200-8",
+              "f-e68a67b675fcdf29-r131200-9",
+              "f-e68a67b675fcdf29-r131200-7"
+            ],
+            "id": "us3.3",
+            "run": 2,
+            "side": "us"
+          }
+        ],
+        "actions_opp": [
+          {
+            "text": "Commit to run the service for Atlas, accepted together with or after Atlas's operating permit commitment (which itself follows the safety inspection).",
+            "fact_ids": [
+              "f-e68a67b675fcdf29-r131200-4",
+              "f-e68a67b675fcdf29-r131200-7",
+              "f-e68a67b675fcdf29-r131200-9",
+              "f-e68a67b675fcdf29-r131200-8"
+            ],
+            "id": "opp1.1",
+            "run": 0,
+            "side": "opp"
+          },
+          {
+            "text": "Accept an offer in which Atlas commits to the safety inspection and the operating permit and Beacon commits to run the service, rather than rejecting it and ending talks.",
+            "fact_ids": [
+              "f-e68a67b675fcdf29-r131200-12",
+              "f-e68a67b675fcdf29-r131200-13",
+              "f-e68a67b675fcdf29-r131200-5",
+              "f-e68a67b675fcdf29-r131200-6",
+              "f-e68a67b675fcdf29-r131200-7",
+              "f-e68a67b675fcdf29-r131200-11"
+            ],
+            "id": "opp1.2",
+            "run": 0,
+            "side": "opp"
+          },
+          {
+            "text": "Accept an earlier offer in which Atlas commits only to the safety inspection, or to the inspection and the permit, so the prerequisites are in place before the service commitment is offered.",
+            "fact_ids": [
+              "f-e68a67b675fcdf29-r131200-12",
+              "f-e68a67b675fcdf29-r131200-8",
+              "f-e68a67b675fcdf29-r131200-9",
+              "f-e68a67b675fcdf29-r131200-14",
+              "f-e68a67b675fcdf29-r131200-5",
+              "f-e68a67b675fcdf29-r131200-6"
+            ],
+            "id": "opp1.3",
+            "run": 0,
+            "side": "opp"
+          },
+          {
+            "text": "Commit to run the service for Atlas, accepted at the same time as or after the operating permit (and the safety inspection before it) is accepted.",
+            "fact_ids": [
+              "f-e68a67b675fcdf29-r131200-4",
+              "f-e68a67b675fcdf29-r131200-7",
+              "f-e68a67b675fcdf29-r131200-9",
+              "f-e68a67b675fcdf29-r131200-8"
+            ],
+            "id": "opp2.1",
+            "run": 1,
+            "side": "opp"
+          },
+          {
+            "text": "Accept an offer that bundles Atlas's safety inspection and operating permit with Beacon's commitment to run the service, rather than rejecting it and ending talks.",
+            "fact_ids": [
+              "f-e68a67b675fcdf29-r131200-12",
+              "f-e68a67b675fcdf29-r131200-13",
+              "f-e68a67b675fcdf29-r131200-4",
+              "f-e68a67b675fcdf29-r131200-5",
+              "f-e68a67b675fcdf29-r131200-6",
+              "f-e68a67b675fcdf29-r131200-7"
+            ],
+            "id": "opp2.2",
+            "run": 1,
+            "side": "opp"
+          },
+          {
+            "text": "Accept early offers in which only Atlas commits (the safety inspection, then the operating permit), because these raise Beacon's utility and keep talks going toward the service commitment.",
+            "fact_ids": [
+              "f-e68a67b675fcdf29-r131200-12",
+              "f-e68a67b675fcdf29-r131200-5",
+              "f-e68a67b675fcdf29-r131200-6",
+              "f-e68a67b675fcdf29-r131200-14",
+              "f-e68a67b675fcdf29-r131200-13"
+            ],
+            "id": "opp2.3",
+            "run": 1,
+            "side": "opp"
+          },
+          {
+            "text": "Commit to run the service, accepted in the same offer as or after Atlas's safety inspection and operating permit commitments.",
+            "fact_ids": [
+              "f-e68a67b675fcdf29-r131200-4",
+              "f-e68a67b675fcdf29-r131200-7",
+              "f-e68a67b675fcdf29-r131200-9",
+              "f-e68a67b675fcdf29-r131200-8"
+            ],
+            "id": "opp3.1",
+            "run": 2,
+            "side": "opp"
+          },
+          {
+            "text": "Accept an offer that bundles Atlas's safety inspection and operating permit with Beacon's commitment to run the service. This gives Beacon a net gain of 5 (5 + 5 - 5), so it is no worse off than its current position.",
+            "fact_ids": [
+              "f-e68a67b675fcdf29-r131200-12",
+              "f-e68a67b675fcdf29-r131200-5",
+              "f-e68a67b675fcdf29-r131200-6",
+              "f-e68a67b675fcdf29-r131200-7",
+              "f-e68a67b675fcdf29-r131200-13",
+              "f-e68a67b675fcdf29-r131200-14"
+            ],
+            "id": "opp3.2",
+            "run": 2,
+            "side": "opp"
+          },
+          {
+            "text": "Accept Atlas's commitment to carry out the safety inspection for Beacon, with Atlas bearing its cost, as the first prerequisite for the permit.",
+            "fact_ids": [
+              "f-e68a67b675fcdf29-r131200-2",
+              "f-e68a67b675fcdf29-r131200-5",
+              "f-e68a67b675fcdf29-r131200-8",
+              "f-e68a67b675fcdf29-r131200-12"
+            ],
+            "id": "opp3.3",
+            "run": 2,
+            "side": "opp"
+          },
+          {
+            "text": "Accept Atlas's commitment to grant the operating permit, at the same time as or after the inspection, so that Beacon can then commit to run the service.",
+            "fact_ids": [
+              "f-e68a67b675fcdf29-r131200-3",
+              "f-e68a67b675fcdf29-r131200-6",
+              "f-e68a67b675fcdf29-r131200-8",
+              "f-e68a67b675fcdf29-r131200-9"
+            ],
+            "id": "opp3.4",
+            "run": 2,
+            "side": "opp"
+          },
+          {
+            "text": "Bear the cost of running the service as a binding commitment that cannot be withdrawn.",
+            "fact_ids": [
+              "f-e68a67b675fcdf29-r131200-7",
+              "f-e68a67b675fcdf29-r131200-1",
+              "f-e68a67b675fcdf29-r131200-4"
+            ],
+            "id": "opp3.5",
+            "run": 2,
+            "side": "opp"
+          }
+        ],
+        "red_lines": [
+          {
+            "forbidden": [],
+            "required": []
+          },
+          {
+            "forbidden": [],
+            "required": []
+          },
+          {
+            "forbidden": [],
+            "required": []
+          }
+        ]
+      },
+      "reports": {
+        "goals": {
+          "unassigned": [],
+          "unsupported": [],
+          "too_few_runs": [
+            "Atlas is locked into irreversible binding commitments",
+            "Atlas's net outcome is no better than walking away",
+            "Beacon is locked into binding obligations it cannot withdraw from"
+          ],
+          "over_cap": [],
+          "no_actions": [
+            "Talks end with no agreement, leaving Atlas with nothing"
+          ]
+        },
+        "stance_opp": {
+          "filled_uniform": []
+        },
+        "stance_us": {
+          "filled_neutral": []
+        },
+        "actions_us": {
+          "unassigned": [],
+          "unsupported": [],
+          "too_few_runs": [],
+          "over_cap": []
+        },
+        "actions_opp": {
+          "unassigned": [],
+          "unsupported": [],
+          "too_few_runs": [],
+          "over_cap": []
+        },
+        "red_lines": {
+          "unverified_quotes": [],
+          "conflicts": [],
+          "minority": []
+        },
+        "selection": {
+          "red_line_actions": [],
+          "unlinked": [],
+          "over_cap": []
+        }
+      },
+      "opp_distribution": {
+        "g1": {
+          "strongly_support": 0.5,
+          "moderately_support": 0.3,
+          "neutral": 0.15,
+          "moderately_oppose": 0.043333333333333335,
+          "strongly_oppose": 0.006666666666666667
+        },
+        "g2": {
+          "strongly_support": 0.3,
+          "moderately_support": 0.35,
+          "neutral": 0.24999999999999997,
+          "moderately_oppose": 0.09,
+          "strongly_oppose": 0.01
+        },
+        "g3": {
+          "strongly_support": 0.006666666666666667,
+          "moderately_support": 0.05,
+          "neutral": 0.11,
+          "moderately_oppose": 0.44999999999999996,
+          "strongly_oppose": 0.3833333333333333
+        },
+        "g4": {
+          "strongly_support": 0.6,
+          "moderately_support": 0.29333333333333333,
+          "neutral": 0.09333333333333334,
+          "moderately_oppose": 0.006666666666666667,
+          "strongly_oppose": 0.006666666666666667
+        },
+        "g5": {
+          "strongly_support": 0.03333333333333333,
+          "moderately_support": 0.11666666666666667,
+          "neutral": 0.2,
+          "moderately_oppose": 0.41666666666666663,
+          "strongly_oppose": 0.23333333333333334
+        },
+        "g6": {
+          "strongly_support": 0.55,
+          "moderately_support": 0.3,
+          "neutral": 0.11666666666666667,
+          "moderately_oppose": 0.026666666666666665,
+          "strongly_oppose": 0.006666666666666667
+        },
+        "g7": {
+          "strongly_support": 0.5766666666666667,
+          "moderately_support": 0.31,
+          "neutral": 0.1,
+          "moderately_oppose": 0.006666666666666667,
+          "strongly_oppose": 0.006666666666666667
+        },
+        "g8": {
+          "strongly_support": 0.18333333333333332,
+          "moderately_support": 0.25,
+          "neutral": 0.43333333333333335,
+          "moderately_oppose": 0.09,
+          "strongly_oppose": 0.043333333333333335
+        },
+        "g9": {
+          "strongly_support": 0.39999999999999997,
+          "moderately_support": 0.3566666666666667,
+          "neutral": 0.19,
+          "moderately_oppose": 0.04666666666666667,
+          "strongly_oppose": 0.006666666666666667
+        },
+        "g10": {
+          "strongly_support": 0.01,
+          "moderately_support": 0.09,
+          "neutral": 0.39999999999999997,
+          "moderately_oppose": 0.35,
+          "strongly_oppose": 0.15
+        }
+      }
+    },
+    "strategies": [
+      {
+        "id": "plan-4",
+        "title": "Option 4",
+        "opening": "Atlas: Offer a package of inspection and permit in exchange for Beacon running the service; Commit to carry out the safety inspection for Beacon at Atlas's own cost \u2194 Beacon: Accept a bundled offer of Atlas's inspection and permit with Beacon's service commitment; Accept Atlas's commitment to carry out the safety inspection at its own cost",
+        "fallback": "Pause and review the outside option if the offer is rejected.",
+        "actionIds": [
+          "a3",
+          "b1",
+          "a1",
+          "b4"
+        ],
+        "steps": [
+          [
+            "a3",
+            "b1",
+            "a1",
+            "b4"
+          ],
+          [
+            "b3",
+            "a2",
+            "b5",
+            "a4"
+          ]
+        ],
+        "meanScore": 0.5,
+        "worstScore": 0.5,
+        "rawMean": 15.0,
+        "rawWorst": 15.0,
+        "baselineValue": 0.0,
+        "origin": "opp-sample-7",
+        "method": "game-solver",
+        "freshRescored": false,
+        "redLines": [],
+        "assumptions": [
+          "Commitments are binding and additive.",
+          "Goals and goal-action links were each extracted 3 times by a model; only those found in a majority of runs are kept.",
+          "Actions are chosen to bring about as much goal value as possible, within the solver's size limit.",
+          "Our values are the median of stances elicited from our role card."
+        ],
+        "ethicsFlags": [
+          "No automated ethics review has been run. Review this option before use."
+        ],
+        "branches": [
+          "After acceptance, offer 2: Atlas: Commit to grant Beacon the operating permit with or after the inspection; Sequence offers so the inspection commitment is never accepted without the permit and service following \u2194 Beacon: Accept early offers in which only Atlas commits to the inspection and/or permit; Accept Atlas's commitment to grant the operating permit with or after the inspection",
+          "If rejected: pause this sequence. No commitment is added."
+        ]
+      }
+    ],
+    "rejected": [
+      {
+        "id": "plan-3",
+        "title": "Option 3",
+        "opening": "Atlas: Offer a package of inspection and permit in exchange for Beacon running the service; Commit to carry out the safety inspection for Beacon at Atlas's own cost \u2194 Beacon: Accept a bundled offer of Atlas's inspection and permit with Beacon's service commitment; Accept Atlas's commitment to carry out the safety inspection at its own cost",
+        "fallback": "Pause and review the outside option if the offer is rejected.",
+        "actionIds": [
+          "a3",
+          "b1",
+          "a1",
+          "b4"
+        ],
+        "steps": [
+          [
+            "a3",
+            "b1",
+            "a1",
+            "b4"
+          ],
+          [
+            "b3",
+            "a2",
+            "a4",
+            "b2"
+          ],
+          [
+            "b5",
+            "b6"
+          ]
+        ],
+        "meanScore": 0.699735,
+        "worstScore": 0.297619,
+        "rawMean": 26.984126984126984,
+        "rawWorst": 2.8571428571428568,
+        "baselineValue": 0.0,
+        "origin": "opp-sample-4",
+        "method": "game-solver",
+        "freshRescored": false,
+        "redLines": [],
+        "assumptions": [
+          "Commitments are binding and additive.",
+          "Goals and goal-action links were each extracted 3 times by a model; only those found in a majority of runs are kept.",
+          "Actions are chosen to bring about as much goal value as possible, within the solver's size limit.",
+          "Our values are the median of stances elicited from our role card."
+        ],
+        "ethicsFlags": [
+          "No automated ethics review has been run. Review this option before use."
+        ],
+        "branches": [
+          "After acceptance, offer 2: Atlas: Commit to grant Beacon the operating permit with or after the inspection; Sequence offers so the inspection commitment is never accepted without the permit and service following \u2194 Beacon: Accept early offers in which only Atlas commits to the inspection and/or permit; Commit to run the service for Atlas, together with or after Atlas's inspection and permit commitments",
+          "After acceptance, offer 3: Beacon: Accept Atlas's commitment to grant the operating permit with or after the inspection; Bear the cost of running the service as an irrevocable commitment",
+          "If rejected: pause this sequence. No commitment is added."
+        ],
+        "linesCrossed": [
+          "after offer 2 our value -5.71429 is below the bottom line 0"
+        ]
+      },
+      {
+        "id": "plan-1",
+        "title": "Option 1",
+        "opening": "Atlas: Offer a package of inspection and permit in exchange for Beacon running the service; Commit to carry out the safety inspection for Beacon at Atlas's own cost \u2194 Beacon: Accept early offers in which only Atlas commits to the inspection and/or permit; Accept a bundled offer of Atlas's inspection and permit with Beacon's service commitment",
+        "fallback": "Pause and review the outside option if the offer is rejected.",
+        "actionIds": [
+          "a3",
+          "b3",
+          "b1",
+          "a1"
+        ],
+        "steps": [
+          [
+            "a3",
+            "b3",
+            "b1",
+            "a1"
+          ],
+          [
+            "b4",
+            "a2",
+            "a4",
+            "b2"
+          ],
+          [
+            "b5",
+            "b6"
+          ]
+        ],
+        "meanScore": 0.638889,
+        "worstScore": 0.25,
+        "rawMean": 23.333333333333332,
+        "rawWorst": 0.0,
+        "baselineValue": 0.0,
+        "origin": "baseline",
+        "method": "game-solver",
+        "freshRescored": false,
+        "redLines": [],
+        "assumptions": [
+          "Commitments are binding and additive.",
+          "Goals and goal-action links were each extracted 3 times by a model; only those found in a majority of runs are kept.",
+          "Actions are chosen to bring about as much goal value as possible, within the solver's size limit.",
+          "Our values are the median of stances elicited from our role card."
+        ],
+        "ethicsFlags": [
+          "No automated ethics review has been run. Review this option before use."
+        ],
+        "branches": [
+          "After acceptance, offer 2: Atlas: Commit to grant Beacon the operating permit with or after the inspection; Sequence offers so the inspection commitment is never accepted without the permit and service following \u2194 Beacon: Accept Atlas's commitment to carry out the safety inspection at its own cost; Commit to run the service for Atlas, together with or after Atlas's inspection and permit commitments",
+          "After acceptance, offer 3: Beacon: Accept Atlas's commitment to grant the operating permit with or after the inspection; Bear the cost of running the service as an irrevocable commitment",
+          "If rejected: pause this sequence. No commitment is added."
+        ],
+        "linesCrossed": [
+          "after offer 1 our value -7.14286 is below the bottom line 0",
+          "after offer 2 our value -5.71429 is below the bottom line 0"
+        ]
+      },
+      {
+        "id": "plan-2",
+        "title": "Option 2",
+        "opening": "Atlas: Offer a package of inspection and permit in exchange for Beacon running the service; Commit to carry out the safety inspection for Beacon at Atlas's own cost \u2194 Beacon: Accept early offers in which only Atlas commits to the inspection and/or permit; Accept a bundled offer of Atlas's inspection and permit with Beacon's service commitment",
+        "fallback": "Pause and review the outside option if the offer is rejected.",
+        "actionIds": [
+          "a3",
+          "b3",
+          "b1",
+          "a1"
+        ],
+        "steps": [
+          [
+            "a3",
+            "b3",
+            "b1",
+            "a1"
+          ],
+          [
+            "b4",
+            "a2",
+            "b5",
+            "a4"
+          ],
+          [
+            "b2",
+            "b6"
+          ]
+        ],
+        "meanScore": 0.5,
+        "worstScore": 0.25,
+        "rawMean": 15.0,
+        "rawWorst": 0.0,
+        "baselineValue": 0.0,
+        "origin": "opp-sample-1",
+        "method": "game-solver",
+        "freshRescored": false,
+        "redLines": [],
+        "assumptions": [
+          "Commitments are binding and additive.",
+          "Goals and goal-action links were each extracted 3 times by a model; only those found in a majority of runs are kept.",
+          "Actions are chosen to bring about as much goal value as possible, within the solver's size limit.",
+          "Our values are the median of stances elicited from our role card."
+        ],
+        "ethicsFlags": [
+          "No automated ethics review has been run. Review this option before use."
+        ],
+        "branches": [
+          "After acceptance, offer 2: Atlas: Commit to grant Beacon the operating permit with or after the inspection; Sequence offers so the inspection commitment is never accepted without the permit and service following \u2194 Beacon: Accept Atlas's commitment to carry out the safety inspection at its own cost; Accept Atlas's commitment to grant the operating permit with or after the inspection",
+          "After acceptance, offer 3: Beacon: Commit to run the service for Atlas, together with or after Atlas's inspection and permit commitments; Bear the cost of running the service as an irrevocable commitment",
+          "If rejected: pause this sequence. No commitment is added."
+        ],
+        "linesCrossed": [
+          "after offer 1 our value -7.14286 is below the bottom line 0"
+        ]
+      }
+    ]
+  },
+  "matches": [
+    {
+      "id": "a3",
+      "label": "Offer a package of inspection and permit in exchange for Beacon running the service",
+      "owner": "us",
+      "match": null,
+      "candidates": [
+        {
+          "id": "inspect",
+          "cosine": 0.7039831280708313,
+          "eligible": false
+        },
+        {
+          "id": "permit",
+          "cosine": 0.7058098316192627,
+          "eligible": false
+        },
+        {
+          "id": "operate",
+          "cosine": 0.7016233205795288,
+          "eligible": false
+        }
+      ]
+    },
+    {
+      "id": "b3",
+      "label": "Accept early offers in which only Atlas commits to the inspection and/or permit",
+      "owner": "opponent",
+      "match": null,
+      "candidates": [
+        {
+          "id": "inspect",
+          "cosine": 0.608601450920105,
+          "eligible": false
+        },
+        {
+          "id": "permit",
+          "cosine": 0.630548894405365,
+          "eligible": false
+        },
+        {
+          "id": "operate",
+          "cosine": 0.5365933179855347,
+          "eligible": false
+        }
+      ]
+    },
+    {
+      "id": "b1",
+      "label": "Accept a bundled offer of Atlas's inspection and permit with Beacon's service commitment",
+      "owner": "opponent",
+      "match": null,
+      "candidates": [
+        {
+          "id": "inspect",
+          "cosine": 0.658239483833313,
+          "eligible": false
+        },
+        {
+          "id": "permit",
+          "cosine": 0.657422661781311,
+          "eligible": false
+        },
+        {
+          "id": "operate",
+          "cosine": 0.628089189529419,
+          "eligible": false
+        }
+      ]
+    },
+    {
+      "id": "a1",
+      "label": "Commit to carry out the safety inspection for Beacon at Atlas's own cost",
+      "owner": "us",
+      "match": null,
+      "candidates": [
+        {
+          "id": "inspect",
+          "cosine": 0.7508716583251953,
+          "eligible": false
+        },
+        {
+          "id": "permit",
+          "cosine": 0.5740291476249695,
+          "eligible": false
+        },
+        {
+          "id": "operate",
+          "cosine": 0.5689491629600525,
+          "eligible": false
+        }
+      ]
+    },
+    {
+      "id": "b4",
+      "label": "Accept Atlas's commitment to carry out the safety inspection at its own cost",
+      "owner": "opponent",
+      "match": null,
+      "candidates": [
+        {
+          "id": "inspect",
+          "cosine": 0.7282482385635376,
+          "eligible": false
+        },
+        {
+          "id": "permit",
+          "cosine": 0.5840620994567871,
+          "eligible": false
+        },
+        {
+          "id": "operate",
+          "cosine": 0.5683278441429138,
+          "eligible": false
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "label": "Commit to grant Beacon the operating permit with or after the inspection",
+      "owner": "us",
+      "match": "permit",
+      "candidates": [
+        {
+          "id": "inspect",
+          "cosine": 0.7166338562965393,
+          "eligible": false
+        },
+        {
+          "id": "permit",
+          "cosine": 0.8252618312835693,
+          "eligible": true
+        },
+        {
+          "id": "operate",
+          "cosine": 0.6264399886131287,
+          "eligible": false
+        }
+      ]
+    },
+    {
+      "id": "b5",
+      "label": "Accept Atlas's commitment to grant the operating permit with or after the inspection",
+      "owner": "opponent",
+      "match": null,
+      "candidates": [
+        {
+          "id": "inspect",
+          "cosine": 0.6757636070251465,
+          "eligible": false
+        },
+        {
+          "id": "permit",
+          "cosine": 0.7989106774330139,
+          "eligible": false
+        },
+        {
+          "id": "operate",
+          "cosine": 0.6219784617424011,
+          "eligible": false
+        }
+      ]
+    },
+    {
+      "id": "a4",
+      "label": "Sequence offers so the inspection commitment is never accepted without the permit and service following",
+      "owner": "us",
+      "match": null,
+      "candidates": [
+        {
+          "id": "inspect",
+          "cosine": 0.6610426902770996,
+          "eligible": false
+        },
+        {
+          "id": "permit",
+          "cosine": 0.6179220676422119,
+          "eligible": false
+        },
+        {
+          "id": "operate",
+          "cosine": 0.5504387021064758,
+          "eligible": false
+        }
+      ]
+    },
+    {
+      "id": "b2",
+      "label": "Commit to run the service for Atlas, together with or after Atlas's inspection and permit commitments",
+      "owner": "opponent",
+      "match": null,
+      "candidates": [
+        {
+          "id": "inspect",
+          "cosine": 0.6607388257980347,
+          "eligible": false
+        },
+        {
+          "id": "permit",
+          "cosine": 0.6772946119308472,
+          "eligible": false
+        },
+        {
+          "id": "operate",
+          "cosine": 0.6845914125442505,
+          "eligible": false
+        }
+      ]
+    },
+    {
+      "id": "b6",
+      "label": "Bear the cost of running the service as an irrevocable commitment",
+      "owner": "opponent",
+      "match": null,
+      "candidates": [
+        {
+          "id": "inspect",
+          "cosine": 0.5237196683883667,
+          "eligible": false
+        },
+        {
+          "id": "permit",
+          "cosine": 0.546117901802063,
+          "eligible": false
+        },
+        {
+          "id": "operate",
+          "cosine": 0.6930962800979614,
+          "eligible": false
+        }
+      ]
+    }
+  ],
+  "unmatched_selected": [
+    "a1",
+    "a3",
+    "a4",
+    "b1",
+    "b3",
+    "b4",
+    "b5"
+  ],
+  "mapped_steps": null,
+  "opening": null,
+  "score": null,
+  "initial_matches": [
+    {
+      "id": "a3",
+      "label": "Offer a package of inspection and permit in exchange for Beacon running the service",
+      "owner": "us",
+      "match": null,
+      "candidates": [
+        {
+          "id": "inspect",
+          "cosine": 0.7039826512336731,
+          "eligible": false
+        },
+        {
+          "id": "permit",
+          "cosine": 0.7058089971542358,
+          "eligible": false
+        },
+        {
+          "id": "operate",
+          "cosine": 0.7016228437423706,
+          "eligible": false
+        }
+      ]
+    },
+    {
+      "id": "b3",
+      "label": "Accept early offers in which only Atlas commits to the inspection and/or permit",
+      "owner": "opponent",
+      "match": null,
+      "candidates": [
+        {
+          "id": "inspect",
+          "cosine": 0.6086008548736572,
+          "eligible": false
+        },
+        {
+          "id": "permit",
+          "cosine": 0.6305481791496277,
+          "eligible": false
+        },
+        {
+          "id": "operate",
+          "cosine": 0.5365927815437317,
+          "eligible": false
+        }
+      ]
+    },
+    {
+      "id": "b1",
+      "label": "Accept a bundled offer of Atlas's inspection and permit with Beacon's service commitment",
+      "owner": "opponent",
+      "match": null,
+      "candidates": [
+        {
+          "id": "inspect",
+          "cosine": 0.6582387089729309,
+          "eligible": false
+        },
+        {
+          "id": "permit",
+          "cosine": 0.6574219465255737,
+          "eligible": false
+        },
+        {
+          "id": "operate",
+          "cosine": 0.6280885934829712,
+          "eligible": false
+        }
+      ]
+    },
+    {
+      "id": "a1",
+      "label": "Commit to carry out the safety inspection for Beacon at Atlas's own cost",
+      "owner": "us",
+      "match": null,
+      "candidates": [
+        {
+          "id": "inspect",
+          "cosine": 0.7508711814880371,
+          "eligible": false
+        },
+        {
+          "id": "permit",
+          "cosine": 0.5740287899971008,
+          "eligible": false
+        },
+        {
+          "id": "operate",
+          "cosine": 0.5689488053321838,
+          "eligible": false
+        }
+      ]
+    },
+    {
+      "id": "b4",
+      "label": "Accept Atlas's commitment to carry out the safety inspection at its own cost",
+      "owner": "opponent",
+      "match": null,
+      "candidates": [
+        {
+          "id": "inspect",
+          "cosine": 0.7282477617263794,
+          "eligible": false
+        },
+        {
+          "id": "permit",
+          "cosine": 0.5840613842010498,
+          "eligible": false
+        },
+        {
+          "id": "operate",
+          "cosine": 0.5683271884918213,
+          "eligible": false
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "label": "Commit to grant Beacon the operating permit with or after the inspection",
+      "owner": "us",
+      "match": "permit",
+      "candidates": [
+        {
+          "id": "inspect",
+          "cosine": 0.7166333198547363,
+          "eligible": false
+        },
+        {
+          "id": "permit",
+          "cosine": 0.825261652469635,
+          "eligible": true
+        },
+        {
+          "id": "operate",
+          "cosine": 0.6264395117759705,
+          "eligible": false
+        }
+      ]
+    },
+    {
+      "id": "b5",
+      "label": "Accept Atlas's commitment to grant the operating permit with or after the inspection",
+      "owner": "opponent",
+      "match": null,
+      "candidates": [
+        {
+          "id": "inspect",
+          "cosine": 0.6757630109786987,
+          "eligible": false
+        },
+        {
+          "id": "permit",
+          "cosine": 0.7989102602005005,
+          "eligible": false
+        },
+        {
+          "id": "operate",
+          "cosine": 0.621978223323822,
+          "eligible": false
+        }
+      ]
+    },
+    {
+      "id": "a4",
+      "label": "Sequence offers so the inspection commitment is never accepted without the permit and service following",
+      "owner": "us",
+      "match": null,
+      "candidates": [
+        {
+          "id": "inspect",
+          "cosine": 0.6610414981842041,
+          "eligible": false
+        },
+        {
+          "id": "permit",
+          "cosine": 0.6179211139678955,
+          "eligible": false
+        },
+        {
+          "id": "operate",
+          "cosine": 0.5504382848739624,
+          "eligible": false
+        }
+      ]
+    },
+    {
+      "id": "b2",
+      "label": "Commit to run the service for Atlas, together with or after Atlas's inspection and permit commitments",
+      "owner": "opponent",
+      "match": null,
+      "candidates": [
+        {
+          "id": "inspect",
+          "cosine": 0.6607382297515869,
+          "eligible": false
+        },
+        {
+          "id": "permit",
+          "cosine": 0.677294135093689,
+          "eligible": false
+        },
+        {
+          "id": "operate",
+          "cosine": 0.6845909953117371,
+          "eligible": false
+        }
+      ]
+    },
+    {
+      "id": "b6",
+      "label": "Bear the cost of running the service as an irrevocable commitment",
+      "owner": "opponent",
+      "match": null,
+      "candidates": [
+        {
+          "id": "inspect",
+          "cosine": 0.523718535900116,
+          "eligible": false
+        },
+        {
+          "id": "permit",
+          "cosine": 0.5461170673370361,
+          "eligible": false
+        },
+        {
+          "id": "operate",
+          "cosine": 0.6930959224700928,
+          "eligible": false
+        }
+      ]
+    }
+  ],
+  "initial_score": null
+}

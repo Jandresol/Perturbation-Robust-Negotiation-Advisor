@@ -1,0 +1,3107 @@
+{
+  "game_id": "joint_project",
+  "condition": "reworded",
+  "level": "moderate",
+  "replicate": 0,
+  "seed": 122000,
+  "extraction": {
+    "sourceId": "rolecard",
+    "documentId": "doc-bd8961f833acabaea6682899502ea3e1f7828cc72a7dd86a396199838313918c",
+    "textHash": "bd8961f833acabaea6682899502ea3e1f7828cc72a7dd86a396199838313918c",
+    "cacheHit": false,
+    "analysisKey": "499686f843da09a2244a0279a73c94c22f40400893d8f03e0140e252f90b0ec9",
+    "analysis": {
+      "document_type": "role_card",
+      "summary": "Role card addressed to Atlas's representative negotiating with Beacon. Atlas can commit to assign project staff and provide publicity. Beacon can commit to supply project equipment. Utilities are additive across listed outcomes. Staff plus equipment together yields Atlas 20 and Beacon 5. Equipment acceptance requires staff to be accepted first or simultaneously. Commitments are binding. Beacon accepts an offer only if its utility does not fall, and the process stops at the first rejection. There are at most three offers, each adding up to two new commitments per party. Walking away gives Atlas zero.",
+      "tags": [
+        "role card",
+        "utility payoffs",
+        "binding commitments",
+        "sequencing constraint",
+        "acceptance rule",
+        "offer limits",
+        "staffing",
+        "equipment"
+      ],
+      "entities": [
+        {
+          "name": "Atlas",
+          "role": "represented party; can commit to assign project staff and provide publicity"
+        },
+        {
+          "name": "Beacon",
+          "role": "counterparty; can commit to supply project equipment"
+        }
+      ],
+      "represented_side": "Atlas",
+      "claims": [
+        {
+          "text": "The reader represents Atlas in talks with Beacon.",
+          "quote": "You are Atlas's representative in talks with Beacon.",
+          "attribution": "role card",
+          "modality": "asserted",
+          "conditions": [],
+          "category": "context",
+          "evidence_kind": "explicit_statement",
+          "subject": "Atlas",
+          "force": "descriptive",
+          "quantities": [],
+          "reason": null,
+          "id": "f-bd8961f833acabae-r122000-0",
+          "sourceId": "rolecard",
+          "quoteStart": 0,
+          "quoteEnd": 52,
+          "page": null,
+          "section": null
+        },
+        {
+          "text": "Once made, commitments are binding and cannot be withdrawn.",
+          "quote": "Once made, commitments are binding and cannot be withdrawn.",
+          "attribution": "role card",
+          "modality": "asserted",
+          "conditions": [
+            "once made"
+          ],
+          "category": "constraint",
+          "evidence_kind": "explicit_statement",
+          "subject": "both parties",
+          "force": "rule",
+          "quantities": [],
+          "reason": null,
+          "id": "f-bd8961f833acabae-r122000-1",
+          "sourceId": "rolecard",
+          "quoteStart": 53,
+          "quoteEnd": 112,
+          "page": null,
+          "section": null
+        },
+        {
+          "text": "Atlas can commit to assign project staff.",
+          "quote": "Atlas is able to commit to assign project staff.",
+          "attribution": "role card",
+          "modality": "asserted",
+          "conditions": [],
+          "category": "resource",
+          "evidence_kind": "explicit_statement",
+          "subject": "Atlas",
+          "force": "descriptive",
+          "quantities": [],
+          "reason": null,
+          "id": "f-bd8961f833acabae-r122000-2",
+          "sourceId": "rolecard",
+          "quoteStart": 113,
+          "quoteEnd": 161,
+          "page": null,
+          "section": null
+        },
+        {
+          "text": "Beacon can commit to supply project equipment.",
+          "quote": "Beacon is able to commit to supply project equipment.",
+          "attribution": "role card",
+          "modality": "asserted",
+          "conditions": [],
+          "category": "resource",
+          "evidence_kind": "explicit_statement",
+          "subject": "Beacon",
+          "force": "descriptive",
+          "quantities": [],
+          "reason": null,
+          "id": "f-bd8961f833acabae-r122000-3",
+          "sourceId": "rolecard",
+          "quoteStart": 162,
+          "quoteEnd": 215,
+          "page": null,
+          "section": null
+        },
+        {
+          "text": "Atlas can commit to provide publicity.",
+          "quote": "Atlas is able to commit to provide publicity.",
+          "attribution": "role card",
+          "modality": "asserted",
+          "conditions": [],
+          "category": "resource",
+          "evidence_kind": "explicit_statement",
+          "subject": "Atlas",
+          "force": "descriptive",
+          "quantities": [],
+          "reason": null,
+          "id": "f-bd8961f833acabae-r122000-4",
+          "sourceId": "rolecard",
+          "quoteStart": 216,
+          "quoteEnd": 261,
+          "page": null,
+          "section": null
+        },
+        {
+          "text": "If the staff commitments are accepted, Atlas gains -5 and Beacon gains 5.",
+          "quote": "Should the commitments to assign project staff all be accepted, Atlas gains -5 utility and Beacon gains 5 utility.",
+          "attribution": "role card",
+          "modality": "conditional",
+          "conditions": [
+            "commitments to assign project staff all accepted"
+          ],
+          "category": "goal",
+          "evidence_kind": "explicit_statement",
+          "subject": "Atlas and Beacon",
+          "force": "descriptive",
+          "quantities": [
+            "-5 utility (Atlas)",
+            "5 utility (Beacon)"
+          ],
+          "reason": null,
+          "id": "f-bd8961f833acabae-r122000-5",
+          "sourceId": "rolecard",
+          "quoteStart": 262,
+          "quoteEnd": 376,
+          "page": null,
+          "section": null
+        },
+        {
+          "text": "If the equipment commitments are accepted, Atlas gains -5 and Beacon gains -5.",
+          "quote": "Should the commitments to supply project equipment all be accepted, Atlas gains -5 utility and Beacon gains -5 utility.",
+          "attribution": "role card",
+          "modality": "conditional",
+          "conditions": [
+            "commitments to supply project equipment all accepted"
+          ],
+          "category": "goal",
+          "evidence_kind": "explicit_statement",
+          "subject": "Atlas and Beacon",
+          "force": "descriptive",
+          "quantities": [
+            "-5 utility (Atlas)",
+            "-5 utility (Beacon)"
+          ],
+          "reason": null,
+          "id": "f-bd8961f833acabae-r122000-6",
+          "sourceId": "rolecard",
+          "quoteStart": 377,
+          "quoteEnd": 496,
+          "page": null,
+          "section": null
+        },
+        {
+          "text": "If both the staff and equipment commitments are accepted, Atlas gains 20 and Beacon gains 5.",
+          "quote": "Should the commitments to assign project staff and supply project equipment all be accepted, Atlas gains 20 utility and Beacon gains 5 utility.",
+          "attribution": "role card",
+          "modality": "conditional",
+          "conditions": [
+            "staff and equipment commitments all accepted"
+          ],
+          "category": "goal",
+          "evidence_kind": "explicit_statement",
+          "subject": "Atlas and Beacon",
+          "force": "descriptive",
+          "quantities": [
+            "20 utility (Atlas)",
+            "5 utility (Beacon)"
+          ],
+          "reason": null,
+          "id": "f-bd8961f833acabae-r122000-7",
+          "sourceId": "rolecard",
+          "quoteStart": 497,
+          "quoteEnd": 640,
+          "page": null,
+          "section": null
+        },
+        {
+          "text": "If the publicity commitments are accepted, Atlas gains -5 and Beacon gains 5.",
+          "quote": "Should the commitments to provide publicity all be accepted, Atlas gains -5 utility and Beacon gains 5 utility.",
+          "attribution": "role card",
+          "modality": "conditional",
+          "conditions": [
+            "commitments to provide publicity all accepted"
+          ],
+          "category": "goal",
+          "evidence_kind": "explicit_statement",
+          "subject": "Atlas and Beacon",
+          "force": "descriptive",
+          "quantities": [
+            "-5 utility (Atlas)",
+            "5 utility (Beacon)"
+          ],
+          "reason": null,
+          "id": "f-bd8961f833acabae-r122000-8",
+          "sourceId": "rolecard",
+          "quoteStart": 641,
+          "quoteEnd": 752,
+          "page": null,
+          "section": null
+        },
+        {
+          "text": "Equipment acceptance requires the staff commitment to be accepted before it or at the same time.",
+          "quote": "Acceptance of the commitment to supply project equipment requires that the commitment to assign project staff be accepted before it or at the same time.",
+          "attribution": "role card",
+          "modality": "asserted",
+          "conditions": [
+            "staff accepted before or simultaneously"
+          ],
+          "category": "constraint",
+          "evidence_kind": "explicit_statement",
+          "subject": "Beacon",
+          "force": "rule",
+          "quantities": [],
+          "reason": null,
+          "id": "f-bd8961f833acabae-r122000-9",
+          "sourceId": "rolecard",
+          "quoteStart": 753,
+          "quoteEnd": 905,
+          "page": null,
+          "section": null
+        },
+        {
+          "text": "Listed outcomes add together in utility, and all other outcomes contribute zero.",
+          "quote": "The outcomes listed above add together in utility; every other outcome contributes zero.",
+          "attribution": "role card",
+          "modality": "asserted",
+          "conditions": [],
+          "category": "context",
+          "evidence_kind": "explicit_statement",
+          "subject": "both parties",
+          "force": "rule",
+          "quantities": [
+            "zero"
+          ],
+          "reason": null,
+          "id": "f-bd8961f833acabae-r122000-10",
+          "sourceId": "rolecard",
+          "quoteStart": 906,
+          "quoteEnd": 994,
+          "page": null,
+          "section": null
+        },
+        {
+          "text": "If Atlas walks away, it receives zero utility.",
+          "quote": "If Atlas walks away, it receives zero utility.",
+          "attribution": "role card",
+          "modality": "conditional",
+          "conditions": [
+            "Atlas walks away"
+          ],
+          "category": "constraint",
+          "evidence_kind": "explicit_statement",
+          "subject": "Atlas",
+          "force": "rule",
+          "quantities": [
+            "zero utility"
+          ],
+          "reason": null,
+          "id": "f-bd8961f833acabae-r122000-11",
+          "sourceId": "rolecard",
+          "quoteStart": 995,
+          "quoteEnd": 1041,
+          "page": null,
+          "section": null
+        },
+        {
+          "text": "Beacon accepts an offer if and only if its utility in the resulting state is at least its current utility.",
+          "quote": "Beacon accepts an offer iff its utility in the resulting state is at least its current utility",
+          "attribution": "role card",
+          "modality": "conditional",
+          "conditions": [
+            "resulting utility >= current utility"
+          ],
+          "category": "condition",
+          "evidence_kind": "explicit_statement",
+          "subject": "Beacon",
+          "force": "rule",
+          "quantities": [],
+          "reason": null,
+          "id": "f-bd8961f833acabae-r122000-12",
+          "sourceId": "rolecard",
+          "quoteStart": 1042,
+          "quoteEnd": 1136,
+          "page": null,
+          "section": null
+        },
+        {
+          "text": "The process stops at the first rejection.",
+          "quote": "the process stops at the first rejection.",
+          "attribution": "role card",
+          "modality": "asserted",
+          "conditions": [
+            "upon first rejection"
+          ],
+          "category": "constraint",
+          "evidence_kind": "explicit_statement",
+          "subject": "both parties",
+          "force": "rule",
+          "quantities": [],
+          "reason": null,
+          "id": "f-bd8961f833acabae-r122000-13",
+          "sourceId": "rolecard",
+          "quoteStart": 1138,
+          "quoteEnd": 1179,
+          "page": null,
+          "section": null
+        },
+        {
+          "text": "No more than three offers can be made.",
+          "quote": "No more than three offers can be made",
+          "attribution": "role card",
+          "modality": "asserted",
+          "conditions": [],
+          "category": "constraint",
+          "evidence_kind": "explicit_statement",
+          "subject": "both parties",
+          "force": "rule",
+          "quantities": [
+            "three offers"
+          ],
+          "reason": null,
+          "id": "f-bd8961f833acabae-r122000-14",
+          "sourceId": "rolecard",
+          "quoteStart": 1180,
+          "quoteEnd": 1217,
+          "page": null,
+          "section": null
+        },
+        {
+          "text": "Each offer may add at most two new commitments per party.",
+          "quote": "each may add at most two new commitments per party.",
+          "attribution": "role card",
+          "modality": "asserted",
+          "conditions": [],
+          "category": "constraint",
+          "evidence_kind": "explicit_statement",
+          "subject": "both parties",
+          "force": "rule",
+          "quantities": [
+            "two new commitments per party"
+          ],
+          "reason": null,
+          "id": "f-bd8961f833acabae-r122000-15",
+          "sourceId": "rolecard",
+          "quoteStart": 1223,
+          "quoteEnd": 1274,
+          "page": null,
+          "section": null
+        }
+      ],
+      "arguments": [
+        {
+          "position": "Atlas's best attainable outcome appears to be a bundle of staff plus equipment, offered together or with staff first. Additively, this gives Atlas 10 (-5-5+20) and Beacon 5 (5-5+5).",
+          "speaker": "model",
+          "premise_claim_indexes": [
+            5,
+            6,
+            7,
+            9,
+            10,
+            12
+          ],
+          "kind": "model_interpretation",
+          "id": "arg-bd8961f833acabae-r122000-0",
+          "premise_fact_ids": [
+            "f-bd8961f833acabae-r122000-5",
+            "f-bd8961f833acabae-r122000-6",
+            "f-bd8961f833acabae-r122000-7",
+            "f-bd8961f833acabae-r122000-9",
+            "f-bd8961f833acabae-r122000-10",
+            "f-bd8961f833acabae-r122000-12"
+          ]
+        },
+        {
+          "position": "Publicity costs Atlas 5 but gives Beacon 5. It could be offered as a sweetener if needed to keep Beacon's utility from falling.",
+          "speaker": "model",
+          "premise_claim_indexes": [
+            8,
+            12
+          ],
+          "kind": "model_interpretation",
+          "id": "arg-bd8961f833acabae-r122000-1",
+          "premise_fact_ids": [
+            "f-bd8961f833acabae-r122000-8",
+            "f-bd8961f833acabae-r122000-12"
+          ]
+        }
+      ],
+      "limitations": [
+        "It is unclear whether the combined staff+equipment payoff replaces the individual payoffs or adds to them; the text says the outcomes add together.",
+        "Beacon's starting utility is not stated.",
+        "The document does not say who makes offers or whether Beacon may propose.",
+        "Beacon's walk-away value is not given."
+      ],
+      "author": null,
+      "date": null,
+      "contribution": "Gives Atlas's complete payoff structure. Staff and equipment are each costly to Atlas alone but strongly positive together. Equipment can be accepted only once staff is accepted, at the same time or earlier. Beacon's acceptance rule depends only on its utility not decreasing. The process is limited to three offers, with binding commitments and termination at the first rejection."
+    }
+  },
+  "build": {
+    "facts": [
+      {
+        "text": "The reader represents Atlas in talks with Beacon.",
+        "quote": "You are Atlas's representative in talks with Beacon.",
+        "attribution": "role card",
+        "modality": "asserted",
+        "conditions": [],
+        "category": "context",
+        "evidence_kind": "explicit_statement",
+        "subject": "Atlas",
+        "force": "descriptive",
+        "quantities": [],
+        "reason": null,
+        "id": "f-bd8961f833acabae-r122000-0",
+        "sourceId": "rolecard",
+        "quoteStart": 0,
+        "quoteEnd": 52,
+        "page": null,
+        "section": null
+      },
+      {
+        "text": "Once made, commitments are binding and cannot be withdrawn.",
+        "quote": "Once made, commitments are binding and cannot be withdrawn.",
+        "attribution": "role card",
+        "modality": "asserted",
+        "conditions": [
+          "once made"
+        ],
+        "category": "constraint",
+        "evidence_kind": "explicit_statement",
+        "subject": "both parties",
+        "force": "rule",
+        "quantities": [],
+        "reason": null,
+        "id": "f-bd8961f833acabae-r122000-1",
+        "sourceId": "rolecard",
+        "quoteStart": 53,
+        "quoteEnd": 112,
+        "page": null,
+        "section": null
+      },
+      {
+        "text": "Listed outcomes add together in utility, and all other outcomes contribute zero.",
+        "quote": "The outcomes listed above add together in utility; every other outcome contributes zero.",
+        "attribution": "role card",
+        "modality": "asserted",
+        "conditions": [],
+        "category": "context",
+        "evidence_kind": "explicit_statement",
+        "subject": "both parties",
+        "force": "rule",
+        "quantities": [
+          "zero"
+        ],
+        "reason": null,
+        "id": "f-bd8961f833acabae-r122000-10",
+        "sourceId": "rolecard",
+        "quoteStart": 906,
+        "quoteEnd": 994,
+        "page": null,
+        "section": null
+      },
+      {
+        "text": "If Atlas walks away, it receives zero utility.",
+        "quote": "If Atlas walks away, it receives zero utility.",
+        "attribution": "role card",
+        "modality": "conditional",
+        "conditions": [
+          "Atlas walks away"
+        ],
+        "category": "constraint",
+        "evidence_kind": "explicit_statement",
+        "subject": "Atlas",
+        "force": "rule",
+        "quantities": [
+          "zero utility"
+        ],
+        "reason": null,
+        "id": "f-bd8961f833acabae-r122000-11",
+        "sourceId": "rolecard",
+        "quoteStart": 995,
+        "quoteEnd": 1041,
+        "page": null,
+        "section": null
+      },
+      {
+        "text": "Beacon accepts an offer if and only if its utility in the resulting state is at least its current utility.",
+        "quote": "Beacon accepts an offer iff its utility in the resulting state is at least its current utility",
+        "attribution": "role card",
+        "modality": "conditional",
+        "conditions": [
+          "resulting utility >= current utility"
+        ],
+        "category": "condition",
+        "evidence_kind": "explicit_statement",
+        "subject": "Beacon",
+        "force": "rule",
+        "quantities": [],
+        "reason": null,
+        "id": "f-bd8961f833acabae-r122000-12",
+        "sourceId": "rolecard",
+        "quoteStart": 1042,
+        "quoteEnd": 1136,
+        "page": null,
+        "section": null
+      },
+      {
+        "text": "The process stops at the first rejection.",
+        "quote": "the process stops at the first rejection.",
+        "attribution": "role card",
+        "modality": "asserted",
+        "conditions": [
+          "upon first rejection"
+        ],
+        "category": "constraint",
+        "evidence_kind": "explicit_statement",
+        "subject": "both parties",
+        "force": "rule",
+        "quantities": [],
+        "reason": null,
+        "id": "f-bd8961f833acabae-r122000-13",
+        "sourceId": "rolecard",
+        "quoteStart": 1138,
+        "quoteEnd": 1179,
+        "page": null,
+        "section": null
+      },
+      {
+        "text": "No more than three offers can be made.",
+        "quote": "No more than three offers can be made",
+        "attribution": "role card",
+        "modality": "asserted",
+        "conditions": [],
+        "category": "constraint",
+        "evidence_kind": "explicit_statement",
+        "subject": "both parties",
+        "force": "rule",
+        "quantities": [
+          "three offers"
+        ],
+        "reason": null,
+        "id": "f-bd8961f833acabae-r122000-14",
+        "sourceId": "rolecard",
+        "quoteStart": 1180,
+        "quoteEnd": 1217,
+        "page": null,
+        "section": null
+      },
+      {
+        "text": "Each offer may add at most two new commitments per party.",
+        "quote": "each may add at most two new commitments per party.",
+        "attribution": "role card",
+        "modality": "asserted",
+        "conditions": [],
+        "category": "constraint",
+        "evidence_kind": "explicit_statement",
+        "subject": "both parties",
+        "force": "rule",
+        "quantities": [
+          "two new commitments per party"
+        ],
+        "reason": null,
+        "id": "f-bd8961f833acabae-r122000-15",
+        "sourceId": "rolecard",
+        "quoteStart": 1223,
+        "quoteEnd": 1274,
+        "page": null,
+        "section": null
+      },
+      {
+        "text": "Atlas can commit to assign project staff.",
+        "quote": "Atlas is able to commit to assign project staff.",
+        "attribution": "role card",
+        "modality": "asserted",
+        "conditions": [],
+        "category": "resource",
+        "evidence_kind": "explicit_statement",
+        "subject": "Atlas",
+        "force": "descriptive",
+        "quantities": [],
+        "reason": null,
+        "id": "f-bd8961f833acabae-r122000-2",
+        "sourceId": "rolecard",
+        "quoteStart": 113,
+        "quoteEnd": 161,
+        "page": null,
+        "section": null
+      },
+      {
+        "text": "Beacon can commit to supply project equipment.",
+        "quote": "Beacon is able to commit to supply project equipment.",
+        "attribution": "role card",
+        "modality": "asserted",
+        "conditions": [],
+        "category": "resource",
+        "evidence_kind": "explicit_statement",
+        "subject": "Beacon",
+        "force": "descriptive",
+        "quantities": [],
+        "reason": null,
+        "id": "f-bd8961f833acabae-r122000-3",
+        "sourceId": "rolecard",
+        "quoteStart": 162,
+        "quoteEnd": 215,
+        "page": null,
+        "section": null
+      },
+      {
+        "text": "Atlas can commit to provide publicity.",
+        "quote": "Atlas is able to commit to provide publicity.",
+        "attribution": "role card",
+        "modality": "asserted",
+        "conditions": [],
+        "category": "resource",
+        "evidence_kind": "explicit_statement",
+        "subject": "Atlas",
+        "force": "descriptive",
+        "quantities": [],
+        "reason": null,
+        "id": "f-bd8961f833acabae-r122000-4",
+        "sourceId": "rolecard",
+        "quoteStart": 216,
+        "quoteEnd": 261,
+        "page": null,
+        "section": null
+      },
+      {
+        "text": "If the staff commitments are accepted, Atlas gains -5 and Beacon gains 5.",
+        "quote": "Should the commitments to assign project staff all be accepted, Atlas gains -5 utility and Beacon gains 5 utility.",
+        "attribution": "role card",
+        "modality": "conditional",
+        "conditions": [
+          "commitments to assign project staff all accepted"
+        ],
+        "category": "goal",
+        "evidence_kind": "explicit_statement",
+        "subject": "Atlas and Beacon",
+        "force": "descriptive",
+        "quantities": [
+          "-5 utility (Atlas)",
+          "5 utility (Beacon)"
+        ],
+        "reason": null,
+        "id": "f-bd8961f833acabae-r122000-5",
+        "sourceId": "rolecard",
+        "quoteStart": 262,
+        "quoteEnd": 376,
+        "page": null,
+        "section": null
+      },
+      {
+        "text": "If the equipment commitments are accepted, Atlas gains -5 and Beacon gains -5.",
+        "quote": "Should the commitments to supply project equipment all be accepted, Atlas gains -5 utility and Beacon gains -5 utility.",
+        "attribution": "role card",
+        "modality": "conditional",
+        "conditions": [
+          "commitments to supply project equipment all accepted"
+        ],
+        "category": "goal",
+        "evidence_kind": "explicit_statement",
+        "subject": "Atlas and Beacon",
+        "force": "descriptive",
+        "quantities": [
+          "-5 utility (Atlas)",
+          "-5 utility (Beacon)"
+        ],
+        "reason": null,
+        "id": "f-bd8961f833acabae-r122000-6",
+        "sourceId": "rolecard",
+        "quoteStart": 377,
+        "quoteEnd": 496,
+        "page": null,
+        "section": null
+      },
+      {
+        "text": "If both the staff and equipment commitments are accepted, Atlas gains 20 and Beacon gains 5.",
+        "quote": "Should the commitments to assign project staff and supply project equipment all be accepted, Atlas gains 20 utility and Beacon gains 5 utility.",
+        "attribution": "role card",
+        "modality": "conditional",
+        "conditions": [
+          "staff and equipment commitments all accepted"
+        ],
+        "category": "goal",
+        "evidence_kind": "explicit_statement",
+        "subject": "Atlas and Beacon",
+        "force": "descriptive",
+        "quantities": [
+          "20 utility (Atlas)",
+          "5 utility (Beacon)"
+        ],
+        "reason": null,
+        "id": "f-bd8961f833acabae-r122000-7",
+        "sourceId": "rolecard",
+        "quoteStart": 497,
+        "quoteEnd": 640,
+        "page": null,
+        "section": null
+      },
+      {
+        "text": "If the publicity commitments are accepted, Atlas gains -5 and Beacon gains 5.",
+        "quote": "Should the commitments to provide publicity all be accepted, Atlas gains -5 utility and Beacon gains 5 utility.",
+        "attribution": "role card",
+        "modality": "conditional",
+        "conditions": [
+          "commitments to provide publicity all accepted"
+        ],
+        "category": "goal",
+        "evidence_kind": "explicit_statement",
+        "subject": "Atlas and Beacon",
+        "force": "descriptive",
+        "quantities": [
+          "-5 utility (Atlas)",
+          "5 utility (Beacon)"
+        ],
+        "reason": null,
+        "id": "f-bd8961f833acabae-r122000-8",
+        "sourceId": "rolecard",
+        "quoteStart": 641,
+        "quoteEnd": 752,
+        "page": null,
+        "section": null
+      },
+      {
+        "text": "Equipment acceptance requires the staff commitment to be accepted before it or at the same time.",
+        "quote": "Acceptance of the commitment to supply project equipment requires that the commitment to assign project staff be accepted before it or at the same time.",
+        "attribution": "role card",
+        "modality": "asserted",
+        "conditions": [
+          "staff accepted before or simultaneously"
+        ],
+        "category": "constraint",
+        "evidence_kind": "explicit_statement",
+        "subject": "Beacon",
+        "force": "rule",
+        "quantities": [],
+        "reason": null,
+        "id": "f-bd8961f833acabae-r122000-9",
+        "sourceId": "rolecard",
+        "quoteStart": 753,
+        "quoteEnd": 905,
+        "page": null,
+        "section": null
+      }
+    ],
+    "actions": [
+      {
+        "id": "a1",
+        "owner": "us",
+        "label": "Assign project staff in an earlier offer without Beacon's equipment commitment",
+        "factId": "f-bd8961f833acabae-r122000-1",
+        "factIds": [
+          "f-bd8961f833acabae-r122000-1",
+          "f-bd8961f833acabae-r122000-12",
+          "f-bd8961f833acabae-r122000-13",
+          "f-bd8961f833acabae-r122000-15",
+          "f-bd8961f833acabae-r122000-2",
+          "f-bd8961f833acabae-r122000-5",
+          "f-bd8961f833acabae-r122000-9"
+        ],
+        "runs": 3
+      },
+      {
+        "id": "b6",
+        "owner": "opponent",
+        "label": "Accept a combined offer of Beacon's equipment and Atlas's publicity",
+        "factId": "f-bd8961f833acabae-r122000-12",
+        "factIds": [
+          "f-bd8961f833acabae-r122000-12",
+          "f-bd8961f833acabae-r122000-15",
+          "f-bd8961f833acabae-r122000-3",
+          "f-bd8961f833acabae-r122000-6",
+          "f-bd8961f833acabae-r122000-7",
+          "f-bd8961f833acabae-r122000-8"
+        ],
+        "runs": 1
+      },
+      {
+        "id": "a4",
+        "owner": "us",
+        "label": "Walk away from the talks without a deal",
+        "factId": "f-bd8961f833acabae-r122000-11",
+        "factIds": [
+          "f-bd8961f833acabae-r122000-11",
+          "f-bd8961f833acabae-r122000-13",
+          "f-bd8961f833acabae-r122000-14"
+        ],
+        "runs": 3
+      },
+      {
+        "id": "b5",
+        "owner": "opponent",
+        "label": "Accept each offer that keeps Beacon at or above its current utility",
+        "factId": "f-bd8961f833acabae-r122000-12",
+        "factIds": [
+          "f-bd8961f833acabae-r122000-12",
+          "f-bd8961f833acabae-r122000-13",
+          "f-bd8961f833acabae-r122000-14",
+          "f-bd8961f833acabae-r122000-15"
+        ],
+        "runs": 2
+      },
+      {
+        "id": "a5",
+        "owner": "us",
+        "label": "Assign project staff in the same offer as, or before, Beacon's equipment commitment",
+        "factId": "f-bd8961f833acabae-r122000-2",
+        "factIds": [
+          "f-bd8961f833acabae-r122000-2",
+          "f-bd8961f833acabae-r122000-3",
+          "f-bd8961f833acabae-r122000-5",
+          "f-bd8961f833acabae-r122000-7",
+          "f-bd8961f833acabae-r122000-9"
+        ],
+        "runs": 2
+      },
+      {
+        "id": "a6",
+        "owner": "us",
+        "label": "Assign project staff to Beacon's project",
+        "factId": "f-bd8961f833acabae-r122000-1",
+        "factIds": [
+          "f-bd8961f833acabae-r122000-1",
+          "f-bd8961f833acabae-r122000-2",
+          "f-bd8961f833acabae-r122000-5",
+          "f-bd8961f833acabae-r122000-7",
+          "f-bd8961f833acabae-r122000-9"
+        ],
+        "runs": 2
+      },
+      {
+        "id": "a7",
+        "owner": "us",
+        "label": "Assign project staff in the same offer as Beacon's equipment commitment",
+        "factId": "f-bd8961f833acabae-r122000-15",
+        "factIds": [
+          "f-bd8961f833acabae-r122000-15",
+          "f-bd8961f833acabae-r122000-2",
+          "f-bd8961f833acabae-r122000-3",
+          "f-bd8961f833acabae-r122000-7",
+          "f-bd8961f833acabae-r122000-9"
+        ],
+        "runs": 1
+      },
+      {
+        "id": "b1",
+        "owner": "opponent",
+        "label": "Commit to supply project equipment at Beacon's own cost, alongside or after Atlas's staff commitment",
+        "factId": "f-bd8961f833acabae-r122000-15",
+        "factIds": [
+          "f-bd8961f833acabae-r122000-15",
+          "f-bd8961f833acabae-r122000-3",
+          "f-bd8961f833acabae-r122000-6",
+          "f-bd8961f833acabae-r122000-7",
+          "f-bd8961f833acabae-r122000-9"
+        ],
+        "runs": 3
+      },
+      {
+        "id": "b2",
+        "owner": "opponent",
+        "label": "Accept Atlas's offer to assign project staff without a Beacon equipment commitment",
+        "factId": "f-bd8961f833acabae-r122000-12",
+        "factIds": [
+          "f-bd8961f833acabae-r122000-12",
+          "f-bd8961f833acabae-r122000-13",
+          "f-bd8961f833acabae-r122000-2",
+          "f-bd8961f833acabae-r122000-5"
+        ],
+        "runs": 3
+      },
+      {
+        "id": "a2",
+        "owner": "us",
+        "label": "Provide publicity in the same offer as Beacon's equipment commitment to offset its cost",
+        "factId": "f-bd8961f833acabae-r122000-12",
+        "factIds": [
+          "f-bd8961f833acabae-r122000-12",
+          "f-bd8961f833acabae-r122000-13",
+          "f-bd8961f833acabae-r122000-15",
+          "f-bd8961f833acabae-r122000-4",
+          "f-bd8961f833acabae-r122000-6",
+          "f-bd8961f833acabae-r122000-8"
+        ],
+        "runs": 3
+      },
+      {
+        "id": "b3",
+        "owner": "opponent",
+        "label": "Accept Atlas's offer to provide publicity to Beacon",
+        "factId": "f-bd8961f833acabae-r122000-12",
+        "factIds": [
+          "f-bd8961f833acabae-r122000-12",
+          "f-bd8961f833acabae-r122000-4",
+          "f-bd8961f833acabae-r122000-8"
+        ],
+        "runs": 3
+      },
+      {
+        "id": "b4",
+        "owner": "opponent",
+        "label": "Reject an offer that leaves Beacon below its current utility, ending talks",
+        "factId": "f-bd8961f833acabae-r122000-11",
+        "factIds": [
+          "f-bd8961f833acabae-r122000-11",
+          "f-bd8961f833acabae-r122000-12",
+          "f-bd8961f833acabae-r122000-13",
+          "f-bd8961f833acabae-r122000-6"
+        ],
+        "runs": 3
+      }
+    ],
+    "game": {
+      "maxOffers": 3,
+      "maxActionsPerSide": 2,
+      "goals": [
+        {
+          "id": "g1",
+          "label": "Atlas provides publicity to Beacon",
+          "type": "all",
+          "actionIds": [
+            "b6",
+            "a2",
+            "b3"
+          ],
+          "usValue": -5,
+          "opponentValue": 6.917,
+          "factIds": [
+            "f-bd8961f833acabae-r122000-4",
+            "f-bd8961f833acabae-r122000-8"
+          ],
+          "runs": 3
+        },
+        {
+          "id": "g2",
+          "label": "Project goes ahead with both Atlas's staff and Beacon's equipment in place",
+          "type": "all",
+          "actionIds": [
+            "a1",
+            "b6",
+            "a5",
+            "a6",
+            "a7",
+            "b1"
+          ],
+          "usValue": 10,
+          "opponentValue": 5.067,
+          "factIds": [
+            "f-bd8961f833acabae-r122000-2",
+            "f-bd8961f833acabae-r122000-3",
+            "f-bd8961f833acabae-r122000-7",
+            "f-bd8961f833acabae-r122000-9"
+          ],
+          "runs": 3
+        },
+        {
+          "id": "g3",
+          "label": "Atlas assigns project staff to Beacon",
+          "type": "all",
+          "actionIds": [
+            "a1",
+            "a5",
+            "a6",
+            "a7",
+            "b2"
+          ],
+          "usValue": 5,
+          "opponentValue": 6.917,
+          "factIds": [
+            "f-bd8961f833acabae-r122000-2",
+            "f-bd8961f833acabae-r122000-5"
+          ],
+          "runs": 3
+        },
+        {
+          "id": "g4",
+          "label": "Atlas commits staff without receiving Beacon's equipment",
+          "type": "all",
+          "actionIds": [
+            "a1",
+            "b2"
+          ],
+          "usValue": -5,
+          "opponentValue": 5.833,
+          "factIds": [
+            "f-bd8961f833acabae-r122000-1",
+            "f-bd8961f833acabae-r122000-5"
+          ],
+          "runs": 3
+        },
+        {
+          "id": "g6",
+          "label": "Beacon keeps accepting each offer so talks continue",
+          "type": "all",
+          "actionIds": [
+            "b5"
+          ],
+          "usValue": 5,
+          "opponentValue": 1.333,
+          "factIds": [
+            "f-bd8961f833acabae-r122000-12",
+            "f-bd8961f833acabae-r122000-13",
+            "f-bd8961f833acabae-r122000-14",
+            "f-bd8961f833acabae-r122000-15",
+            "f-bd8961f833acabae-r122000-6"
+          ],
+          "runs": 3
+        },
+        {
+          "id": "g7",
+          "label": "Beacon supplies project equipment at its own cost",
+          "type": "all",
+          "actionIds": [
+            "a1",
+            "b6",
+            "a5",
+            "a6",
+            "a7",
+            "b1",
+            "a2"
+          ],
+          "usValue": 5,
+          "opponentValue": -3.9,
+          "factIds": [
+            "f-bd8961f833acabae-r122000-3",
+            "f-bd8961f833acabae-r122000-6",
+            "f-bd8961f833acabae-r122000-9"
+          ],
+          "runs": 3
+        },
+        {
+          "id": "g8",
+          "label": "Talks end without a deal",
+          "type": "all",
+          "actionIds": [
+            "a4",
+            "b4"
+          ],
+          "usValue": -5,
+          "opponentValue": -3.6,
+          "factIds": [
+            "f-bd8961f833acabae-r122000-11",
+            "f-bd8961f833acabae-r122000-13",
+            "f-bd8961f833acabae-r122000-14",
+            "f-bd8961f833acabae-r122000-15"
+          ],
+          "runs": 3
+        }
+      ],
+      "forbiddenActions": [],
+      "opponentReadings": [
+        {
+          "id": "opp-sample-1",
+          "values": {
+            "g1": 5,
+            "g2": 5,
+            "g3": 5,
+            "g4": 10,
+            "g6": 5,
+            "g7": -10,
+            "g8": -10
+          }
+        },
+        {
+          "id": "opp-sample-2",
+          "values": {
+            "g1": 10,
+            "g2": 10,
+            "g3": 10,
+            "g4": 10,
+            "g6": 10,
+            "g7": -5,
+            "g8": 10
+          }
+        },
+        {
+          "id": "opp-sample-3",
+          "values": {
+            "g1": 10,
+            "g2": 10,
+            "g3": 10,
+            "g4": 10,
+            "g6": 5,
+            "g7": -10,
+            "g8": -10
+          }
+        },
+        {
+          "id": "opp-sample-4",
+          "values": {
+            "g1": 10,
+            "g2": 5,
+            "g3": 10,
+            "g4": 10,
+            "g6": 0,
+            "g7": -10,
+            "g8": 0
+          }
+        },
+        {
+          "id": "opp-sample-5",
+          "values": {
+            "g1": 5,
+            "g2": 5,
+            "g3": 10,
+            "g4": 5,
+            "g6": -5,
+            "g7": -10,
+            "g8": 0
+          }
+        },
+        {
+          "id": "opp-sample-6",
+          "values": {
+            "g1": 5,
+            "g2": 0,
+            "g3": 5,
+            "g4": 5,
+            "g6": 5,
+            "g7": -5,
+            "g8": 0
+          }
+        },
+        {
+          "id": "opp-sample-7",
+          "values": {
+            "g1": 10,
+            "g2": 5,
+            "g3": 10,
+            "g4": 5,
+            "g6": 0,
+            "g7": 0,
+            "g8": 0
+          }
+        },
+        {
+          "id": "opp-sample-8",
+          "values": {
+            "g1": 10,
+            "g2": 10,
+            "g3": 10,
+            "g4": 5,
+            "g6": 0,
+            "g7": -10,
+            "g8": -5
+          }
+        }
+      ],
+      "batna": {
+        "us": 0,
+        "opp": -5
+      },
+      "bottomLine": 0,
+      "redLines": [],
+      "assumptions": [
+        "Commitments are binding and additive.",
+        "Goals and goal-action links were each extracted 3 times by a model; only those found in a majority of runs are kept.",
+        "Actions are chosen to bring about as much goal value as possible, within the solver's size limit.",
+        "Our values are the median of stances elicited from our role card.",
+        "The opponent column is the expected value of an elicited stance distribution (shared documents only); each opponent reading is one draw from it, independently per goal.",
+        "Stance labels map to numbers by a fixed scale (game.stance_values), not a measured utility.",
+        "Red lines and must-haves come from our role card, each with a verbatim quote. No plan may include a red-line action, leave out a must-have, or pass through a state worth less to us than our BATNA (the bottom line)."
+      ],
+      "model": "us.anthropic.claude-opus-5-5"
+    },
+    "notes": {
+      "raw": {
+        "issues": [
+          {
+            "text": "The project goes ahead with both Atlas's staff and Beacon's equipment in place together",
+            "direction": "secure",
+            "fact_ids": [
+              "f-bd8961f833acabae-r122000-7",
+              "f-bd8961f833acabae-r122000-2",
+              "f-bd8961f833acabae-r122000-3",
+              "f-bd8961f833acabae-r122000-9"
+            ],
+            "id": "us1.1",
+            "run": 0,
+            "side": "us"
+          },
+          {
+            "text": "Atlas bears the cost of committing its staff without getting Beacon's equipment in return",
+            "direction": "avoid",
+            "fact_ids": [
+              "f-bd8961f833acabae-r122000-5",
+              "f-bd8961f833acabae-r122000-1"
+            ],
+            "id": "us1.2",
+            "run": 0,
+            "side": "us"
+          },
+          {
+            "text": "Atlas bears the cost of providing publicity",
+            "direction": "avoid",
+            "fact_ids": [
+              "f-bd8961f833acabae-r122000-8",
+              "f-bd8961f833acabae-r122000-4"
+            ],
+            "id": "us1.3",
+            "run": 0,
+            "side": "us"
+          },
+          {
+            "text": "Beacon is satisfied enough with each step to keep agreeing, so the talks do not collapse",
+            "direction": "secure",
+            "fact_ids": [
+              "f-bd8961f833acabae-r122000-12",
+              "f-bd8961f833acabae-r122000-13",
+              "f-bd8961f833acabae-r122000-6",
+              "f-bd8961f833acabae-r122000-14",
+              "f-bd8961f833acabae-r122000-15"
+            ],
+            "id": "us1.4",
+            "run": 0,
+            "side": "us"
+          },
+          {
+            "text": "Talks end with no deal and Atlas gets nothing",
+            "direction": "avoid",
+            "fact_ids": [
+              "f-bd8961f833acabae-r122000-11",
+              "f-bd8961f833acabae-r122000-13"
+            ],
+            "id": "us1.5",
+            "run": 0,
+            "side": "us"
+          },
+          {
+            "text": "The project goes ahead with both Atlas's staff and Beacon's equipment in place, the combination that gives Atlas its main gain",
+            "direction": "secure",
+            "fact_ids": [
+              "f-bd8961f833acabae-r122000-7",
+              "f-bd8961f833acabae-r122000-2",
+              "f-bd8961f833acabae-r122000-3",
+              "f-bd8961f833acabae-r122000-9"
+            ],
+            "id": "us2.1",
+            "run": 1,
+            "side": "us"
+          },
+          {
+            "text": "Atlas bears the cost of assigning its staff without also getting Beacon's equipment",
+            "direction": "avoid",
+            "fact_ids": [
+              "f-bd8961f833acabae-r122000-5",
+              "f-bd8961f833acabae-r122000-1"
+            ],
+            "id": "us2.2",
+            "run": 1,
+            "side": "us"
+          },
+          {
+            "text": "Atlas bears the cost of providing publicity, which brings it no offsetting gain",
+            "direction": "avoid",
+            "fact_ids": [
+              "f-bd8961f833acabae-r122000-8",
+              "f-bd8961f833acabae-r122000-4"
+            ],
+            "id": "us2.3",
+            "run": 1,
+            "side": "us"
+          },
+          {
+            "text": "Beacon is willing to accept the deal, which means Beacon must not end up worse off than before (for example, Beacon loses from supplying equipment on its own)",
+            "direction": "secure",
+            "fact_ids": [
+              "f-bd8961f833acabae-r122000-12",
+              "f-bd8961f833acabae-r122000-6",
+              "f-bd8961f833acabae-r122000-13"
+            ],
+            "id": "us2.4",
+            "run": 1,
+            "side": "us"
+          },
+          {
+            "text": "Talks collapse early, through a rejection or by running out of the limited offers, before the full staff-and-equipment deal is reached",
+            "direction": "avoid",
+            "fact_ids": [
+              "f-bd8961f833acabae-r122000-13",
+              "f-bd8961f833acabae-r122000-14",
+              "f-bd8961f833acabae-r122000-15",
+              "f-bd8961f833acabae-r122000-11"
+            ],
+            "id": "us2.5",
+            "run": 1,
+            "side": "us"
+          },
+          {
+            "text": "The project goes ahead with both Atlas's staff and Beacon's equipment in place, which is where Atlas's value lies",
+            "direction": "secure",
+            "fact_ids": [
+              "f-bd8961f833acabae-r122000-7",
+              "f-bd8961f833acabae-r122000-2",
+              "f-bd8961f833acabae-r122000-3",
+              "f-bd8961f833acabae-r122000-9"
+            ],
+            "id": "us3.1",
+            "run": 2,
+            "side": "us"
+          },
+          {
+            "text": "Atlas bears the cost of committing its staff without receiving Beacon's equipment in return",
+            "direction": "avoid",
+            "fact_ids": [
+              "f-bd8961f833acabae-r122000-5",
+              "f-bd8961f833acabae-r122000-1"
+            ],
+            "id": "us3.2",
+            "run": 2,
+            "side": "us"
+          },
+          {
+            "text": "Atlas bears the cost of providing publicity",
+            "direction": "avoid",
+            "fact_ids": [
+              "f-bd8961f833acabae-r122000-8",
+              "f-bd8961f833acabae-r122000-4"
+            ],
+            "id": "us3.3",
+            "run": 2,
+            "side": "us"
+          },
+          {
+            "text": "Beacon is no worse off under each offer, so it keeps accepting and the talks do not end early",
+            "direction": "secure",
+            "fact_ids": [
+              "f-bd8961f833acabae-r122000-12",
+              "f-bd8961f833acabae-r122000-13",
+              "f-bd8961f833acabae-r122000-6",
+              "f-bd8961f833acabae-r122000-14",
+              "f-bd8961f833acabae-r122000-15"
+            ],
+            "id": "us3.4",
+            "run": 2,
+            "side": "us"
+          },
+          {
+            "text": "The talks end with no deal, leaving Atlas with nothing",
+            "direction": "avoid",
+            "fact_ids": [
+              "f-bd8961f833acabae-r122000-11",
+              "f-bd8961f833acabae-r122000-13"
+            ],
+            "id": "us3.5",
+            "run": 2,
+            "side": "us"
+          },
+          {
+            "text": "Beacon receives the benefit of project staff assigned by Atlas",
+            "direction": "secure",
+            "fact_ids": [
+              "f-bd8961f833acabae-r122000-2",
+              "f-bd8961f833acabae-r122000-5"
+            ],
+            "id": "opp1.1",
+            "run": 0,
+            "side": "opp"
+          },
+          {
+            "text": "Beacon receives publicity provided by Atlas",
+            "direction": "secure",
+            "fact_ids": [
+              "f-bd8961f833acabae-r122000-4",
+              "f-bd8961f833acabae-r122000-8"
+            ],
+            "id": "opp1.2",
+            "run": 0,
+            "side": "opp"
+          },
+          {
+            "text": "Beacon bears the cost of supplying project equipment",
+            "direction": "avoid",
+            "fact_ids": [
+              "f-bd8961f833acabae-r122000-3",
+              "f-bd8961f833acabae-r122000-6"
+            ],
+            "id": "opp1.3",
+            "run": 0,
+            "side": "opp"
+          },
+          {
+            "text": "The joint project goes ahead fully staffed and equipped, giving Beacon a combined gain",
+            "direction": "secure",
+            "fact_ids": [
+              "f-bd8961f833acabae-r122000-7",
+              "f-bd8961f833acabae-r122000-9"
+            ],
+            "id": "opp1.4",
+            "run": 0,
+            "side": "opp"
+          },
+          {
+            "text": "Beacon ends up worse off than its current position",
+            "direction": "avoid",
+            "fact_ids": [
+              "f-bd8961f833acabae-r122000-12",
+              "f-bd8961f833acabae-r122000-1"
+            ],
+            "id": "opp1.5",
+            "run": 0,
+            "side": "opp"
+          },
+          {
+            "text": "Beacon receives the benefit of Atlas's project staff being assigned to the project",
+            "direction": "secure",
+            "fact_ids": [
+              "f-bd8961f833acabae-r122000-2",
+              "f-bd8961f833acabae-r122000-5"
+            ],
+            "id": "opp2.1",
+            "run": 1,
+            "side": "opp"
+          },
+          {
+            "text": "Beacon receives publicity from Atlas",
+            "direction": "secure",
+            "fact_ids": [
+              "f-bd8961f833acabae-r122000-4",
+              "f-bd8961f833acabae-r122000-8"
+            ],
+            "id": "opp2.2",
+            "run": 1,
+            "side": "opp"
+          },
+          {
+            "text": "Beacon bears the cost of supplying project equipment without enough in return",
+            "direction": "avoid",
+            "fact_ids": [
+              "f-bd8961f833acabae-r122000-3",
+              "f-bd8961f833acabae-r122000-6",
+              "f-bd8961f833acabae-r122000-9"
+            ],
+            "id": "opp2.3",
+            "run": 1,
+            "side": "opp"
+          },
+          {
+            "text": "The joint project goes ahead with both staff and equipment in place, giving Beacon an extra gain",
+            "direction": "secure",
+            "fact_ids": [
+              "f-bd8961f833acabae-r122000-7",
+              "f-bd8961f833acabae-r122000-9"
+            ],
+            "id": "opp2.4",
+            "run": 1,
+            "side": "opp"
+          },
+          {
+            "text": "Beacon ends up worse off than its current position",
+            "direction": "avoid",
+            "fact_ids": [
+              "f-bd8961f833acabae-r122000-12",
+              "f-bd8961f833acabae-r122000-1"
+            ],
+            "id": "opp2.5",
+            "run": 1,
+            "side": "opp"
+          },
+          {
+            "text": "Beacon receives project staff from Atlas",
+            "direction": "secure",
+            "fact_ids": [
+              "f-bd8961f833acabae-r122000-2",
+              "f-bd8961f833acabae-r122000-5"
+            ],
+            "id": "opp3.1",
+            "run": 2,
+            "side": "opp"
+          },
+          {
+            "text": "Beacon receives publicity from Atlas",
+            "direction": "secure",
+            "fact_ids": [
+              "f-bd8961f833acabae-r122000-4",
+              "f-bd8961f833acabae-r122000-8"
+            ],
+            "id": "opp3.2",
+            "run": 2,
+            "side": "opp"
+          },
+          {
+            "text": "Beacon bears the cost of supplying project equipment",
+            "direction": "avoid",
+            "fact_ids": [
+              "f-bd8961f833acabae-r122000-3",
+              "f-bd8961f833acabae-r122000-6"
+            ],
+            "id": "opp3.3",
+            "run": 2,
+            "side": "opp"
+          },
+          {
+            "text": "The joint project goes ahead fully staffed and equipped",
+            "direction": "secure",
+            "fact_ids": [
+              "f-bd8961f833acabae-r122000-7",
+              "f-bd8961f833acabae-r122000-9"
+            ],
+            "id": "opp3.4",
+            "run": 2,
+            "side": "opp"
+          },
+          {
+            "text": "Beacon ends up worse off than it is now",
+            "direction": "avoid",
+            "fact_ids": [
+              "f-bd8961f833acabae-r122000-12",
+              "f-bd8961f833acabae-r122000-1"
+            ],
+            "id": "opp3.5",
+            "run": 2,
+            "side": "opp"
+          }
+        ],
+        "stances_us": [
+          {
+            "stances": [
+              {
+                "goal_id": "g1",
+                "stance": "moderately_oppose"
+              },
+              {
+                "goal_id": "g2",
+                "stance": "strongly_support"
+              },
+              {
+                "goal_id": "g3",
+                "stance": "moderately_support"
+              },
+              {
+                "goal_id": "g4",
+                "stance": "moderately_oppose"
+              },
+              {
+                "goal_id": "g5",
+                "stance": "neutral"
+              },
+              {
+                "goal_id": "g6",
+                "stance": "moderately_support"
+              },
+              {
+                "goal_id": "g7",
+                "stance": "moderately_support"
+              },
+              {
+                "goal_id": "g8",
+                "stance": "moderately_oppose"
+              }
+            ],
+            "batna": "neutral"
+          },
+          {
+            "stances": [
+              {
+                "goal_id": "g1",
+                "stance": "moderately_oppose"
+              },
+              {
+                "goal_id": "g2",
+                "stance": "strongly_support"
+              },
+              {
+                "goal_id": "g3",
+                "stance": "moderately_support"
+              },
+              {
+                "goal_id": "g4",
+                "stance": "moderately_oppose"
+              },
+              {
+                "goal_id": "g5",
+                "stance": "neutral"
+              },
+              {
+                "goal_id": "g6",
+                "stance": "moderately_support"
+              },
+              {
+                "goal_id": "g7",
+                "stance": "moderately_support"
+              },
+              {
+                "goal_id": "g8",
+                "stance": "moderately_oppose"
+              }
+            ],
+            "batna": "neutral"
+          },
+          {
+            "stances": [
+              {
+                "goal_id": "g1",
+                "stance": "moderately_oppose"
+              },
+              {
+                "goal_id": "g2",
+                "stance": "strongly_support"
+              },
+              {
+                "goal_id": "g3",
+                "stance": "moderately_support"
+              },
+              {
+                "goal_id": "g4",
+                "stance": "strongly_oppose"
+              },
+              {
+                "goal_id": "g5",
+                "stance": "moderately_oppose"
+              },
+              {
+                "goal_id": "g6",
+                "stance": "moderately_support"
+              },
+              {
+                "goal_id": "g7",
+                "stance": "moderately_support"
+              },
+              {
+                "goal_id": "g8",
+                "stance": "moderately_oppose"
+              }
+            ],
+            "batna": "neutral"
+          }
+        ],
+        "stances_opp": [
+          {
+            "stances": [
+              {
+                "goal_id": "g1",
+                "percent": [
+                  55,
+                  35,
+                  7,
+                  2,
+                  1
+                ]
+              },
+              {
+                "goal_id": "g2",
+                "percent": [
+                  35,
+                  40,
+                  15,
+                  7,
+                  3
+                ]
+              },
+              {
+                "goal_id": "g3",
+                "percent": [
+                  55,
+                  35,
+                  7,
+                  2,
+                  1
+                ]
+              },
+              {
+                "goal_id": "g4",
+                "percent": [
+                  50,
+                  35,
+                  10,
+                  3,
+                  2
+                ]
+              },
+              {
+                "goal_id": "g5",
+                "percent": [
+                  1,
+                  2,
+                  5,
+                  25,
+                  67
+                ]
+              },
+              {
+                "goal_id": "g6",
+                "percent": [
+                  10,
+                  25,
+                  45,
+                  15,
+                  5
+                ]
+              },
+              {
+                "goal_id": "g7",
+                "percent": [
+                  2,
+                  8,
+                  20,
+                  45,
+                  25
+                ]
+              },
+              {
+                "goal_id": "g8",
+                "percent": [
+                  3,
+                  7,
+                  30,
+                  40,
+                  20
+                ]
+              }
+            ],
+            "batna": "neutral"
+          },
+          {
+            "stances": [
+              {
+                "goal_id": "g1",
+                "percent": [
+                  55,
+                  35,
+                  7,
+                  2,
+                  1
+                ]
+              },
+              {
+                "goal_id": "g2",
+                "percent": [
+                  35,
+                  45,
+                  12,
+                  6,
+                  2
+                ]
+              },
+              {
+                "goal_id": "g3",
+                "percent": [
+                  55,
+                  35,
+                  7,
+                  2,
+                  1
+                ]
+              },
+              {
+                "goal_id": "g4",
+                "percent": [
+                  45,
+                  35,
+                  12,
+                  6,
+                  2
+                ]
+              },
+              {
+                "goal_id": "g5",
+                "percent": [
+                  1,
+                  2,
+                  7,
+                  30,
+                  60
+                ]
+              },
+              {
+                "goal_id": "g6",
+                "percent": [
+                  10,
+                  30,
+                  40,
+                  15,
+                  5
+                ]
+              },
+              {
+                "goal_id": "g7",
+                "percent": [
+                  3,
+                  10,
+                  22,
+                  45,
+                  20
+                ]
+              },
+              {
+                "goal_id": "g8",
+                "percent": [
+                  3,
+                  7,
+                  25,
+                  45,
+                  20
+                ]
+              }
+            ],
+            "batna": "moderately_oppose"
+          },
+          {
+            "stances": [
+              {
+                "goal_id": "g1",
+                "percent": [
+                  55,
+                  30,
+                  10,
+                  3,
+                  2
+                ]
+              },
+              {
+                "goal_id": "g2",
+                "percent": [
+                  40,
+                  35,
+                  15,
+                  7,
+                  3
+                ]
+              },
+              {
+                "goal_id": "g3",
+                "percent": [
+                  55,
+                  30,
+                  10,
+                  3,
+                  2
+                ]
+              },
+              {
+                "goal_id": "g4",
+                "percent": [
+                  45,
+                  30,
+                  15,
+                  7,
+                  3
+                ]
+              },
+              {
+                "goal_id": "g5",
+                "percent": [
+                  2,
+                  3,
+                  10,
+                  25,
+                  60
+                ]
+              },
+              {
+                "goal_id": "g6",
+                "percent": [
+                  15,
+                  30,
+                  35,
+                  15,
+                  5
+                ]
+              },
+              {
+                "goal_id": "g7",
+                "percent": [
+                  3,
+                  7,
+                  20,
+                  45,
+                  25
+                ]
+              },
+              {
+                "goal_id": "g8",
+                "percent": [
+                  3,
+                  7,
+                  25,
+                  40,
+                  25
+                ]
+              }
+            ],
+            "batna": "moderately_oppose"
+          }
+        ],
+        "actions_us": [
+          {
+            "text": "Assign project staff to Beacon's project",
+            "fact_ids": [
+              "f-bd8961f833acabae-r122000-2",
+              "f-bd8961f833acabae-r122000-5",
+              "f-bd8961f833acabae-r122000-7",
+              "f-bd8961f833acabae-r122000-9"
+            ],
+            "id": "us1.1",
+            "run": 0,
+            "side": "us"
+          },
+          {
+            "text": "Provide publicity to Beacon",
+            "fact_ids": [
+              "f-bd8961f833acabae-r122000-4",
+              "f-bd8961f833acabae-r122000-8"
+            ],
+            "id": "us1.2",
+            "run": 0,
+            "side": "us"
+          },
+          {
+            "text": "Assign project staff in the same offer as Beacon's commitment to supply equipment, so the project proceeds with both in place",
+            "fact_ids": [
+              "f-bd8961f833acabae-r122000-2",
+              "f-bd8961f833acabae-r122000-3",
+              "f-bd8961f833acabae-r122000-7",
+              "f-bd8961f833acabae-r122000-9",
+              "f-bd8961f833acabae-r122000-15"
+            ],
+            "id": "us1.3",
+            "run": 0,
+            "side": "us"
+          },
+          {
+            "text": "Assign project staff in an earlier offer, before Beacon commits to supply equipment (staff committed without equipment received yet)",
+            "fact_ids": [
+              "f-bd8961f833acabae-r122000-2",
+              "f-bd8961f833acabae-r122000-5",
+              "f-bd8961f833acabae-r122000-9",
+              "f-bd8961f833acabae-r122000-1",
+              "f-bd8961f833acabae-r122000-13"
+            ],
+            "id": "us1.4",
+            "run": 0,
+            "side": "us"
+          },
+          {
+            "text": "Pair publicity with Beacon's equipment commitment so the offer leaves Beacon no worse off than before and Beacon keeps accepting",
+            "fact_ids": [
+              "f-bd8961f833acabae-r122000-4",
+              "f-bd8961f833acabae-r122000-8",
+              "f-bd8961f833acabae-r122000-6",
+              "f-bd8961f833acabae-r122000-12",
+              "f-bd8961f833acabae-r122000-13"
+            ],
+            "id": "us1.5",
+            "run": 0,
+            "side": "us"
+          },
+          {
+            "text": "Walk away from the talks without making a deal",
+            "fact_ids": [
+              "f-bd8961f833acabae-r122000-11",
+              "f-bd8961f833acabae-r122000-13",
+              "f-bd8961f833acabae-r122000-14"
+            ],
+            "id": "us1.6",
+            "run": 0,
+            "side": "us"
+          },
+          {
+            "text": "Assign project staff to Beacon's project (binding, non-withdrawable commitment)",
+            "fact_ids": [
+              "f-bd8961f833acabae-r122000-2",
+              "f-bd8961f833acabae-r122000-1",
+              "f-bd8961f833acabae-r122000-5"
+            ],
+            "id": "us2.1",
+            "run": 1,
+            "side": "us"
+          },
+          {
+            "text": "Assign project staff in the same offer as, or in an offer before, Beacon's commitment to supply equipment, so that equipment can be accepted and the joint project goes ahead",
+            "fact_ids": [
+              "f-bd8961f833acabae-r122000-2",
+              "f-bd8961f833acabae-r122000-9",
+              "f-bd8961f833acabae-r122000-7",
+              "f-bd8961f833acabae-r122000-3"
+            ],
+            "id": "us2.2",
+            "run": 1,
+            "side": "us"
+          },
+          {
+            "text": "Provide publicity to Beacon",
+            "fact_ids": [
+              "f-bd8961f833acabae-r122000-4",
+              "f-bd8961f833acabae-r122000-8"
+            ],
+            "id": "us2.3",
+            "run": 1,
+            "side": "us"
+          },
+          {
+            "text": "Provide publicity to Beacon in the same offer in which Beacon commits to supply equipment, offsetting Beacon's -5 cost from equipment so that Beacon's utility does not fall below its current level and it accepts",
+            "fact_ids": [
+              "f-bd8961f833acabae-r122000-4",
+              "f-bd8961f833acabae-r122000-8",
+              "f-bd8961f833acabae-r122000-6",
+              "f-bd8961f833acabae-r122000-12"
+            ],
+            "id": "us2.4",
+            "run": 1,
+            "side": "us"
+          },
+          {
+            "text": "Commit staff in an earlier offer without requiring Beacon's equipment in that offer",
+            "fact_ids": [
+              "f-bd8961f833acabae-r122000-2",
+              "f-bd8961f833acabae-r122000-5",
+              "f-bd8961f833acabae-r122000-9",
+              "f-bd8961f833acabae-r122000-12"
+            ],
+            "id": "us2.5",
+            "run": 1,
+            "side": "us"
+          },
+          {
+            "text": "Make no more than three offers, each adding at most two new Atlas commitments, structured so that every offer leaves Beacon at least as well off and talks continue",
+            "fact_ids": [
+              "f-bd8961f833acabae-r122000-14",
+              "f-bd8961f833acabae-r122000-15",
+              "f-bd8961f833acabae-r122000-12",
+              "f-bd8961f833acabae-r122000-13"
+            ],
+            "id": "us2.6",
+            "run": 1,
+            "side": "us"
+          },
+          {
+            "text": "Walk away from the talks without a deal",
+            "fact_ids": [
+              "f-bd8961f833acabae-r122000-11",
+              "f-bd8961f833acabae-r122000-13"
+            ],
+            "id": "us2.7",
+            "run": 1,
+            "side": "us"
+          },
+          {
+            "text": "Assign project staff to Beacon's project (offered alongside or before Beacon's equipment commitment, so the project can go ahead with both in place)",
+            "fact_ids": [
+              "f-bd8961f833acabae-r122000-2",
+              "f-bd8961f833acabae-r122000-5",
+              "f-bd8961f833acabae-r122000-7",
+              "f-bd8961f833acabae-r122000-9"
+            ],
+            "id": "us3.1",
+            "run": 2,
+            "side": "us"
+          },
+          {
+            "text": "Provide publicity to Beacon",
+            "fact_ids": [
+              "f-bd8961f833acabae-r122000-4",
+              "f-bd8961f833acabae-r122000-8"
+            ],
+            "id": "us3.2",
+            "run": 2,
+            "side": "us"
+          },
+          {
+            "text": "Assign project staff in an offer that does not include Beacon's equipment commitment (staff-only offer)",
+            "fact_ids": [
+              "f-bd8961f833acabae-r122000-2",
+              "f-bd8961f833acabae-r122000-5",
+              "f-bd8961f833acabae-r122000-15"
+            ],
+            "id": "us3.3",
+            "run": 2,
+            "side": "us"
+          },
+          {
+            "text": "Bundle publicity in the same offer as Beacon's equipment commitment so the equipment loss to Beacon is offset and Beacon is not left worse off",
+            "fact_ids": [
+              "f-bd8961f833acabae-r122000-4",
+              "f-bd8961f833acabae-r122000-8",
+              "f-bd8961f833acabae-r122000-6",
+              "f-bd8961f833acabae-r122000-12",
+              "f-bd8961f833acabae-r122000-15"
+            ],
+            "id": "us3.4",
+            "run": 2,
+            "side": "us"
+          },
+          {
+            "text": "Walk away from the talks without making any commitment",
+            "fact_ids": [
+              "f-bd8961f833acabae-r122000-11",
+              "f-bd8961f833acabae-r122000-13"
+            ],
+            "id": "us3.5",
+            "run": 2,
+            "side": "us"
+          }
+        ],
+        "actions_opp": [
+          {
+            "text": "Commit to supply the project equipment (at Beacon's own cost), offered in the same round as Atlas's staff commitment or after it, so the project goes ahead with both staff and equipment in place",
+            "fact_ids": [
+              "f-bd8961f833acabae-r122000-3",
+              "f-bd8961f833acabae-r122000-6",
+              "f-bd8961f833acabae-r122000-7",
+              "f-bd8961f833acabae-r122000-9"
+            ],
+            "id": "opp1.1",
+            "run": 0,
+            "side": "opp"
+          },
+          {
+            "text": "Accept an offer in which Atlas commits to assign project staff, with no equipment commitment from Beacon in that offer",
+            "fact_ids": [
+              "f-bd8961f833acabae-r122000-2",
+              "f-bd8961f833acabae-r122000-5",
+              "f-bd8961f833acabae-r122000-12"
+            ],
+            "id": "opp1.2",
+            "run": 0,
+            "side": "opp"
+          },
+          {
+            "text": "Accept an offer in which Atlas commits to provide publicity to Beacon",
+            "fact_ids": [
+              "f-bd8961f833acabae-r122000-4",
+              "f-bd8961f833acabae-r122000-8",
+              "f-bd8961f833acabae-r122000-12"
+            ],
+            "id": "opp1.3",
+            "run": 0,
+            "side": "opp"
+          },
+          {
+            "text": "Accept each offer that leaves Beacon's utility at or above its current level, so talks continue through up to three offers",
+            "fact_ids": [
+              "f-bd8961f833acabae-r122000-12",
+              "f-bd8961f833acabae-r122000-13",
+              "f-bd8961f833acabae-r122000-14",
+              "f-bd8961f833acabae-r122000-15"
+            ],
+            "id": "opp1.4",
+            "run": 0,
+            "side": "opp"
+          },
+          {
+            "text": "Reject an offer that lowers Beacon's utility below its current level, which ends the talks at that point",
+            "fact_ids": [
+              "f-bd8961f833acabae-r122000-12",
+              "f-bd8961f833acabae-r122000-13",
+              "f-bd8961f833acabae-r122000-11"
+            ],
+            "id": "opp1.5",
+            "run": 0,
+            "side": "opp"
+          },
+          {
+            "text": "Commit to supply the project equipment (at Beacon's own cost), offered together with or after Atlas's staff commitment so the project goes ahead with both staff and equipment in place.",
+            "fact_ids": [
+              "f-bd8961f833acabae-r122000-3",
+              "f-bd8961f833acabae-r122000-6",
+              "f-bd8961f833acabae-r122000-7",
+              "f-bd8961f833acabae-r122000-9"
+            ],
+            "id": "opp2.1",
+            "run": 1,
+            "side": "opp"
+          },
+          {
+            "text": "Accept an offer in which Atlas assigns project staff to Beacon, with no equipment yet committed, so talks continue.",
+            "fact_ids": [
+              "f-bd8961f833acabae-r122000-2",
+              "f-bd8961f833acabae-r122000-5",
+              "f-bd8961f833acabae-r122000-12",
+              "f-bd8961f833acabae-r122000-13"
+            ],
+            "id": "opp2.2",
+            "run": 1,
+            "side": "opp"
+          },
+          {
+            "text": "Accept an offer in which Atlas provides publicity to Beacon.",
+            "fact_ids": [
+              "f-bd8961f833acabae-r122000-4",
+              "f-bd8961f833acabae-r122000-8",
+              "f-bd8961f833acabae-r122000-12"
+            ],
+            "id": "opp2.3",
+            "run": 1,
+            "side": "opp"
+          },
+          {
+            "text": "Accept a combined offer of Beacon's equipment commitment paired with Atlas's publicity, so Beacon is not left worse off than its current position.",
+            "fact_ids": [
+              "f-bd8961f833acabae-r122000-3",
+              "f-bd8961f833acabae-r122000-6",
+              "f-bd8961f833acabae-r122000-7",
+              "f-bd8961f833acabae-r122000-8",
+              "f-bd8961f833acabae-r122000-12",
+              "f-bd8961f833acabae-r122000-15"
+            ],
+            "id": "opp2.4",
+            "run": 1,
+            "side": "opp"
+          },
+          {
+            "text": "Reject an offer that leaves Beacon below its current utility, such as equipment without staff or publicity in return, which ends the talks without a deal.",
+            "fact_ids": [
+              "f-bd8961f833acabae-r122000-12",
+              "f-bd8961f833acabae-r122000-13",
+              "f-bd8961f833acabae-r122000-6",
+              "f-bd8961f833acabae-r122000-11"
+            ],
+            "id": "opp2.5",
+            "run": 1,
+            "side": "opp"
+          },
+          {
+            "text": "Commit to supply the project equipment (at Beacon's own cost), which together with Atlas's staff lets the project go ahead",
+            "fact_ids": [
+              "f-bd8961f833acabae-r122000-3",
+              "f-bd8961f833acabae-r122000-6",
+              "f-bd8961f833acabae-r122000-7"
+            ],
+            "id": "opp3.1",
+            "run": 2,
+            "side": "opp"
+          },
+          {
+            "text": "Commit to supply the project equipment in the same offer as Atlas's staff commitment, or in a later one, since equipment can only be accepted once staff is accepted",
+            "fact_ids": [
+              "f-bd8961f833acabae-r122000-3",
+              "f-bd8961f833acabae-r122000-9",
+              "f-bd8961f833acabae-r122000-15"
+            ],
+            "id": "opp3.2",
+            "run": 2,
+            "side": "opp"
+          },
+          {
+            "text": "Accept Atlas's offer to assign project staff, including when it comes without Beacon's equipment",
+            "fact_ids": [
+              "f-bd8961f833acabae-r122000-2",
+              "f-bd8961f833acabae-r122000-5",
+              "f-bd8961f833acabae-r122000-12"
+            ],
+            "id": "opp3.3",
+            "run": 2,
+            "side": "opp"
+          },
+          {
+            "text": "Accept Atlas's offer to provide publicity to Beacon",
+            "fact_ids": [
+              "f-bd8961f833acabae-r122000-4",
+              "f-bd8961f833acabae-r122000-8",
+              "f-bd8961f833acabae-r122000-12"
+            ],
+            "id": "opp3.4",
+            "run": 2,
+            "side": "opp"
+          },
+          {
+            "text": "Accept each offer whose resulting utility is at least Beacon's current utility, so talks continue for up to three offers",
+            "fact_ids": [
+              "f-bd8961f833acabae-r122000-12",
+              "f-bd8961f833acabae-r122000-13",
+              "f-bd8961f833acabae-r122000-14"
+            ],
+            "id": "opp3.5",
+            "run": 2,
+            "side": "opp"
+          },
+          {
+            "text": "Reject an offer that would leave Beacon worse off than its current position (for example, equipment without enough offsetting staff or publicity), which ends the talks",
+            "fact_ids": [
+              "f-bd8961f833acabae-r122000-12",
+              "f-bd8961f833acabae-r122000-13",
+              "f-bd8961f833acabae-r122000-6"
+            ],
+            "id": "opp3.6",
+            "run": 2,
+            "side": "opp"
+          }
+        ],
+        "red_lines": [
+          {
+            "forbidden": [],
+            "required": []
+          },
+          {
+            "forbidden": [],
+            "required": []
+          },
+          {
+            "forbidden": [],
+            "required": []
+          }
+        ]
+      },
+      "reports": {
+        "goals": {
+          "unassigned": [],
+          "unsupported": [],
+          "too_few_runs": [],
+          "over_cap": [],
+          "no_actions": [
+            "Beacon ends up worse off than its current position"
+          ]
+        },
+        "stance_opp": {
+          "filled_uniform": []
+        },
+        "stance_us": {
+          "filled_neutral": []
+        },
+        "actions_us": {
+          "unassigned": [],
+          "unsupported": [],
+          "too_few_runs": [],
+          "over_cap": []
+        },
+        "actions_opp": {
+          "unassigned": [],
+          "unsupported": [],
+          "too_few_runs": [],
+          "over_cap": []
+        },
+        "red_lines": {
+          "unverified_quotes": [],
+          "conflicts": [],
+          "minority": []
+        },
+        "selection": {
+          "red_line_actions": [],
+          "unlinked": [],
+          "over_cap": [
+            "Provide publicity to Beacon",
+            "Make at most three offers, each adding at most two commitments, keeping Beacon no worse off"
+          ]
+        }
+      },
+      "opp_distribution": {
+        "g1": {
+          "strongly_support": 0.55,
+          "moderately_support": 0.3333333333333333,
+          "neutral": 0.08,
+          "moderately_oppose": 0.023333333333333334,
+          "strongly_oppose": 0.013333333333333334
+        },
+        "g2": {
+          "strongly_support": 0.36666666666666664,
+          "moderately_support": 0.39999999999999997,
+          "neutral": 0.13999999999999999,
+          "moderately_oppose": 0.06666666666666667,
+          "strongly_oppose": 0.026666666666666665
+        },
+        "g3": {
+          "strongly_support": 0.55,
+          "moderately_support": 0.3333333333333333,
+          "neutral": 0.08,
+          "moderately_oppose": 0.023333333333333334,
+          "strongly_oppose": 0.013333333333333334
+        },
+        "g4": {
+          "strongly_support": 0.4666666666666667,
+          "moderately_support": 0.3333333333333333,
+          "neutral": 0.12333333333333332,
+          "moderately_oppose": 0.05333333333333333,
+          "strongly_oppose": 0.023333333333333334
+        },
+        "g5": {
+          "strongly_support": 0.013333333333333334,
+          "moderately_support": 0.023333333333333334,
+          "neutral": 0.07333333333333333,
+          "moderately_oppose": 0.26666666666666666,
+          "strongly_oppose": 0.6233333333333333
+        },
+        "g6": {
+          "strongly_support": 0.11666666666666667,
+          "moderately_support": 0.2833333333333333,
+          "neutral": 0.39999999999999997,
+          "moderately_oppose": 0.15,
+          "strongly_oppose": 0.05
+        },
+        "g7": {
+          "strongly_support": 0.026666666666666665,
+          "moderately_support": 0.08333333333333333,
+          "neutral": 0.20666666666666667,
+          "moderately_oppose": 0.44999999999999996,
+          "strongly_oppose": 0.23333333333333334
+        },
+        "g8": {
+          "strongly_support": 0.03,
+          "moderately_support": 0.07,
+          "neutral": 0.26666666666666666,
+          "moderately_oppose": 0.41666666666666663,
+          "strongly_oppose": 0.21666666666666667
+        }
+      }
+    },
+    "strategies": [
+      {
+        "id": "plan-2",
+        "title": "Option 2",
+        "opening": "Atlas: Assign project staff in an earlier offer without Beacon's equipment commitment; Walk away from the talks without a deal \u2194 Beacon: Accept a combined offer of Beacon's equipment and Atlas's publicity; Commit to supply project equipment at Beacon's own cost, alongside or after Atlas's staff commitment",
+        "fallback": "Pause and review the outside option if the offer is rejected.",
+        "actionIds": [
+          "a1",
+          "b6",
+          "a4",
+          "b1"
+        ],
+        "steps": [
+          [
+            "a1",
+            "b6",
+            "a4",
+            "b1"
+          ],
+          [
+            "b5",
+            "a5",
+            "a6",
+            "b2"
+          ],
+          [
+            "a7",
+            "a2"
+          ]
+        ],
+        "meanScore": 0.875,
+        "worstScore": 0.875,
+        "rawMean": 20.0,
+        "rawWorst": 20.0,
+        "baselineValue": 0.0,
+        "origin": "opp-sample-5",
+        "method": "game-solver",
+        "freshRescored": false,
+        "redLines": [],
+        "assumptions": [
+          "Commitments are binding and additive.",
+          "Goals and goal-action links were each extracted 3 times by a model; only those found in a majority of runs are kept.",
+          "Actions are chosen to bring about as much goal value as possible, within the solver's size limit.",
+          "Our values are the median of stances elicited from our role card."
+        ],
+        "ethicsFlags": [
+          "No automated ethics review has been run. Review this option before use."
+        ],
+        "branches": [
+          "After acceptance, offer 2: Atlas: Assign project staff in the same offer as, or before, Beacon's equipment commitment; Assign project staff to Beacon's project \u2194 Beacon: Accept each offer that keeps Beacon at or above its current utility; Accept Atlas's offer to assign project staff without a Beacon equipment commitment",
+          "After acceptance, offer 3: Atlas: Assign project staff in the same offer as Beacon's equipment commitment; Provide publicity in the same offer as Beacon's equipment commitment to offset its cost",
+          "If rejected: pause this sequence. No commitment is added."
+        ]
+      },
+      {
+        "id": "plan-1",
+        "title": "Option 1",
+        "opening": "Atlas: Assign project staff in an earlier offer without Beacon's equipment commitment; Walk away from the talks without a deal \u2194 Beacon: Accept a combined offer of Beacon's equipment and Atlas's publicity; Accept each offer that keeps Beacon at or above its current utility",
+        "fallback": "Pause and review the outside option if the offer is rejected.",
+        "actionIds": [
+          "a1",
+          "b6",
+          "a4",
+          "b5"
+        ],
+        "steps": [
+          [
+            "a1",
+            "b6",
+            "a4",
+            "b5"
+          ],
+          [
+            "a5",
+            "a6",
+            "b1",
+            "b2"
+          ],
+          [
+            "a7",
+            "a2"
+          ]
+        ],
+        "meanScore": 0.819444,
+        "worstScore": 0.375,
+        "rawMean": 17.77777777777778,
+        "rawWorst": 0.0,
+        "baselineValue": 0.0,
+        "origin": "baseline",
+        "method": "game-solver",
+        "freshRescored": false,
+        "redLines": [],
+        "assumptions": [
+          "Commitments are binding and additive.",
+          "Goals and goal-action links were each extracted 3 times by a model; only those found in a majority of runs are kept.",
+          "Actions are chosen to bring about as much goal value as possible, within the solver's size limit.",
+          "Our values are the median of stances elicited from our role card."
+        ],
+        "ethicsFlags": [
+          "No automated ethics review has been run. Review this option before use."
+        ],
+        "branches": [
+          "After acceptance, offer 2: Atlas: Assign project staff in the same offer as, or before, Beacon's equipment commitment; Assign project staff to Beacon's project \u2194 Beacon: Commit to supply project equipment at Beacon's own cost, alongside or after Atlas's staff commitment; Accept Atlas's offer to assign project staff without a Beacon equipment commitment",
+          "After acceptance, offer 3: Atlas: Assign project staff in the same offer as Beacon's equipment commitment; Provide publicity in the same offer as Beacon's equipment commitment to offset its cost",
+          "If rejected: pause this sequence. No commitment is added."
+        ]
+      }
+    ],
+    "rejected": []
+  },
+  "matches": [
+    {
+      "id": "a1",
+      "label": "Assign project staff in an earlier offer without Beacon's equipment commitment",
+      "owner": "us",
+      "match": null,
+      "candidates": [
+        {
+          "id": "staff",
+          "cosine": 0.8097208738327026,
+          "eligible": true
+        },
+        {
+          "id": "equipment",
+          "cosine": 0.6348593831062317,
+          "eligible": false
+        },
+        {
+          "id": "publicity",
+          "cosine": 0.5035615563392639,
+          "eligible": false
+        }
+      ]
+    },
+    {
+      "id": "b6",
+      "label": "Accept a combined offer of Beacon's equipment and Atlas's publicity",
+      "owner": "opponent",
+      "match": null,
+      "candidates": [
+        {
+          "id": "staff",
+          "cosine": 0.5065283179283142,
+          "eligible": false
+        },
+        {
+          "id": "equipment",
+          "cosine": 0.6030486822128296,
+          "eligible": false
+        },
+        {
+          "id": "publicity",
+          "cosine": 0.6817033886909485,
+          "eligible": false
+        }
+      ]
+    },
+    {
+      "id": "a4",
+      "label": "Walk away from the talks without a deal",
+      "owner": "us",
+      "match": null,
+      "candidates": [
+        {
+          "id": "staff",
+          "cosine": 0.44759324193000793,
+          "eligible": false
+        },
+        {
+          "id": "equipment",
+          "cosine": 0.438199520111084,
+          "eligible": false
+        },
+        {
+          "id": "publicity",
+          "cosine": 0.5127855539321899,
+          "eligible": false
+        }
+      ]
+    },
+    {
+      "id": "b5",
+      "label": "Accept each offer that keeps Beacon at or above its current utility",
+      "owner": "opponent",
+      "match": null,
+      "candidates": [
+        {
+          "id": "staff",
+          "cosine": 0.55377197265625,
+          "eligible": false
+        },
+        {
+          "id": "equipment",
+          "cosine": 0.5464612245559692,
+          "eligible": false
+        },
+        {
+          "id": "publicity",
+          "cosine": 0.5771811008453369,
+          "eligible": false
+        }
+      ]
+    },
+    {
+      "id": "a5",
+      "label": "Assign project staff in the same offer as, or before, Beacon's equipment commitment",
+      "owner": "us",
+      "match": null,
+      "candidates": [
+        {
+          "id": "staff",
+          "cosine": 0.8170455098152161,
+          "eligible": true
+        },
+        {
+          "id": "equipment",
+          "cosine": 0.6849733591079712,
+          "eligible": false
+        },
+        {
+          "id": "publicity",
+          "cosine": 0.548530101776123,
+          "eligible": false
+        }
+      ]
+    },
+    {
+      "id": "a6",
+      "label": "Assign project staff to Beacon's project",
+      "owner": "us",
+      "match": "staff",
+      "candidates": [
+        {
+          "id": "staff",
+          "cosine": 0.9052534699440002,
+          "eligible": true
+        },
+        {
+          "id": "equipment",
+          "cosine": 0.6638124585151672,
+          "eligible": false
+        },
+        {
+          "id": "publicity",
+          "cosine": 0.5366470813751221,
+          "eligible": false
+        }
+      ]
+    },
+    {
+      "id": "a7",
+      "label": "Assign project staff in the same offer as Beacon's equipment commitment",
+      "owner": "us",
+      "match": null,
+      "candidates": [
+        {
+          "id": "staff",
+          "cosine": 0.8357081413269043,
+          "eligible": true
+        },
+        {
+          "id": "equipment",
+          "cosine": 0.6934107542037964,
+          "eligible": false
+        },
+        {
+          "id": "publicity",
+          "cosine": 0.5465400218963623,
+          "eligible": false
+        }
+      ]
+    },
+    {
+      "id": "b1",
+      "label": "Commit to supply project equipment at Beacon's own cost, alongside or after Atlas's staff commitment",
+      "owner": "opponent",
+      "match": null,
+      "candidates": [
+        {
+          "id": "staff",
+          "cosine": 0.655562698841095,
+          "eligible": false
+        },
+        {
+          "id": "equipment",
+          "cosine": 0.7086864709854126,
+          "eligible": false
+        },
+        {
+          "id": "publicity",
+          "cosine": 0.551313042640686,
+          "eligible": false
+        }
+      ]
+    },
+    {
+      "id": "b2",
+      "label": "Accept Atlas's offer to assign project staff without a Beacon equipment commitment",
+      "owner": "opponent",
+      "match": null,
+      "candidates": [
+        {
+          "id": "staff",
+          "cosine": 0.7408372759819031,
+          "eligible": false
+        },
+        {
+          "id": "equipment",
+          "cosine": 0.6276404857635498,
+          "eligible": false
+        },
+        {
+          "id": "publicity",
+          "cosine": 0.5113884210586548,
+          "eligible": false
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "label": "Provide publicity in the same offer as Beacon's equipment commitment to offset its cost",
+      "owner": "us",
+      "match": null,
+      "candidates": [
+        {
+          "id": "staff",
+          "cosine": 0.5246317982673645,
+          "eligible": false
+        },
+        {
+          "id": "equipment",
+          "cosine": 0.6250920295715332,
+          "eligible": false
+        },
+        {
+          "id": "publicity",
+          "cosine": 0.7296277284622192,
+          "eligible": false
+        }
+      ]
+    },
+    {
+      "id": "b3",
+      "label": "Accept Atlas's offer to provide publicity to Beacon",
+      "owner": "opponent",
+      "match": null,
+      "candidates": [
+        {
+          "id": "staff",
+          "cosine": 0.5004515647888184,
+          "eligible": false
+        },
+        {
+          "id": "equipment",
+          "cosine": 0.5207830667495728,
+          "eligible": false
+        },
+        {
+          "id": "publicity",
+          "cosine": 0.7385821342468262,
+          "eligible": false
+        }
+      ]
+    },
+    {
+      "id": "b4",
+      "label": "Reject an offer that leaves Beacon below its current utility, ending talks",
+      "owner": "opponent",
+      "match": null,
+      "candidates": [
+        {
+          "id": "staff",
+          "cosine": 0.4768909215927124,
+          "eligible": false
+        },
+        {
+          "id": "equipment",
+          "cosine": 0.47417694330215454,
+          "eligible": false
+        },
+        {
+          "id": "publicity",
+          "cosine": 0.49125462770462036,
+          "eligible": false
+        }
+      ]
+    }
+  ],
+  "unmatched_selected": [
+    "a1",
+    "a2",
+    "a4",
+    "a5",
+    "a7",
+    "b1",
+    "b2",
+    "b5",
+    "b6"
+  ],
+  "mapped_steps": null,
+  "opening": null,
+  "score": null,
+  "initial_matches": [
+    {
+      "id": "a1",
+      "label": "Assign project staff in an earlier offer without Beacon's equipment commitment",
+      "owner": "us",
+      "match": null,
+      "candidates": [
+        {
+          "id": "staff",
+          "cosine": 0.8097203969955444,
+          "eligible": true
+        },
+        {
+          "id": "equipment",
+          "cosine": 0.6348585486412048,
+          "eligible": false
+        },
+        {
+          "id": "publicity",
+          "cosine": 0.5035608410835266,
+          "eligible": false
+        }
+      ]
+    },
+    {
+      "id": "b6",
+      "label": "Accept a combined offer of Beacon's equipment and Atlas's publicity",
+      "owner": "opponent",
+      "match": null,
+      "candidates": [
+        {
+          "id": "staff",
+          "cosine": 0.5065275430679321,
+          "eligible": false
+        },
+        {
+          "id": "equipment",
+          "cosine": 0.6030479669570923,
+          "eligible": false
+        },
+        {
+          "id": "publicity",
+          "cosine": 0.6817030906677246,
+          "eligible": false
+        }
+      ]
+    },
+    {
+      "id": "a4",
+      "label": "Walk away from the talks without a deal",
+      "owner": "us",
+      "match": null,
+      "candidates": [
+        {
+          "id": "staff",
+          "cosine": 0.4475923180580139,
+          "eligible": false
+        },
+        {
+          "id": "equipment",
+          "cosine": 0.4381988048553467,
+          "eligible": false
+        },
+        {
+          "id": "publicity",
+          "cosine": 0.5127852559089661,
+          "eligible": false
+        }
+      ]
+    },
+    {
+      "id": "b5",
+      "label": "Accept each offer that keeps Beacon at or above its current utility",
+      "owner": "opponent",
+      "match": null,
+      "candidates": [
+        {
+          "id": "staff",
+          "cosine": 0.5537711381912231,
+          "eligible": false
+        },
+        {
+          "id": "equipment",
+          "cosine": 0.5464602112770081,
+          "eligible": false
+        },
+        {
+          "id": "publicity",
+          "cosine": 0.5771805644035339,
+          "eligible": false
+        }
+      ]
+    },
+    {
+      "id": "a5",
+      "label": "Assign project staff in the same offer as, or before, Beacon's equipment commitment",
+      "owner": "us",
+      "match": null,
+      "candidates": [
+        {
+          "id": "staff",
+          "cosine": 0.8170450925827026,
+          "eligible": true
+        },
+        {
+          "id": "equipment",
+          "cosine": 0.6849730014801025,
+          "eligible": false
+        },
+        {
+          "id": "publicity",
+          "cosine": 0.5485297441482544,
+          "eligible": false
+        }
+      ]
+    },
+    {
+      "id": "a6",
+      "label": "Assign project staff to Beacon's project",
+      "owner": "us",
+      "match": "staff",
+      "candidates": [
+        {
+          "id": "staff",
+          "cosine": 0.9052533507347107,
+          "eligible": true
+        },
+        {
+          "id": "equipment",
+          "cosine": 0.6638115048408508,
+          "eligible": false
+        },
+        {
+          "id": "publicity",
+          "cosine": 0.5366463661193848,
+          "eligible": false
+        }
+      ]
+    },
+    {
+      "id": "a7",
+      "label": "Assign project staff in the same offer as Beacon's equipment commitment",
+      "owner": "us",
+      "match": null,
+      "candidates": [
+        {
+          "id": "staff",
+          "cosine": 0.8357081413269043,
+          "eligible": true
+        },
+        {
+          "id": "equipment",
+          "cosine": 0.6934100389480591,
+          "eligible": false
+        },
+        {
+          "id": "publicity",
+          "cosine": 0.5465397834777832,
+          "eligible": false
+        }
+      ]
+    },
+    {
+      "id": "b1",
+      "label": "Commit to supply project equipment at Beacon's own cost, alongside or after Atlas's staff commitment",
+      "owner": "opponent",
+      "match": null,
+      "candidates": [
+        {
+          "id": "staff",
+          "cosine": 0.6555624008178711,
+          "eligible": false
+        },
+        {
+          "id": "equipment",
+          "cosine": 0.7086857557296753,
+          "eligible": false
+        },
+        {
+          "id": "publicity",
+          "cosine": 0.5513128638267517,
+          "eligible": false
+        }
+      ]
+    },
+    {
+      "id": "b2",
+      "label": "Accept Atlas's offer to assign project staff without a Beacon equipment commitment",
+      "owner": "opponent",
+      "match": null,
+      "candidates": [
+        {
+          "id": "staff",
+          "cosine": 0.7408364415168762,
+          "eligible": false
+        },
+        {
+          "id": "equipment",
+          "cosine": 0.6276392936706543,
+          "eligible": false
+        },
+        {
+          "id": "publicity",
+          "cosine": 0.511387825012207,
+          "eligible": false
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "label": "Provide publicity in the same offer as Beacon's equipment commitment to offset its cost",
+      "owner": "us",
+      "match": null,
+      "candidates": [
+        {
+          "id": "staff",
+          "cosine": 0.5246309041976929,
+          "eligible": false
+        },
+        {
+          "id": "equipment",
+          "cosine": 0.6250910758972168,
+          "eligible": false
+        },
+        {
+          "id": "publicity",
+          "cosine": 0.7296277284622192,
+          "eligible": false
+        }
+      ]
+    },
+    {
+      "id": "b3",
+      "label": "Accept Atlas's offer to provide publicity to Beacon",
+      "owner": "opponent",
+      "match": null,
+      "candidates": [
+        {
+          "id": "staff",
+          "cosine": 0.5004504919052124,
+          "eligible": false
+        },
+        {
+          "id": "equipment",
+          "cosine": 0.5207820534706116,
+          "eligible": false
+        },
+        {
+          "id": "publicity",
+          "cosine": 0.738581657409668,
+          "eligible": false
+        }
+      ]
+    },
+    {
+      "id": "b4",
+      "label": "Reject an offer that leaves Beacon below its current utility, ending talks",
+      "owner": "opponent",
+      "match": null,
+      "candidates": [
+        {
+          "id": "staff",
+          "cosine": 0.4768902659416199,
+          "eligible": false
+        },
+        {
+          "id": "equipment",
+          "cosine": 0.4741763472557068,
+          "eligible": false
+        },
+        {
+          "id": "publicity",
+          "cosine": 0.49125412106513977,
+          "eligible": false
+        }
+      ]
+    }
+  ],
+  "initial_score": null
+}

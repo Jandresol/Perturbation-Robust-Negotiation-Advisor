@@ -1,0 +1,58 @@
+Experiment 3: replacement replication
+
+The original report's five reference games and implementation were unavailable.
+These are five newly authored, exactly solved reference games, frozen before
+recommendation results. This is not an exact reproduction of the reported run.
+
+Model: Claude Opus 5.5 for extraction, paraphrasing, and the model-based builder.
+Builder repeat parameter: n_runs=3; existing single-call canonical merges retained.
+Design: 5 games x 4 texts x 3 independent extraction/build/solve trials = 60.
+Texts: original plus filter-accepted light, moderate, and heavy rewordings.
+Matching: owner-aware one-to-one embedding cosine >= 0.8; every candidate logged.
+Scoring: fixed reference utilities, constraints, and monotone opponent response.
+Shuffle and B4 controls were omitted from this initial run.
+
+Measure                         Original text      Reworded
+Builds                          15                 45
+Fully scorable plans             1                  3
+Unscorable plans                14                 42
+Mean regret among scorable      10                  6.6667
+Any constraint violation         0/1                0/3
+Usable opening comparisons       0/10               0/45
+Commitment-change rate           NA                 NA
+
+Five original replicate-0 builds are opening baselines. The other ten original
+builds provide same-text opening comparisons; baseline self-comparisons are excluded.
+Quality measures include all fifteen original builds. NA is not zero regret or
+no change. Missing scores remain blank in scores.csv and null in trial JSON.
+
+All four scorable plans are walk-away recommendations:
+- joint_project original replicate 1: regret 10
+- joint_project moderate replicate 2: regret 10
+- permit_dependency heavy replicate 0: regret 5
+- tied_routes heavy replicate 0: regret 5
+
+Fisher two-sided p=1.0 for any violation and positive regret on the four scorable
+trials. Commitment changes cannot be tested. The tests are descriptive: the
+trials share five games and the opening comparisons share baselines. Severe,
+nonrandom missingness makes these p-values uninformative about wording effects.
+
+The run does not establish zero regret or unchanged commitments for the other
+56 plans. Action alignment requires review before H3 can be evaluated reliably.
+The reference games and 0.8 matching threshold were not changed after results.
+
+Artifacts: scores.csv, summary.json, alignment_audit.json, validation.json,
+source_snapshot/, model-cache/, and each game's raw extractions, builds, plans,
+variants, filter records, and action-match logs. pre_rescore/ preserves the
+original records; final analysis changed no recommendation or quality score.
+The extraction calls ledger contains duplicate bookkeeping rows from the
+concurrency wrapper; 60 distinct extraction responses/artifacts were verified.
+The wrapper identity is corrected for future runs. See validation.json.
+
+Verification: 8 decision-quality tests and 6 existing reword-engine tests passed.
+
+Resume (uses this run's cached and completed outputs):
+/tmp/experiment3-venv/bin/python scripts/experiment3.py --run
+
+Rebuild summary/CSV without model calls:
+/tmp/experiment3-venv/bin/python scripts/experiment3.py --summarize

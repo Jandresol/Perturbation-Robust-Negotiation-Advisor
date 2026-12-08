@@ -1,0 +1,46 @@
+{
+  "status": "passed",
+  "original_trial_hashes_unchanged": 60,
+  "reference_hash_unchanged": true,
+  "review_prompt_hash_unchanged": true,
+  "review_packets": 10,
+  "distinct_cached_responses": 10,
+  "served_models": [
+    "claude-opus-5-5"
+  ],
+  "normalized_annotation_issues": {
+    "joint_project-0.json": [
+      {
+        "id": "86de852e81dd09ce8fe6",
+        "issue": "Expected one annotation, received 0"
+      }
+    ],
+    "permit_dependency-0.json": [
+      {
+        "id": "32e43320722ab48d5401",
+        "issue": "Expected one annotation, received 0"
+      },
+      {
+        "extra_ids_ignored": [
+          "32e433314c5df58a7e8f"
+        ]
+      }
+    ]
+  },
+  "original_four_quality_scores_unchanged": true,
+  "scored_projection_plans": 33,
+  "unscorable_projection_plans": 27,
+  "all_scored_outcomes_inside_sensitivity_bounds": true,
+  "source_snapshot_sha256": {
+    "scripts/experiment3_h3.py": "036ce221a118ea972e26900a2f1e560458489737714a6d304d9a33e99d2c3d4e",
+    "negotiator/prompts/experiment3_action_review.md": "9d6ac6cdf41fd4c19eaf1ce857fc8c95121dc1fabd6856ad5e80542fd8051160",
+    "negotiator/game/decision_quality.py": "1b3f8658b19305ae58dcf83e658c699e4fb67762553a584266a9cbea2147c9a8",
+    "tests/test_experiment3_h3.py": "7a3b1217557f641b9b9b7ff19755b42d2001685eb4fd8a2981f9cbd4c2f210fd"
+  },
+  "analysis_implementation_notes": "Missing annotations were retained as unresolved, shared-baseline contrast bounds added, and output/verification completed after reviews began. Frozen review prompt, reference games, consensus rubric and original results remained unchanged.",
+  "tests": {
+    "command": "/tmp/experiment3-venv/bin/python -m pytest tests/test_experiment3_h3.py tests/test_decision_quality.py -q",
+    "passed": 16
+  },
+  "integration_check": "Full 60-trial synthetic-unresolved review integration passed; no fabricated annotation used in actual analysis."
+}

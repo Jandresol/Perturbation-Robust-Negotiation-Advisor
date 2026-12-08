@@ -1,0 +1,25 @@
+{
+  "status": "passed",
+  "trials": 60,
+  "original": 15,
+  "reworded": 45,
+  "comparisons": 55,
+  "accepted_distinct_variants": 15,
+  "unique_trial_seeds": 60,
+  "reference_fingerprint": "d01f96cb6204f60025d0ee7284240b8d59c29cb1e14ecc7b3e470e0efa6a5ac7",
+  "model_cache_entries": {
+    "claude-opus-5-5": 2002
+  },
+  "extraction_ledger_rows_by_model": {
+    "us.anthropic.claude-opus-5-5": 114
+  },
+  "distinct_extraction_responses": 60,
+  "gateway_response_records": 60,
+  "extraction_ledger_note": "The concurrency transport wrapper double-logged 54 requests in the calls ledger; 60 distinct gateway responses and 60 validated extraction artifacts exist. Future transport identity corrected without changing model requests.",
+  "all_recommendations_and_quality_scores_unchanged_by_rescoring": true,
+  "opening_eligibility_updates": 0,
+  "tests": {
+    "tests/test_decision_quality.py": 8,
+    "tests/test_reword_engine.py": 6
+  }
+}

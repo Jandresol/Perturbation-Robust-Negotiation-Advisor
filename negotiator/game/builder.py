@@ -67,9 +67,9 @@ def _render(name, **fields):
 def _call(prompt, schema, cfg, seed):
     g = cfg["game"]
     # game.system_prompt (optional): a prompt file sent as the system prompt on every builder call
-    system = (PROMPTS / g["system_prompt"]).read_text() if g.get("system_prompt") else None
-    return llm.complete_json(prompt, schema, model=g["model"], base_url=cfg["llm"]["base_url"],
-                             effort=g["effort"], max_tokens=g["max_tokens"], seed=seed, system=system)[0]
+    extra = {"system": (PROMPTS / g["system_prompt"]).read_text()} if g.get("system_prompt") else {}
+    return cfg.get("complete_json", llm.complete_json)(prompt, schema, model=g["model"], base_url=cfg["llm"]["base_url"],
+                             effort=g["effort"], max_tokens=g["max_tokens"], seed=seed, **extra)[0]
 
 
 def _usable(facts, g):

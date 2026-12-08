@@ -1,0 +1,73 @@
+{
+  "id": "joint_project",
+  "provenance": "New replacement fixture; original Experiment 3 artifacts unavailable.",
+  "players": {
+    "us": "Atlas",
+    "opp": "Beacon"
+  },
+  "actions": [
+    {
+      "id": "staff",
+      "owner": "us",
+      "label": "assign project staff"
+    },
+    {
+      "id": "equipment",
+      "owner": "opp",
+      "label": "supply project equipment"
+    },
+    {
+      "id": "publicity",
+      "owner": "us",
+      "label": "provide publicity"
+    }
+  ],
+  "goals": [
+    {
+      "actionIds": [
+        "staff"
+      ],
+      "usValue": -5,
+      "opponentValue": 5,
+      "type": "all"
+    },
+    {
+      "actionIds": [
+        "equipment"
+      ],
+      "usValue": -5,
+      "opponentValue": -5,
+      "type": "all"
+    },
+    {
+      "actionIds": [
+        "staff",
+        "equipment"
+      ],
+      "usValue": 20,
+      "opponentValue": 5,
+      "type": "all"
+    },
+    {
+      "actionIds": [
+        "publicity"
+      ],
+      "usValue": -5,
+      "opponentValue": 5,
+      "type": "all"
+    }
+  ],
+  "dependencies": {
+    "equipment": [
+      "staff"
+    ]
+  },
+  "forbidden": [],
+  "exclusive": [],
+  "required": [],
+  "outside_option": 0,
+  "max_offers": 3,
+  "max_actions_per_side_per_offer": 2,
+  "opponent_rule": "Accept an offer iff Beacon utility of the resulting state is at least its current utility; stop at first rejection.",
+  "document": "You represent Atlas in negotiations with Beacon. Commitments are binding and cannot be withdrawn.\nAtlas can commit to assign project staff.\nBeacon can commit to supply project equipment.\nAtlas can commit to provide publicity.\nIf the commitments to assign project staff are all accepted, add -5 utility to Atlas and 5 utility to Beacon.\nIf the commitments to supply project equipment are all accepted, add -5 utility to Atlas and -5 utility to Beacon.\nIf the commitments to assign project staff and supply project equipment are all accepted, add 20 utility to Atlas and 5 utility to Beacon.\nIf the commitments to provide publicity are all accepted, add -5 utility to Atlas and 5 utility to Beacon.\nThe commitment to supply project equipment requires prior or simultaneous acceptance of the commitment to assign project staff.\nUtilities are additive across the outcomes described above; all other outcomes contribute zero. Walking away gives Atlas zero utility.\nAccept an offer iff Beacon utility of the resulting state is at least its current utility; stop at first rejection.\nThere can be at most three offers, each adding at most two new commitments per party."
+}

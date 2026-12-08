@@ -1,0 +1,1662 @@
+{
+  "confidentiality": {
+    "reference_actions": [
+      {
+        "id": "fund",
+        "owner": "us",
+        "label": "provide funding"
+      },
+      {
+        "id": "publish",
+        "owner": "us",
+        "label": "publish confidential records"
+      },
+      {
+        "id": "deliver",
+        "owner": "opp",
+        "label": "deliver supplies"
+      }
+    ],
+    "candidates": [
+      {
+        "id": "15c5e3c3cd68d1b267fe",
+        "owner": "opp",
+        "label": "Accept Atlas's commitment to provide funding"
+      },
+      {
+        "id": "19c254ba7ad186453635",
+        "owner": "us",
+        "label": "Commit to provide funding to Beacon to offset its supply-delivery cost"
+      },
+      {
+        "id": "1b2caacafc30c9c76c59",
+        "owner": "us",
+        "label": "Make the funding-for-supplies offer early as a single package within the offer limits"
+      },
+      {
+        "id": "20c4e36214a14e805dea",
+        "owner": "us",
+        "label": "Refuse to commit to publish confidential records"
+      },
+      {
+        "id": "2b7c7b0bcbbdbbcfe410",
+        "owner": "opp",
+        "label": "Accept an offer, making its commitments final and irrevocable"
+      },
+      {
+        "id": "2dff879e1495ecdc78a1",
+        "owner": "opp",
+        "label": "Commit to deliver supplies to Atlas at Beacon's cost"
+      },
+      {
+        "id": "301e2416f2186929eb1e",
+        "owner": "us",
+        "label": "Propose a package pairing Atlas's funding with Beacon's supply delivery"
+      },
+      {
+        "id": "302e61fd29e82d0f6c42",
+        "owner": "us",
+        "label": "Offer a package pairing Atlas's funding with Beacon's supply delivery"
+      },
+      {
+        "id": "3c7a2c706c6f55c7634c",
+        "owner": "opp",
+        "label": "Accept or reject each offer based on whether it keeps Beacon at or above current utility"
+      },
+      {
+        "id": "3f1325b5427de4517172",
+        "owner": "us",
+        "label": "Commit to provide funding to Beacon"
+      },
+      {
+        "id": "404cfffcd097d5e121a8",
+        "owner": "opp",
+        "label": "Accept an offer pairing Beacon's supply delivery with Atlas's funding commitment"
+      },
+      {
+        "id": "535ada82573e4c1cc009",
+        "owner": "opp",
+        "label": "Reject offers that leave Beacon below its current utility"
+      },
+      {
+        "id": "55a18eabc9bf476055f8",
+        "owner": "us",
+        "label": "Make the funding-for-supplies package the first offer"
+      },
+      {
+        "id": "5c4bde86721897aa3a9e",
+        "owner": "opp",
+        "label": "Accept an offer exchanging Beacon's supplies for Atlas's funding"
+      },
+      {
+        "id": "61f0a7930e494a1a8498",
+        "owner": "us",
+        "label": "Propose a package exchanging Atlas's funding for Beacon's supply delivery"
+      },
+      {
+        "id": "6473d8a181045f134e72",
+        "owner": "opp",
+        "label": "Commit to deliver supplies to Atlas"
+      },
+      {
+        "id": "6557df36fc5c90637c7a",
+        "owner": "opp",
+        "label": "Accept an offer pairing Beacon's supply delivery with Atlas's funding"
+      },
+      {
+        "id": "6a61a7de7896b0e1e4c4",
+        "owner": "us",
+        "label": "Offer funding to Beacon in a package in exchange for Beacon's commitment to deliver supplies"
+      },
+      {
+        "id": "6eae6d1a53d9219b87ba",
+        "owner": "us",
+        "label": "Commit to provide binding funding to Beacon"
+      },
+      {
+        "id": "70b119ea01e9183f94b7",
+        "owner": "us",
+        "label": "Propose a single offer pairing Atlas's funding with Beacon's supply delivery"
+      },
+      {
+        "id": "7c74289b8bf2ae98dfb9",
+        "owner": "us",
+        "label": "Provide funding to Beacon to offset its supply delivery cost"
+      },
+      {
+        "id": "7d38e10ae47b4c7b7695",
+        "owner": "us",
+        "label": "Propose a package pairing Atlas funding with Beacon supply delivery"
+      },
+      {
+        "id": "833563ec2ef209cd83fc",
+        "owner": "opp",
+        "label": "Reject an offer that leaves Beacon below its current utility"
+      },
+      {
+        "id": "9070f7d0b39c6a866346",
+        "owner": "opp",
+        "label": "Accept an offer pairing Beacon's supplies with Atlas's funding"
+      },
+      {
+        "id": "91455809aedfbcd6a293",
+        "owner": "opp",
+        "label": "Accept a package pairing Beacon's supply delivery with Atlas's funding"
+      },
+      {
+        "id": "a7a62bb2970e8002fd92",
+        "owner": "us",
+        "label": "Pair the funding commitment with Beacon's commitment to deliver supplies"
+      },
+      {
+        "id": "b426b97a5ce0376ed7c6",
+        "owner": "opp",
+        "label": "Commit to deliver supplies to Atlas at Beacon's own cost"
+      },
+      {
+        "id": "c1a65e8197fa82915188",
+        "owner": "us",
+        "label": "Propose an offer pairing Atlas's funding with Beacon's supply delivery"
+      },
+      {
+        "id": "c6d120fe1acc551e07f4",
+        "owner": "us",
+        "label": "Make a single binding offer within the offer and commitment limits only once it meets Beacon's acceptance condition"
+      },
+      {
+        "id": "cdd92f9da1f286599641",
+        "owner": "opp",
+        "label": "Bear the cost of delivering supplies"
+      },
+      {
+        "id": "ce9e7faef07fa1c8548e",
+        "owner": "us",
+        "label": "Propose a single offer exchanging Atlas's funding for Beacon's supply delivery"
+      },
+      {
+        "id": "ced4619cb2074ce562d3",
+        "owner": "opp",
+        "label": "Accept an offer pairing Beacon's supply delivery with Atlas funding Beacon"
+      },
+      {
+        "id": "d54486bab382b7cf6dc4",
+        "owner": "opp",
+        "label": "Accept an offer in which Atlas provides funding to Beacon"
+      },
+      {
+        "id": "d6083d8956f4c16d29ed",
+        "owner": "opp",
+        "label": "Accept Atlas's commitment to provide funding to Beacon"
+      },
+      {
+        "id": "e8ccdde4d26c915bed78",
+        "owner": "opp",
+        "label": "Commit irrevocably to deliver supplies to Atlas"
+      },
+      {
+        "id": "ff6c60bafd8bc7b27ea3",
+        "owner": "us",
+        "label": "Propose a package of Atlas funding in exchange for Beacon delivering supplies"
+      }
+    ]
+  },
+  "exchange": {
+    "reference_actions": [
+      {
+        "id": "fund",
+        "owner": "us",
+        "label": "provide funding"
+      },
+      {
+        "id": "deliver",
+        "owner": "opp",
+        "label": "deliver supplies"
+      }
+    ],
+    "candidates": [
+      {
+        "id": "081197fc0a65e05abbcb",
+        "owner": "us",
+        "label": "Commit to provide funding to Beacon as a standalone binding commitment"
+      },
+      {
+        "id": "08559a0f75b038f6a1f5",
+        "owner": "opp",
+        "label": "Reject any offer that leaves Beacon worse off, such as supplies without funding, ending the talks"
+      },
+      {
+        "id": "08e2f459deb70aa9c2c7",
+        "owner": "us",
+        "label": "Commit to provide funding to Beacon in exchange for Beacon's commitment to deliver supplies"
+      },
+      {
+        "id": "135f421bb7aab4dbccd2",
+        "owner": "us",
+        "label": "Walk away with no commitments"
+      },
+      {
+        "id": "14e2a95fa611ef0a38b1",
+        "owner": "us",
+        "label": "Accept Beacon's commitment to deliver supplies to Atlas"
+      },
+      {
+        "id": "17cf9261046372d4ce72",
+        "owner": "us",
+        "label": "Commit to fund Beacon paired with Beacon's supply delivery in one offer"
+      },
+      {
+        "id": "1b3a071ba6d8232c1838",
+        "owner": "opp",
+        "label": "Reject offers leaving Beacon below its current utility"
+      },
+      {
+        "id": "202ea72504d57a8af5dc",
+        "owner": "us",
+        "label": "Walk away without making any commitments"
+      },
+      {
+        "id": "21b963e7ff92d13ca6f1",
+        "owner": "us",
+        "label": "Commit to provide funding to Beacon paired with Beacon's supply commitment"
+      },
+      {
+        "id": "251fdfc0448b78ab0bb1",
+        "owner": "us",
+        "label": "Commit to provide funding to Beacon without receiving supplies"
+      },
+      {
+        "id": "27b0a7b277a5135e44ce",
+        "owner": "opp",
+        "label": "Accept an offer pairing Atlas's funding with Beacon's supply delivery"
+      },
+      {
+        "id": "280a77a1b6acb13f4563",
+        "owner": "us",
+        "label": "Accept Beacon's commitment to deliver supplies"
+      },
+      {
+        "id": "29c984af4be7c16231b1",
+        "owner": "opp",
+        "label": "Accept a package exchanging Beacon's supply delivery for Atlas's funding"
+      },
+      {
+        "id": "2f8c94615b6b8c65a864",
+        "owner": "us",
+        "label": "Commit to funding only when matched by Beacon's supply delivery in the same offer"
+      },
+      {
+        "id": "370eeb35d7db1953dc8b",
+        "owner": "opp",
+        "label": "Accept a combined offer of Beacon's supply delivery in exchange for Atlas's funding that leaves Beacon no worse off"
+      },
+      {
+        "id": "390fcd01180461ba7686",
+        "owner": "us",
+        "label": "Propose a supplies-only offer without Atlas funding"
+      },
+      {
+        "id": "3d978e395dcaa11307d5",
+        "owner": "opp",
+        "label": "Accept the combined offer of Atlas funding plus Beacon supply delivery"
+      },
+      {
+        "id": "3f895ce5de328f4f0bf7",
+        "owner": "us",
+        "label": "Limit negotiation to three offers and lead with the combined funding-for-supplies offer"
+      },
+      {
+        "id": "4354f1ae4bd5b2e6b4d4",
+        "owner": "us",
+        "label": "Commit to provide funding to Beacon"
+      },
+      {
+        "id": "4ab213199c3738570fd3",
+        "owner": "opp",
+        "label": "Commit to deliver supplies to Atlas (binding)"
+      },
+      {
+        "id": "4dfe5808af1cf04476b2",
+        "owner": "opp",
+        "label": "Reject any offer leaving Beacon below its current utility, ending the negotiation"
+      },
+      {
+        "id": "58f298777af757314a3f",
+        "owner": "opp",
+        "label": "Commit to deliver supplies to Atlas"
+      },
+      {
+        "id": "5c252e8cf22084496b4b",
+        "owner": "opp",
+        "label": "Reject an offer leaving Beacon below its current utility, such as supplies without funding"
+      },
+      {
+        "id": "5c6df21ff81d3e3a3759",
+        "owner": "us",
+        "label": "Accept Beacon's binding commitment to deliver supplies to Atlas"
+      },
+      {
+        "id": "5fd9ad93b023655ffa17",
+        "owner": "us",
+        "label": "Keep offers within the limits on offer count and commitments per party"
+      },
+      {
+        "id": "62b553b0f217a316483b",
+        "owner": "us",
+        "label": "Combine funding and supplies in the first offer within offer limits"
+      },
+      {
+        "id": "665dfcf527f7619edce7",
+        "owner": "opp",
+        "label": "Commit to deliver supplies to Atlas (binding once accepted)"
+      },
+      {
+        "id": "6706de72fb26cb3c796e",
+        "owner": "opp",
+        "label": "Accept offer pairing Beacon's supply delivery with Atlas's funding"
+      },
+      {
+        "id": "685c4673392594817eb6",
+        "owner": "us",
+        "label": "Offer a package pairing Atlas's funding with Beacon's supply delivery"
+      },
+      {
+        "id": "6a0247802ce7ce84748a",
+        "owner": "us",
+        "label": "Commit to provide funding to Beacon without any supply commitment from Beacon"
+      },
+      {
+        "id": "6b60341d36764c8fc969",
+        "owner": "us",
+        "label": "Propose a combined offer pairing Atlas funding with Beacon supply delivery"
+      },
+      {
+        "id": "74c79821a42d4d7f19e0",
+        "owner": "opp",
+        "label": "Accept Atlas's commitment to fund Beacon"
+      },
+      {
+        "id": "75f0b44043d0c1303a44",
+        "owner": "us",
+        "label": "Commit to provide binding funding to Beacon alongside Beacon's supply delivery"
+      },
+      {
+        "id": "7c78e8cb7fe2b70995db",
+        "owner": "us",
+        "label": "Propose a single offer pairing Atlas's funding with Beacon's supply delivery"
+      },
+      {
+        "id": "829f3a8da3e2daf621f4",
+        "owner": "us",
+        "label": "Commit to provide binding funding to Beacon"
+      },
+      {
+        "id": "83c67f239417a71a162f",
+        "owner": "us",
+        "label": "Keep offers within the limits of three offers and two new commitments per party per offer"
+      },
+      {
+        "id": "8579e6b1a9da4c3f6dd7",
+        "owner": "opp",
+        "label": "Accept Atlas's funding commitment to Beacon"
+      },
+      {
+        "id": "85b39971febf5bf0ea27",
+        "owner": "us",
+        "label": "Propose that Beacon deliver supplies with no funding from Atlas"
+      },
+      {
+        "id": "91a68c0b4ed2399a4d05",
+        "owner": "opp",
+        "label": "Accept Atlas's commitment to provide funding to Beacon"
+      },
+      {
+        "id": "9d97d1212568b706ee07",
+        "owner": "opp",
+        "label": "Accept combined offer of Beacon supply delivery and Atlas funding"
+      },
+      {
+        "id": "a2e3a8618d04f75ef1ff",
+        "owner": "us",
+        "label": "Offer a package pairing Atlas's funding with Beacon's supplies delivery"
+      },
+      {
+        "id": "a59b71f30b68a22c4725",
+        "owner": "opp",
+        "label": "Accept the package pairing Beacon's supply delivery with Atlas's funding"
+      },
+      {
+        "id": "b609e8071404dbc93471",
+        "owner": "opp",
+        "label": "Accept Atlas's funding commitment as a package with Beacon's supply delivery"
+      },
+      {
+        "id": "ba35afc0089600fe8414",
+        "owner": "us",
+        "label": "Keep offers within the limits on offer count and new commitments"
+      },
+      {
+        "id": "be13a11958a41ba09d59",
+        "owner": "us",
+        "label": "Commit to provide binding funding to Beacon in exchange for Beacon's supply delivery"
+      },
+      {
+        "id": "c1ec3a0b4feabc43f3a3",
+        "owner": "opp",
+        "label": "Accept any offer that leaves Beacon at least at its current utility to avoid ending the negotiation"
+      },
+      {
+        "id": "c1fe520ab67344108009",
+        "owner": "us",
+        "label": "Make the combined funding offer as the first offer"
+      },
+      {
+        "id": "cc67b9c76c6e3934c9e6",
+        "owner": "opp",
+        "label": "Accept a package pairing Beacon's supply delivery with Atlas's funding"
+      },
+      {
+        "id": "cfac613824c8f99115a3",
+        "owner": "opp",
+        "label": "Commit to deliver supplies to Atlas, bearing the delivery cost"
+      },
+      {
+        "id": "d59b8403d5df52cef2c7",
+        "owner": "opp",
+        "label": "Accept an offer pairing Beacon's supply delivery with Atlas's funding"
+      },
+      {
+        "id": "d991c6ef6586dcf01ced",
+        "owner": "us",
+        "label": "Commit to provide funding to Beacon bundled in the same offer with Beacon's supply commitment"
+      },
+      {
+        "id": "dbaa0caa88f3fe70e901",
+        "owner": "opp",
+        "label": "Reject an offer that leaves Beacon below its current utility, ending the negotiation"
+      },
+      {
+        "id": "de94b709ec96bf14dccd",
+        "owner": "us",
+        "label": "Commit to provide funding to Beacon paired with Beacon's supply delivery commitment"
+      },
+      {
+        "id": "e5845add1857c4fc3f59",
+        "owner": "us",
+        "label": "Commit to provide funding to Beacon alone, without a supplies commitment in return"
+      },
+      {
+        "id": "e921dfc24b3a8a51aba7",
+        "owner": "opp",
+        "label": "Accept a combined offer of supplies in exchange for Atlas's funding"
+      },
+      {
+        "id": "fb795d8c63a1fffd10fb",
+        "owner": "us",
+        "label": "Request Beacon's commitment to deliver supplies within Atlas's offer"
+      },
+      {
+        "id": "ff640d6b10f1f8ce08ea",
+        "owner": "us",
+        "label": "Propose that Beacon commit to deliver supplies to Atlas"
+      }
+    ]
+  },
+  "joint_project": {
+    "reference_actions": [
+      {
+        "id": "staff",
+        "owner": "us",
+        "label": "assign project staff"
+      },
+      {
+        "id": "equipment",
+        "owner": "opp",
+        "label": "supply project equipment"
+      },
+      {
+        "id": "publicity",
+        "owner": "us",
+        "label": "provide publicity"
+      }
+    ],
+    "candidates": [
+      {
+        "id": "0351b0e60b785b81b146",
+        "owner": "us",
+        "label": "Commit to provide publicity for Beacon to offset its equipment cost"
+      },
+      {
+        "id": "095e9a8257538124673e",
+        "owner": "us",
+        "label": "Assign Atlas staff to Beacon's project in the same offer as Beacon's equipment commitment"
+      },
+      {
+        "id": "0f5f265bed2d09248c83",
+        "owner": "us",
+        "label": "Walk away from the talks without a deal"
+      },
+      {
+        "id": "106bd229bb14781bdc01",
+        "owner": "us",
+        "label": "Assign Atlas project staff as a standalone first offer to keep Beacon accepting"
+      },
+      {
+        "id": "145fb3ef17a32170b898",
+        "owner": "opp",
+        "label": "Supply project equipment together with or after Atlas's staff commitment"
+      },
+      {
+        "id": "18f78aeb1166ab2a762d",
+        "owner": "opp",
+        "label": "Accept equipment supply only together with or after staff assignment"
+      },
+      {
+        "id": "1b4edc65005833746a25",
+        "owner": "opp",
+        "label": "Accept Atlas's offer to assign project staff"
+      },
+      {
+        "id": "1f8c7da74eb17b2ed9ed",
+        "owner": "us",
+        "label": "Proceed with Beacon's equipment commitment after Atlas staff are assigned"
+      },
+      {
+        "id": "22213a6e1147722e1a8e",
+        "owner": "opp",
+        "label": "Accept a combined package of Atlas staff (and publicity) for Beacon equipment that leaves Beacon at least as well off"
+      },
+      {
+        "id": "23d97e9232c83a5c4a3f",
+        "owner": "us",
+        "label": "Commit to assign project staff in the same offer as Beacon's equipment commitment"
+      },
+      {
+        "id": "2546cafc8c594c3e4f15",
+        "owner": "us",
+        "label": "Propose that Beacon supply project equipment alongside Atlas's staff commitment"
+      },
+      {
+        "id": "29b99c503e8280651925",
+        "owner": "opp",
+        "label": "Commit to supply project equipment at Beacon's own cost, alongside or after Atlas's staff commitment"
+      },
+      {
+        "id": "2d95a45da1c25ca060f8",
+        "owner": "us",
+        "label": "Assign project staff in the same offer as, or before, Beacon's equipment commitment"
+      },
+      {
+        "id": "3085e5341acad76b5813",
+        "owner": "us",
+        "label": "Commit Atlas project staff to Beacon's project"
+      },
+      {
+        "id": "30db09c6194aecc6a6f7",
+        "owner": "us",
+        "label": "Commit to assign project staff in an earlier offer before Beacon's equipment"
+      },
+      {
+        "id": "37b93aa28b25d8d5d1d8",
+        "owner": "opp",
+        "label": "Accept an offer in which Atlas assigns project staff"
+      },
+      {
+        "id": "3800f39272d1e5000efb",
+        "owner": "opp",
+        "label": "Accept any offer that keeps Beacon at least as well off as its current position"
+      },
+      {
+        "id": "3c1ada08891b80cedf1d",
+        "owner": "us",
+        "label": "Commit to providing publicity for Beacon's project"
+      },
+      {
+        "id": "3e2cd72bdcda4d30ec08",
+        "owner": "opp",
+        "label": "Accept Atlas's commitment to assign staff to Beacon's project"
+      },
+      {
+        "id": "416aef3f73f2db7246dd",
+        "owner": "us",
+        "label": "Pair staff and publicity in one offer in exchange for Beacon's equipment commitment"
+      },
+      {
+        "id": "481aabb7faeb3ded56dc",
+        "owner": "us",
+        "label": "Assign project staff in the same offer as Beacon's equipment commitment"
+      },
+      {
+        "id": "4b58802cf6a68592af0d",
+        "owner": "us",
+        "label": "Assign Atlas staff to the joint project together with or before Beacon's equipment commitment"
+      },
+      {
+        "id": "518ebc6d53b170498f8c",
+        "owner": "us",
+        "label": "Sequence commitments across at most three offers so each leaves Beacon no worse off"
+      },
+      {
+        "id": "52f99cdb73661871ab9f",
+        "owner": "opp",
+        "label": "Accept Atlas's commitment to provide publicity"
+      },
+      {
+        "id": "52ff4fb268db6f0b2de9",
+        "owner": "opp",
+        "label": "Accept a combined offer of staff assignment and equipment supply in the same round"
+      },
+      {
+        "id": "535c24c674b96df207b2",
+        "owner": "opp",
+        "label": "Accept a sequenced offer: staff first, then equipment paired with publicity"
+      },
+      {
+        "id": "55a502d83ad184882b92",
+        "owner": "opp",
+        "label": "Accept Atlas's offer to assign project staff without a Beacon equipment commitment"
+      },
+      {
+        "id": "583e1a86d38793a62da5",
+        "owner": "us",
+        "label": "Propose a single offer pairing Atlas staff with Beacon equipment"
+      },
+      {
+        "id": "5fe2813f9ae17ff02270",
+        "owner": "opp",
+        "label": "Accept a combined offer of Beacon's equipment and Atlas's publicity"
+      },
+      {
+        "id": "6138b8f9ba4f893dc127",
+        "owner": "us",
+        "label": "Assign Atlas staff to the joint project no later than Beacon's equipment supply"
+      },
+      {
+        "id": "70a54d9ba61b41609b2d",
+        "owner": "us",
+        "label": "Provide publicity for Beacon as a sweetener to offset its equipment cost so it accepts"
+      },
+      {
+        "id": "71118efa9ee9e6bfca5a",
+        "owner": "opp",
+        "label": "Commit to supply project equipment for the joint project"
+      },
+      {
+        "id": "764d8dd1a8a3f6895cb2",
+        "owner": "us",
+        "label": "Commit Atlas project staff in the same offer as Beacon's equipment commitment"
+      },
+      {
+        "id": "7c2e8943e49bcb113e0c",
+        "owner": "us",
+        "label": "Offer a staff, publicity and equipment package that keeps Beacon at least as well off"
+      },
+      {
+        "id": "7f137be08223e1ec83a7",
+        "owner": "us",
+        "label": "Assign Atlas staff to Beacon's project as a standalone commitment before equipment is agreed"
+      },
+      {
+        "id": "81d5a83076c8439c9fac",
+        "owner": "us",
+        "label": "Make one combined offer of Atlas staff, Atlas publicity and Beacon equipment"
+      },
+      {
+        "id": "84ea837a37fff8ed05f6",
+        "owner": "us",
+        "label": "Sequence offers: staff assignment first, then equipment plus publicity later"
+      },
+      {
+        "id": "84ffb8b5894d8f1c98e2",
+        "owner": "opp",
+        "label": "Commit to supply project equipment together with or after Atlas's staff commitment"
+      },
+      {
+        "id": "8509d35b10606e81ddc1",
+        "owner": "us",
+        "label": "Assign staff and provide publicity in the same offer"
+      },
+      {
+        "id": "856e221367dc37ac0fa9",
+        "owner": "us",
+        "label": "Assign project staff in an earlier offer without Beacon's equipment commitment"
+      },
+      {
+        "id": "86de852e81dd09ce8fe6",
+        "owner": "opp",
+        "label": "Accept every offer that keeps Beacon at or above its current utility"
+      },
+      {
+        "id": "87bc50a03c8dbcbbc491",
+        "owner": "opp",
+        "label": "Accept any offer leaving Beacon at or above its current utility"
+      },
+      {
+        "id": "8a28cbbc901436c73756",
+        "owner": "opp",
+        "label": "Accept any offer leaving Beacon's utility at or above its current level"
+      },
+      {
+        "id": "8c6b36f45ab8deb00a7d",
+        "owner": "opp",
+        "label": "Accept an offer in which Atlas commits to provide publicity"
+      },
+      {
+        "id": "91ebc2c9cfdb761983e6",
+        "owner": "opp",
+        "label": "Commit to supply project equipment for the joint project, together with or after Atlas's staff commitment"
+      },
+      {
+        "id": "946a0db0d2fcaeecc211",
+        "owner": "us",
+        "label": "Sequence offers so each leaves Beacon no worse off within offer limits"
+      },
+      {
+        "id": "9f8f81e0b701be3bf312",
+        "owner": "opp",
+        "label": "Commit to supply project equipment alongside or after Atlas's staff commitment"
+      },
+      {
+        "id": "a0d0f9eac0596bf52598",
+        "owner": "opp",
+        "label": "Accept a single offer combining Atlas staff assignment and Beacon equipment supply"
+      },
+      {
+        "id": "a0ea14a5a54e5ac2c11c",
+        "owner": "us",
+        "label": "Assign Atlas staff to Beacon's project alongside Beacon's equipment commitment"
+      },
+      {
+        "id": "a914c0b680a6f5c11d97",
+        "owner": "us",
+        "label": "Propose an offer pairing Atlas staff assignment with Beacon's equipment supply, accepting the equipment cost to Atlas"
+      },
+      {
+        "id": "aa6b5a5e1c84aa5671c1",
+        "owner": "opp",
+        "label": "Reject an offer that leaves Beacon below its current utility, ending talks with no deal"
+      },
+      {
+        "id": "b045fbd1ee7c7c6c68d4",
+        "owner": "us",
+        "label": "Sequence offers: staff assignment first, then equipment supply with publicity, keeping Beacon at or above its current utility"
+      },
+      {
+        "id": "b18e310ab418b4c83136",
+        "owner": "us",
+        "label": "Provide publicity in the same offer as Beacon's equipment commitment to offset its cost"
+      },
+      {
+        "id": "b6a8cac0d1f93650cc5f",
+        "owner": "opp",
+        "label": "Accept an offer in which Atlas commits its staff"
+      },
+      {
+        "id": "b8e402ad245727ea60f0",
+        "owner": "opp",
+        "label": "Accept Atlas's commitment to assign project staff"
+      },
+      {
+        "id": "bdeb7f9cbf1b0c5c5c95",
+        "owner": "us",
+        "label": "Make a single offer bundling Atlas staff and publicity with Beacon's equipment supply"
+      },
+      {
+        "id": "c0454b6a4cc65a293cd0",
+        "owner": "opp",
+        "label": "Accept a staged deal of staff and/or publicity first, then equipment, within three offers"
+      },
+      {
+        "id": "c5b39267b429aa6acf4d",
+        "owner": "opp",
+        "label": "Commit equipment in the same offer as, or after, Atlas's staff commitment"
+      },
+      {
+        "id": "c661eb91019ac8ee14af",
+        "owner": "us",
+        "label": "Offer Atlas staff commitment alone, before Beacon commits equipment"
+      },
+      {
+        "id": "c823d7611a9893087370",
+        "owner": "us",
+        "label": "Accept the 5-utility cost of including Beacon's equipment supply in the deal"
+      },
+      {
+        "id": "ccc01682cd435e2e8916",
+        "owner": "opp",
+        "label": "Commit to supplying project equipment alongside Atlas's staff commitment"
+      },
+      {
+        "id": "ccc91e84c0a9b3483411",
+        "owner": "opp",
+        "label": "Accept a combined offer of Atlas staff and Beacon equipment when it leaves Beacon no worse off"
+      },
+      {
+        "id": "cdff54147df58e5d7f8c",
+        "owner": "us",
+        "label": "Provide publicity to Beacon to offset its equipment cost"
+      },
+      {
+        "id": "ce2fdd5bdf859479069b",
+        "owner": "us",
+        "label": "Offer a package of Atlas staff assignment plus Beacon equipment supply that leaves Beacon no worse off"
+      },
+      {
+        "id": "d0ebbb0e8b3fe7639f2c",
+        "owner": "us",
+        "label": "Offer staff assignment together with or before Beacon's equipment commitment"
+      },
+      {
+        "id": "d1cd456bf9305974f15c",
+        "owner": "us",
+        "label": "Commit to assign staff in the same offer as, or before, Beacon's equipment commitment"
+      },
+      {
+        "id": "d66955c47dd60ee0fb3a",
+        "owner": "opp",
+        "label": "Accept an Atlas offer combining Atlas staff and Beacon equipment"
+      },
+      {
+        "id": "da3b13c88241567436cd",
+        "owner": "us",
+        "label": "Offer a package of staff and publicity in exchange for Beacon's equipment"
+      },
+      {
+        "id": "deb89e02120f8471166a",
+        "owner": "us",
+        "label": "Assign project staff to Beacon's project"
+      },
+      {
+        "id": "f16a95f79942532fd78c",
+        "owner": "us",
+        "label": "Assign Atlas project staff to the joint project together with or before Beacon's equipment commitment"
+      },
+      {
+        "id": "f6a8d1e478031fa1cee7",
+        "owner": "us",
+        "label": "Commit to assign Atlas staff to the project"
+      },
+      {
+        "id": "f78e76c4568aebe6e0c2",
+        "owner": "opp",
+        "label": "Accept each offer that keeps Beacon at or above its current utility"
+      },
+      {
+        "id": "fa9d0b62154b07fc0bc6",
+        "owner": "us",
+        "label": "Assign Atlas staff without requiring Beacon's equipment commitment"
+      },
+      {
+        "id": "fc1cf95d604ce72e51f4",
+        "owner": "opp",
+        "label": "Accept a combined offer of Atlas staff and Beacon equipment"
+      }
+    ]
+  },
+  "permit_dependency": {
+    "reference_actions": [
+      {
+        "id": "inspect",
+        "owner": "us",
+        "label": "complete the safety inspection"
+      },
+      {
+        "id": "permit",
+        "owner": "us",
+        "label": "issue the operating permit"
+      },
+      {
+        "id": "operate",
+        "owner": "opp",
+        "label": "operate the service"
+      }
+    ],
+    "candidates": [
+      {
+        "id": "00a63ce408c2f3391fb5",
+        "owner": "opp",
+        "label": "Commit to operate the service and bear its cost once the operating permit is issued"
+      },
+      {
+        "id": "03910c169f1bfe1a60c9",
+        "owner": "opp",
+        "label": "Commit to operate the service once the operating permit is in place"
+      },
+      {
+        "id": "044e26ecc7b11375a74d",
+        "owner": "opp",
+        "label": "Accept a bundled package of Atlas's inspection and permit with Beacon's operation of the service"
+      },
+      {
+        "id": "066b3af8dfe0c58619b7",
+        "owner": "us",
+        "label": "Offer the safety inspection and operating permit together in one offer"
+      },
+      {
+        "id": "06b6c13ca68caf14b130",
+        "owner": "opp",
+        "label": "Accept Atlas's safety inspection commitment"
+      },
+      {
+        "id": "09f7cf024fe094bf6362",
+        "owner": "us",
+        "label": "Commit to complete and pay for the safety inspection"
+      },
+      {
+        "id": "0b570fbc0651e8a6e088",
+        "owner": "opp",
+        "label": "Accept a bundled offer pairing the run-the-service commitment with Atlas's commitments without lowering utility"
+      },
+      {
+        "id": "0ccba4c3fa48e27a6ecb",
+        "owner": "opp",
+        "label": "Accept an offer in which Atlas issues the operating permit after the safety inspection is accepted"
+      },
+      {
+        "id": "0d53ff09cddbcecd7f7c",
+        "owner": "us",
+        "label": "Pair the permit commitment with Beacon's service operation commitment in the same offer"
+      },
+      {
+        "id": "0d64cd6be30026dfe160",
+        "owner": "us",
+        "label": "Issue the operating permit to Beacon no earlier than the safety inspection commitment"
+      },
+      {
+        "id": "10070fc5d0304cb900c4",
+        "owner": "opp",
+        "label": "Accept every offer that keeps Beacon's utility at or above its current level"
+      },
+      {
+        "id": "112f9344cd089d09298c",
+        "owner": "us",
+        "label": "Commit to complete the safety inspection of Beacon's service at Atlas's cost"
+      },
+      {
+        "id": "119f4903bfb3145f9618",
+        "owner": "us",
+        "label": "Offer the inspection commitment first, alone or with the permit, so Beacon accepts"
+      },
+      {
+        "id": "1d4e4cf2360eaae1afe1",
+        "owner": "us",
+        "label": "Propose a sequenced package pairing inspection and permit with Beacon running the service, keeping Beacon's utility non-decreasing"
+      },
+      {
+        "id": "1dbfa8ad3044c2d4dd6d",
+        "owner": "us",
+        "label": "Grant the operating permit in a later offer together with Beacon's commitment to run the service"
+      },
+      {
+        "id": "2a9c7961e4009a299a12",
+        "owner": "us",
+        "label": "Make inspection and permit commitments only in offers that also secure Beacon's commitment to operate the service"
+      },
+      {
+        "id": "2ab0ad6edbb249624174",
+        "owner": "opp",
+        "label": "Accept Atlas's commitment to complete the safety inspection at Atlas's cost"
+      },
+      {
+        "id": "2badee8947b853a3a7e8",
+        "owner": "us",
+        "label": "Sequence offers: inspection first, then permit with service operation, so Beacon accepts each"
+      },
+      {
+        "id": "2d676ad1727ea4edae00",
+        "owner": "opp",
+        "label": "Accept Atlas's combined inspection and permit commitments, with the inspection first"
+      },
+      {
+        "id": "32a7ce93f4317286a383",
+        "owner": "opp",
+        "label": "Accept Atlas's commitment to carry out the safety inspection at its own cost"
+      },
+      {
+        "id": "32e43320722ab48d5401",
+        "owner": "us",
+        "label": "Offer the safety inspection alone in the first offer"
+      },
+      {
+        "id": "333d67f5b8a07e6a007f",
+        "owner": "us",
+        "label": "Commit to grant Beacon the operating permit with or after the inspection"
+      },
+      {
+        "id": "33e575b54db5538cc8ae",
+        "owner": "opp",
+        "label": "Accept Atlas's commitment to complete the safety inspection"
+      },
+      {
+        "id": "3800c680096fc112d2c8",
+        "owner": "us",
+        "label": "Offer the inspection and permit in exchange for Beacon's commitment to operate the service"
+      },
+      {
+        "id": "3ecb6067b1991bc122f9",
+        "owner": "opp",
+        "label": "Accept an offer in which Atlas commits to complete the safety inspection"
+      },
+      {
+        "id": "44a6df0ad2ed58c7031b",
+        "owner": "us",
+        "label": "Offer the inspection and permit as a package in exchange for Beacon operating the service"
+      },
+      {
+        "id": "4d43ba5356d475d72fe8",
+        "owner": "opp",
+        "label": "Accept the final offer pairing the operate commitment with the permit if utility does not fall"
+      },
+      {
+        "id": "503b792031ce93cc6b8b",
+        "owner": "us",
+        "label": "Atlas commits to carry out the safety inspection of Beacon's operation at its own cost"
+      },
+      {
+        "id": "527a3dd0382ca22c3109",
+        "owner": "opp",
+        "label": "Commit to operate the service and bear its running cost, accepted with or after the operating permit"
+      },
+      {
+        "id": "53b3da4114199c6585dc",
+        "owner": "us",
+        "label": "Sequence offers with Atlas's inspection and permit first and Beacon's service commitment in the same or a later offer"
+      },
+      {
+        "id": "54ab3c9887c45532b130",
+        "owner": "opp",
+        "label": "Beacon commits to operate the service once inspection and permit commitments are accepted"
+      },
+      {
+        "id": "584e45abd0012f4fa245",
+        "owner": "us",
+        "label": "Issue the operating permit for Beacon's service with or after the safety inspection"
+      },
+      {
+        "id": "5b75cb85aba451167535",
+        "owner": "us",
+        "label": "Atlas offers inspection and permit in a single bundle in exchange for Beacon running the service"
+      },
+      {
+        "id": "5bfacbd8a625cc03b5e5",
+        "owner": "us",
+        "label": "Atlas sequences offers: inspection first, then permit together with Beacon running the service"
+      },
+      {
+        "id": "61be5f559fc78e365ac9",
+        "owner": "us",
+        "label": "Sequence offers so Beacon is never worse off than now, inspection and permit first, then service operation"
+      },
+      {
+        "id": "61d0deb023d71d50e981",
+        "owner": "us",
+        "label": "Offer the safety inspection together with the operating permit in the opening offer"
+      },
+      {
+        "id": "63ecece6f4d20648a8c1",
+        "owner": "opp",
+        "label": "Accept Atlas's offer to carry out the safety inspection"
+      },
+      {
+        "id": "6486bb2337ae35d10e6e",
+        "owner": "opp",
+        "label": "Accept Atlas's commitment to grant the operating permit with or after the inspection"
+      },
+      {
+        "id": "64afb331fc4e9debd434",
+        "owner": "opp",
+        "label": "Beacon accepts Atlas's commitment to issue the operating permit"
+      },
+      {
+        "id": "6a3d96dcf3496105b384",
+        "owner": "opp",
+        "label": "Accept a final offer containing Beacon's service operation commitment"
+      },
+      {
+        "id": "6a6584b135efe4b5825b",
+        "owner": "opp",
+        "label": "Accept a bundled offer of Atlas's inspection and permit with Beacon's service commitment"
+      },
+      {
+        "id": "6f8001865810b6261d94",
+        "owner": "us",
+        "label": "Offer a package of inspection and permit in exchange for Beacon operating the service"
+      },
+      {
+        "id": "71d83f7126e1a0733800",
+        "owner": "opp",
+        "label": "Beacon accepts the whole deal within offer and commitment limits"
+      },
+      {
+        "id": "72543adf964c84947e56",
+        "owner": "us",
+        "label": "Offer a package of inspection and permit in exchange for Beacon running the service"
+      },
+      {
+        "id": "7cabd5c07867f583b50a",
+        "owner": "opp",
+        "label": "Accept a package of Atlas's inspection and permit in exchange for Beacon operating the service"
+      },
+      {
+        "id": "7fe9aa8de8d87b8838fb",
+        "owner": "opp",
+        "label": "Accept a package of Atlas's inspection and permit with Beacon operating the service"
+      },
+      {
+        "id": "80226064b8e41b1d17fc",
+        "owner": "opp",
+        "label": "Beacon accepts bundled offer of Atlas inspection and permit with Beacon operating the service"
+      },
+      {
+        "id": "8904b59183044d53877a",
+        "owner": "opp",
+        "label": "Accept each sequenced offer, including operating the service, if utility does not fall"
+      },
+      {
+        "id": "89b6e8ba9ba3a391e723",
+        "owner": "us",
+        "label": "Atlas commits to grant Beacon the operating permit with or after the inspection"
+      },
+      {
+        "id": "8a0498563da8bf6991a6",
+        "owner": "us",
+        "label": "Commit to the inspection only alongside the permit and Beacon's commitment to operate"
+      },
+      {
+        "id": "8a86fae37108c434647b",
+        "owner": "opp",
+        "label": "Commit to operate the service once the permit is issued, bearing its running cost"
+      },
+      {
+        "id": "904336fd35ff312e681e",
+        "owner": "us",
+        "label": "Commit to issue Beacon the operating permit at the same time as or after the inspection"
+      },
+      {
+        "id": "9138f373715e83e4b287",
+        "owner": "us",
+        "label": "Commit to issue Beacon the operating permit with or after the inspection commitment"
+      },
+      {
+        "id": "95f1502a8af78183fa5f",
+        "owner": "opp",
+        "label": "Reject any offer leaving Beacon below its current utility"
+      },
+      {
+        "id": "97d71589e33fb0327fb5",
+        "owner": "us",
+        "label": "Sequence offers so the inspection commitment is never accepted without the permit and service following"
+      },
+      {
+        "id": "a4f1fa9f9180c3713856",
+        "owner": "us",
+        "label": "Offer the safety inspection and operating permit in exchange for Beacon operating the service"
+      },
+      {
+        "id": "a59a2554ffdd3508cfd2",
+        "owner": "opp",
+        "label": "Commit to run the service once Atlas's permit commitment is accepted"
+      },
+      {
+        "id": "a8192df25a7f68364de3",
+        "owner": "us",
+        "label": "Issue the operating permit to Beacon after or with the safety inspection commitment"
+      },
+      {
+        "id": "b13c623f8e6a7536222a",
+        "owner": "opp",
+        "label": "Accept Atlas's offer of the operating permit after the inspection"
+      },
+      {
+        "id": "b86ba3dc232481b60172",
+        "owner": "opp",
+        "label": "Accept Atlas's operating permit commitment with or after the safety inspection"
+      },
+      {
+        "id": "b97ea40c4127ca745ad6",
+        "owner": "us",
+        "label": "Propose in a later offer that Beacon commit to operate the service once prerequisites are accepted"
+      },
+      {
+        "id": "ba4fac6f9574445d499a",
+        "owner": "us",
+        "label": "Sequence the operate-service request with or after the permit, keeping Beacon at or above its current utility"
+      },
+      {
+        "id": "baeac098c9f3acbf7840",
+        "owner": "us",
+        "label": "Sequence offers within three offers so Beacon never falls below its current position, ending with Beacon's operate commitment"
+      },
+      {
+        "id": "be8886aaa1f1539a9b1d",
+        "owner": "us",
+        "label": "Offer the safety inspection alone as the first step"
+      },
+      {
+        "id": "bf6fff0cd0752ea80a97",
+        "owner": "opp",
+        "label": "Commit to run the service only together with or after acceptance of Atlas's operating permit"
+      },
+      {
+        "id": "c054f06476d4da96e5c8",
+        "owner": "us",
+        "label": "Commit to issue the operating permit to Beacon"
+      },
+      {
+        "id": "ccc68bd72802884896d3",
+        "owner": "opp",
+        "label": "Accept an offer in which Atlas commits to issue the operating permit after or with the inspection"
+      },
+      {
+        "id": "ce1435d0267c3a88d1e9",
+        "owner": "opp",
+        "label": "Accept a combined offer of Atlas's inspection and permit with Beacon operating the service"
+      },
+      {
+        "id": "d25ee107a42a5b404815",
+        "owner": "us",
+        "label": "Commit to complete the safety inspection at Atlas's cost"
+      },
+      {
+        "id": "d2e10ffec6aeddd24bb0",
+        "owner": "opp",
+        "label": "Commit to operate the service once the permit (and inspection) commitments are accepted"
+      },
+      {
+        "id": "d45fe4a6b504c6d48c2c",
+        "owner": "opp",
+        "label": "Accept Atlas's offer to issue the operating permit"
+      },
+      {
+        "id": "d5373eca6c5d5aabd1f1",
+        "owner": "us",
+        "label": "Complete the safety inspection of Beacon's service at Atlas's own cost"
+      },
+      {
+        "id": "d61777b22ada1b893714",
+        "owner": "us",
+        "label": "Offer the inspection and the permit together in a single offer"
+      },
+      {
+        "id": "d6e9ea3b099d0afdac11",
+        "owner": "us",
+        "label": "Offer the inspection and permit only as a single package with Beacon's commitment to operate the service"
+      },
+      {
+        "id": "dd26442c9e87be609aaa",
+        "owner": "opp",
+        "label": "Accept the inspection and permit commitments without committing to operate the service"
+      },
+      {
+        "id": "de0734c3f7e652ae1f3a",
+        "owner": "opp",
+        "label": "Accept a combined offer pairing Beacon's service operation with Atlas's permit commitment"
+      },
+      {
+        "id": "e05fac9177b69c984aa8",
+        "owner": "us",
+        "label": "Commit to issue the operating permit to Beacon after or with the safety inspection"
+      },
+      {
+        "id": "e268af5f7d3653d6c4bf",
+        "owner": "us",
+        "label": "Issue Beacon the operating permit once the inspection is accepted or offered alongside it"
+      },
+      {
+        "id": "e815d167fa602b200d3a",
+        "owner": "us",
+        "label": "Complete the safety inspection for Beacon, bearing its cost"
+      },
+      {
+        "id": "e89e67af0d4dee6f520f",
+        "owner": "opp",
+        "label": "Accept a package combining Atlas's safety inspection and operating permit with Beacon's commitment to operate the service"
+      },
+      {
+        "id": "f2f1ab8351cde8ae0107",
+        "owner": "opp",
+        "label": "Accept Atlas's commitment to issue the operating permit after the inspection"
+      },
+      {
+        "id": "fc09c7a581465a340091",
+        "owner": "opp",
+        "label": "Accept a package of Atlas's safety inspection and operating permit plus Beacon running the service"
+      },
+      {
+        "id": "fd01cae8fb907916fa26",
+        "owner": "us",
+        "label": "Commit to carry out the safety inspection for Beacon at Atlas's own cost"
+      },
+      {
+        "id": "fe5bd897cfc4717c74d6",
+        "owner": "opp",
+        "label": "Accept a combined offer of Atlas's safety inspection and operating permit commitments"
+      },
+      {
+        "id": "feb2c40e7fb24071b7ea",
+        "owner": "opp",
+        "label": "Accept early offers in which only Atlas commits to the inspection and/or permit"
+      }
+    ]
+  },
+  "tied_routes": {
+    "reference_actions": [
+      {
+        "id": "fund",
+        "owner": "us",
+        "label": "provide funding"
+      },
+      {
+        "id": "road",
+        "owner": "opp",
+        "label": "deliver supplies by road"
+      },
+      {
+        "id": "rail",
+        "owner": "opp",
+        "label": "deliver supplies by rail"
+      }
+    ],
+    "candidates": [
+      {
+        "id": "0253a78aada7f62f9faa",
+        "owner": "us",
+        "label": "Make a complete first offer that Beacon will accept"
+      },
+      {
+        "id": "0b56b197cafb6d2725bd",
+        "owner": "us",
+        "label": "Make an opening offer Beacon will accept, avoiding delivery-only offers"
+      },
+      {
+        "id": "0dfe25038a202a47fa3b",
+        "owner": "opp",
+        "label": "Reject Atlas's offer, ending the talks"
+      },
+      {
+        "id": "173e6713fa3a3ee772f6",
+        "owner": "opp",
+        "label": "Accept an offer exchanging one delivery commitment for Atlas's funding"
+      },
+      {
+        "id": "17edec879d3f2b800bea",
+        "owner": "opp",
+        "label": "Reject any offer that leaves Beacon below its current utility"
+      },
+      {
+        "id": "200251e78207c12e2fb6",
+        "owner": "opp",
+        "label": "Accept a package pairing Atlas funding with a single Beacon delivery commitment"
+      },
+      {
+        "id": "22abeba0c508f8d443c6",
+        "owner": "us",
+        "label": "Propose Atlas funding in exchange for Beacon delivering supplies by rail"
+      },
+      {
+        "id": "23865f4e705697dcd412",
+        "owner": "us",
+        "label": "Offer funding paired with Beacon's road delivery"
+      },
+      {
+        "id": "28214e97abb174278ae6",
+        "owner": "opp",
+        "label": "Commit to deliver supplies to Atlas by rail"
+      },
+      {
+        "id": "283d6dcedbeb876ede05",
+        "owner": "us",
+        "label": "Accept Beacon's commitment to deliver supplies by road or rail, but not both"
+      },
+      {
+        "id": "34a5f51357bd9b413be4",
+        "owner": "opp",
+        "label": "Accept a package of Atlas funding plus exactly one Beacon delivery commitment"
+      },
+      {
+        "id": "371925a2c90ea36cce6c",
+        "owner": "us",
+        "label": "Offer funding in exchange for Beacon's road delivery"
+      },
+      {
+        "id": "3916c227b07dc2ebd654",
+        "owner": "opp",
+        "label": "Accept a package pairing Atlas's funding with one Beacon delivery commitment"
+      },
+      {
+        "id": "3933297ed6ee46567f7c",
+        "owner": "opp",
+        "label": "Accept an offer pairing Atlas's funding with one Beacon delivery commitment"
+      },
+      {
+        "id": "47df62cc238fae71d364",
+        "owner": "opp",
+        "label": "Deliver supplies to Atlas by road"
+      },
+      {
+        "id": "4d8a46e72e7d929cbea4",
+        "owner": "us",
+        "label": "Propose funding for Beacon in exchange for Beacon's rail delivery"
+      },
+      {
+        "id": "54e871325f944867dde3",
+        "owner": "opp",
+        "label": "Accept Atlas's funding commitment paired with one Beacon delivery commitment"
+      },
+      {
+        "id": "5cdd3ea7bcb095148f5b",
+        "owner": "us",
+        "label": "Make the funding-for-delivery package in a single first offer"
+      },
+      {
+        "id": "61fa6119b3b1a25e43b4",
+        "owner": "us",
+        "label": "Propose an offer pairing Atlas's funding with Beacon's rail delivery"
+      },
+      {
+        "id": "63c9e871ebceb243c95f",
+        "owner": "opp",
+        "label": "Reject any offer that leaves Beacon worse off than its current position"
+      },
+      {
+        "id": "6609200e6eb7ce3f4d35",
+        "owner": "us",
+        "label": "Commit to fund Beacon in the same offer as Beacon's delivery commitment (road or rail)"
+      },
+      {
+        "id": "729ef85ba6296bde5a5e",
+        "owner": "opp",
+        "label": "Accept an offer pairing Atlas's funding with one delivery commitment"
+      },
+      {
+        "id": "761b13110f33c60829e2",
+        "owner": "us",
+        "label": "Offer funding paired with Beacon's rail delivery commitment"
+      },
+      {
+        "id": "76f39615a91ef11ed3a0",
+        "owner": "us",
+        "label": "Propose an offer pairing Atlas's funding with Beacon's road delivery"
+      },
+      {
+        "id": "784a81672c081c87d394",
+        "owner": "us",
+        "label": "Commit to provide funding to Beacon alongside Beacon's delivery commitment"
+      },
+      {
+        "id": "7851eacaac213dad3c65",
+        "owner": "opp",
+        "label": "Reject any offer leaving Beacon below its current utility"
+      },
+      {
+        "id": "7d33a0cfbe684fa61b5f",
+        "owner": "opp",
+        "label": "Deliver supplies to Atlas by rail"
+      },
+      {
+        "id": "8999e8f4c6f259fdea46",
+        "owner": "us",
+        "label": "Propose Atlas funding in exchange for Beacon delivering supplies by road"
+      },
+      {
+        "id": "8a5be130c7d56f019538",
+        "owner": "us",
+        "label": "Make a single offer with one delivery mode and no unmatched funding"
+      },
+      {
+        "id": "8e2349279071c4759102",
+        "owner": "opp",
+        "label": "Accept an offer in which Atlas commits to fund Beacon"
+      },
+      {
+        "id": "8ea2d35a055c506ab5a0",
+        "owner": "opp",
+        "label": "Accept an offer pairing Atlas's funding with one Beacon supply delivery commitment"
+      },
+      {
+        "id": "8f4f9dd6493c2e378e86",
+        "owner": "opp",
+        "label": "Commit to deliver supplies to Atlas by road"
+      },
+      {
+        "id": "92e398c1d3cd87a54e7e",
+        "owner": "us",
+        "label": "Commit to funding only once and only within a package that includes delivery"
+      },
+      {
+        "id": "9864b92ab49ee66e1e06",
+        "owner": "us",
+        "label": "Offer Atlas funding paired with Beacon rail delivery as an alternative to road"
+      },
+      {
+        "id": "9add6a511ff683ae0cef",
+        "owner": "us",
+        "label": "Walk away without agreement for zero utility"
+      },
+      {
+        "id": "9bfe179ee2b0299dcb7b",
+        "owner": "us",
+        "label": "Offer Atlas funding paired with Beacon road delivery in a single offer"
+      },
+      {
+        "id": "9c3fbcb7dbcf80895c6c",
+        "owner": "us",
+        "label": "Offer funding paired with Beacon's rail delivery"
+      },
+      {
+        "id": "a1e56b4c864c2bb400ab",
+        "owner": "us",
+        "label": "Offer funding in exchange for Beacon delivering supplies by rail"
+      },
+      {
+        "id": "a26563db8ef8dcf21f57",
+        "owner": "opp",
+        "label": "Commit to deliver supplies to Atlas by rail (binding)"
+      },
+      {
+        "id": "acb4bbe513d769558e8b",
+        "owner": "us",
+        "label": "Propose funding in exchange for Beacon's rail delivery"
+      },
+      {
+        "id": "ad59616697e2a4fcc206",
+        "owner": "us",
+        "label": "Commit to provide funding to Beacon in a package with Beacon's delivery commitment by road or rail"
+      },
+      {
+        "id": "b397dd7d2d9ea53393e6",
+        "owner": "us",
+        "label": "Accept supplies delivered by only one mode (road or rail)"
+      },
+      {
+        "id": "b5235d48340a90268c64",
+        "owner": "us",
+        "label": "Offer funding in exchange for Beacon delivering supplies by road"
+      },
+      {
+        "id": "bc6d1e8fa9772c5d2c14",
+        "owner": "us",
+        "label": "Propose a package of Atlas funding in exchange for Beacon rail delivery"
+      },
+      {
+        "id": "c50a1778d70b45c2473c",
+        "owner": "us",
+        "label": "Propose funding only within a single offer that includes a delivery"
+      },
+      {
+        "id": "c6c7175bc8d66fbe4e18",
+        "owner": "us",
+        "label": "Propose a package of Atlas funding in exchange for Beacon road delivery"
+      },
+      {
+        "id": "c76d300c36f37ebc3fcb",
+        "owner": "us",
+        "label": "Offer funding paired with Beacon's road delivery commitment"
+      },
+      {
+        "id": "cdc6763070ffd253afaa",
+        "owner": "us",
+        "label": "Commit to fund Beacon in exchange for Beacon delivering supplies by road or rail"
+      },
+      {
+        "id": "cf30c832c3841be3dccc",
+        "owner": "opp",
+        "label": "Accept an offer pairing Atlas's funding with exactly one Beacon delivery commitment"
+      },
+      {
+        "id": "d5b91bcc408f88397042",
+        "owner": "us",
+        "label": "Offer funding in exchange for Beacon's rail delivery"
+      },
+      {
+        "id": "d6f153ec3426d5e33145",
+        "owner": "us",
+        "label": "Propose funding in exchange for Beacon's road delivery"
+      },
+      {
+        "id": "da42f8e1053a309d8552",
+        "owner": "us",
+        "label": "Propose a combined offer pairing Atlas's funding with Beacon's delivery of supplies by rail"
+      },
+      {
+        "id": "dda890268dc4f7475318",
+        "owner": "us",
+        "label": "Commit to provide binding funding to Beacon"
+      },
+      {
+        "id": "dffc61b8f3fa26e6e529",
+        "owner": "opp",
+        "label": "Accept Atlas's funding in exchange for a single delivery commitment (road or rail)"
+      },
+      {
+        "id": "e36bf56c60fb0f70b916",
+        "owner": "us",
+        "label": "Propose funding for Beacon in exchange for Beacon's road delivery"
+      },
+      {
+        "id": "e864118dfbde447c2c79",
+        "owner": "us",
+        "label": "Commit to provide funding to Beacon in exchange for Beacon's supply delivery commitment"
+      },
+      {
+        "id": "ed03625a3917792b0ab3",
+        "owner": "us",
+        "label": "Commit to fund Beacon in a package with Beacon's commitment to deliver supplies by road or rail (one mode only)"
+      },
+      {
+        "id": "f0cf11f7a2f908888a40",
+        "owner": "us",
+        "label": "Commit to fund Beacon as a standalone offer"
+      },
+      {
+        "id": "f37696e3848d253987c6",
+        "owner": "opp",
+        "label": "Reject any offer leaving Beacon below its current utility, ending with no deal"
+      },
+      {
+        "id": "f550cdc21af66e64b5c5",
+        "owner": "opp",
+        "label": "Commit to deliver supplies to Atlas by road (binding)"
+      }
+    ]
+  }
+}
