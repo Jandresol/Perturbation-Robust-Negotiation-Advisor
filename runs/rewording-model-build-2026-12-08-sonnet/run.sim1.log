@@ -1,0 +1,67 @@
+builds: 1 baseline + 3 same-text + 3 reworded; about 33 builder calls each (~231 total, fewer with cache hits) + one rewording call per cited fact and level
+Traceback (most recent call last):
+  File "/Users/vedantsandhu/Desktop/Fall2026/COMPSCI2822R/Perturbation-Robust-Negotiation-Advisor/scripts/compare_games.py", line 91, in <module>
+    main()
+    ~~~~^^
+  File "/Users/vedantsandhu/Desktop/Fall2026/COMPSCI2822R/Perturbation-Robust-Negotiation-Advisor/scripts/compare_games.py", line 65, in main
+    builds, records = compare.run(facts, {"us": args.us, "opp": args.opp}, {"id": card.stem, "text": card.read_text()}, cfg)
+                      ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/vedantsandhu/Desktop/Fall2026/COMPSCI2822R/Perturbation-Robust-Negotiation-Advisor/negotiator/game/compare.py", line 96, in run
+    accepted, records = reword_facts(cited, cfg, c["levels"], per_level)
+                        ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/vedantsandhu/Desktop/Fall2026/COMPSCI2822R/Perturbation-Robust-Negotiation-Advisor/negotiator/game/compare.py", line 49, in reword_facts
+    list(pool.map(lambda job: operators.reword("paraphrase_fact", job[0], job[1], 1, rcfg["llm"], job[2]),
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                  [(f["text"], level, rcfg["seed"] + i) for f in facts for level in levels for i in range(per_level)]))
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/miniconda3/lib/python3.14/concurrent/futures/_base.py", line 645, in result_iterator
+    yield _result_or_cancel(fs.pop())
+          ~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "/opt/miniconda3/lib/python3.14/concurrent/futures/_base.py", line 312, in _result_or_cancel
+    return fut.result(timeout)
+           ~~~~~~~~~~^^^^^^^^^
+  File "/opt/miniconda3/lib/python3.14/concurrent/futures/_base.py", line 454, in result
+    return self.__get_result()
+           ~~~~~~~~~~~~~~~~~^^
+  File "/opt/miniconda3/lib/python3.14/concurrent/futures/_base.py", line 396, in __get_result
+    raise self._exception
+  File "/opt/miniconda3/lib/python3.14/concurrent/futures/thread.py", line 86, in run
+    result = ctx.run(self.task)
+  File "/opt/miniconda3/lib/python3.14/concurrent/futures/thread.py", line 73, in run
+    return fn(*args, **kwargs)
+  File "/Users/vedantsandhu/Desktop/Fall2026/COMPSCI2822R/Perturbation-Robust-Negotiation-Advisor/negotiator/game/compare.py", line 49, in <lambda>
+    list(pool.map(lambda job: operators.reword("paraphrase_fact", job[0], job[1], 1, rcfg["llm"], job[2]),
+                              ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/vedantsandhu/Desktop/Fall2026/COMPSCI2822R/Perturbation-Robust-Negotiation-Advisor/negotiator/reword/operators.py", line 38, in reword
+    data, meta = llm.complete_json(
+                 ~~~~~~~~~~~~~~~~~^
+        prompt, _SCHEMA, model=llm_cfg["model"], base_url=llm_cfg["base_url"],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        effort=llm_cfg["effort"],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^
+        max_tokens=llm_cfg["max_tokens"], seed=seed,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/vedantsandhu/Desktop/Fall2026/COMPSCI2822R/Perturbation-Robust-Negotiation-Advisor/negotiator/llm.py", line 146, in complete_json
+    data, served = _complete(prompt, schema, model, effort, max_tokens, base_url,
+                   ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                             **({"system": system} if system else {}))
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/vedantsandhu/Desktop/Fall2026/COMPSCI2822R/Perturbation-Robust-Negotiation-Advisor/negotiator/llm.py", line 86, in _complete
+    response = _get_client(base_url).messages.create(
+        model=model,
+    ...<3 lines>...
+        **extra,
+    )
+  File "/Users/vedantsandhu/Desktop/Fall2026/COMPSCI2822R/Perturbation-Robust-Negotiation-Advisor/.venv/lib/python3.14/site-packages/anthropic/_utils/_utils.py", line 294, in wrapper
+    return func(*args, **kwargs)
+  File "/Users/vedantsandhu/Desktop/Fall2026/COMPSCI2822R/Perturbation-Robust-Negotiation-Advisor/.venv/lib/python3.14/site-packages/anthropic/resources/messages/messages.py", line 1043, in create
+    timeout = self._client._calculate_nonstreaming_timeout(
+        max_tokens, MODEL_NONSTREAMING_TOKENS.get(model, None)
+    )
+  File "/Users/vedantsandhu/Desktop/Fall2026/COMPSCI2822R/Perturbation-Robust-Negotiation-Advisor/.venv/lib/python3.14/site-packages/anthropic/_base_client.py", line 860, in _calculate_nonstreaming_timeout
+    raise ValueError(
+    ...<2 lines>...
+    )
+ValueError: Streaming is required for operations that may take longer than 10 minutes. See https://platform.claude.com/docs/en/cli-sdks-libraries/sdks/python#long-requests for more details

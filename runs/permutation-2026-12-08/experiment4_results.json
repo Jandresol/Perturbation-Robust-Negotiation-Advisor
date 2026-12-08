@@ -1,0 +1,154 @@
+{
+  "packages": {
+    "sim1": {
+      "shuffles": 20,
+      "distinct_shuffle_games": 1,
+      "fact_rewrites": 63,
+      "top_plan_equals_seed0": {
+        "same_text": 0,
+        "same_text_of": 4,
+        "reworded": 0,
+        "reworded_of": 63
+      }
+    },
+    "sim2": {
+      "shuffles": 20,
+      "distinct_shuffle_games": 1,
+      "fact_rewrites": 51,
+      "top_plan_equals_seed0": {
+        "same_text": 0,
+        "same_text_of": 4,
+        "reworded": 0,
+        "reworded_of": 51
+      }
+    },
+    "sim3": {
+      "shuffles": 20,
+      "distinct_shuffle_games": 1,
+      "fact_rewrites": 2,
+      "top_plan_equals_seed0": {
+        "same_text": 0,
+        "same_text_of": 4,
+        "reworded": 0,
+        "reworded_of": 2
+      }
+    },
+    "sim4": {
+      "shuffles": 20,
+      "distinct_shuffle_games": 1,
+      "fact_rewrites": 0
+    },
+    "sim5": {
+      "shuffles": 20,
+      "distinct_shuffle_games": 1,
+      "fact_rewrites": 0
+    }
+  },
+  "measures": {
+    "goal": {
+      "per_package": {
+        "sim1": {
+          "within_original": 0.5013705113944268,
+          "original_vs_reworded": 0.4961348076103413,
+          "extra": -0.005235703784085499,
+          "p_one_sided": 0.5611219439028049
+        },
+        "sim2": {
+          "within_original": 0.5260866292197265,
+          "original_vs_reworded": 0.5502750003908099,
+          "extra": 0.02418837117108341,
+          "p_one_sided": 0.21973901304934754
+        },
+        "sim3": {
+          "within_original": 0.592251362400163,
+          "original_vs_reworded": 0.5814688302840476,
+          "extra": -0.010782532116115351,
+          "p_one_sided": 0.5777711114444278
+        }
+      },
+      "extra": 0.0027233784236275205,
+      "p_one_sided": 0.4504774761261937,
+      "min_detectable": 0.03903500438888383,
+      "samples": 20000
+    },
+    "action": {
+      "per_package": {
+        "sim1": {
+          "within_original": 0.7420480429013712,
+          "original_vs_reworded": 0.7759330768496906,
+          "extra": 0.03388503394831943,
+          "p_one_sided": 0.13609319534023298
+        },
+        "sim2": {
+          "within_original": 0.7274406604747162,
+          "original_vs_reworded": 0.7436204389814843,
+          "extra": 0.016179778506768105,
+          "p_one_sided": 0.2868356582170891
+        },
+        "sim3": {
+          "within_original": 0.8223729778992936,
+          "original_vs_reworded": 0.8073084225715805,
+          "extra": -0.015064555327713114,
+          "p_one_sided": 0.6223688815559222
+        }
+      },
+      "extra": 0.011666752375791475,
+      "p_one_sided": 0.2821358932053397,
+      "min_detectable": 0.035470993588728926,
+      "samples": 20000
+    },
+    "top_plan": {
+      "per_package": {
+        "sim1": {
+          "within_original": 0.7661297852474324,
+          "original_vs_reworded": 0.8252829315520971,
+          "extra": 0.05915314630466473,
+          "p_one_sided": 0.052597370131493425
+        },
+        "sim2": {
+          "within_original": 0.7699666999667001,
+          "original_vs_reworded": 0.800114827982475,
+          "extra": 0.030148128015774933,
+          "p_one_sided": 0.17559122043897804
+        },
+        "sim3": {
+          "within_original": 0.8323560125804708,
+          "original_vs_reworded": 0.8138067595459237,
+          "extra": -0.01854925303454702,
+          "p_one_sided": 0.5252737363131843
+        }
+      },
+      "extra": 0.023584007095297548,
+      "p_one_sided": 0.17804109794510276,
+      "min_detectable": 0.04618771565493058,
+      "samples": 20000
+    },
+    "regret": {
+      "per_package": {
+        "sim1": {
+          "within_original": 0.2969283950617284,
+          "original_vs_reworded": 0.33229234103601885,
+          "extra": 0.035363945974290434,
+          "p_one_sided": 0.1471926403679816
+        },
+        "sim2": {
+          "within_original": 0.22626487154001387,
+          "original_vs_reworded": 0.2734618528253294,
+          "extra": 0.04719698128531555,
+          "p_one_sided": 0.14749262536873156
+        },
+        "sim3": {
+          "within_original": 0.4676115803650749,
+          "original_vs_reworded": 0.553626978135914,
+          "extra": 0.08601539777083911,
+          "p_one_sided": 0.09139543022848858
+        }
+      },
+      "extra": 0.0561921083434817,
+      "p_one_sided": 0.011449427528623568,
+      "min_detectable": 0.04262771787487597,
+      "samples": 20000
+    }
+  },
+  "spent": 0.0
+}

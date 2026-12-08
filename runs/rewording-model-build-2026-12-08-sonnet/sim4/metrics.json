@@ -1,0 +1,206 @@
+{
+  "alpha": 0.9,
+  "best_u_bar_overall": 0.47581507174674875,
+  "good_plans_overall": 6,
+  "conditions": {
+    "same-text": {
+      "builds": 3,
+      "action_similarity": 0.7733080784479777,
+      "goal_similarity": 0.8299121459325155,
+      "action_clusters": 24,
+      "g_us_l1": 0.07317073170731707,
+      "top_plan_agreement": 0.0,
+      "distinct_top_plans": 3,
+      "effective_top_plans": 2.9999999999999996,
+      "top_plan_jaccard": 0.8397435897435898,
+      "top_plan_u_bar": 0.41806306185188175,
+      "top_plan_worst": 0.18434343434343434,
+      "top_plans_crossing_lines": 0.6666666666666666,
+      "solver_plans_rejected": 0.0,
+      "distinct_plans": 8,
+      "accumulation": [
+        4,
+        5,
+        8
+      ],
+      "best_u_bar": 0.4266020228908428,
+      "good_plans": 0,
+      "novel_good_plans": 0
+    },
+    "reworded": {
+      "builds": 3,
+      "action_similarity": 0.7545433541138967,
+      "goal_similarity": 0.8182979623476664,
+      "action_clusters": 28,
+      "g_us_l1": 0.09558823529411764,
+      "top_plan_agreement": 0.0,
+      "distinct_top_plans": 3,
+      "effective_top_plans": 2.9999999999999996,
+      "top_plan_jaccard": 0.887962962962963,
+      "top_plan_u_bar": 0.43425692894636997,
+      "top_plan_worst": 0.2492784992784993,
+      "top_plans_crossing_lines": 1.0,
+      "solver_plans_rejected": 0.0,
+      "distinct_plans": 10,
+      "accumulation": [
+        2,
+        7,
+        10
+      ],
+      "best_u_bar": 0.47581507174674875,
+      "good_plans": 5,
+      "novel_good_plans": 5
+    }
+  },
+  "baseline": {
+    "actions": 12,
+    "goals": 23,
+    "top_plan": [
+      "Aus5"
+    ],
+    "top_plan_u_bar": 0.3769766879083649
+  },
+  "readings": [
+    {
+      "condition": "baseline",
+      "replicate": 0,
+      "level": null,
+      "factsReworded": null,
+      "factsCited": null,
+      "d_emb": null,
+      "actions": 12,
+      "goals": 23,
+      "top_plan": [
+        "Aus5"
+      ]
+    },
+    {
+      "condition": "same-text",
+      "replicate": 1,
+      "level": null,
+      "factsReworded": null,
+      "factsCited": null,
+      "d_emb": null,
+      "actions": 12,
+      "goals": 23,
+      "top_plan": [
+        "Aopponent13",
+        "Aopponent17",
+        "Aus11",
+        "Aus14",
+        "Aus16",
+        "Aus2",
+        "Aus3",
+        "Aus7"
+      ]
+    },
+    {
+      "condition": "same-text",
+      "replicate": 2,
+      "level": null,
+      "factsReworded": null,
+      "factsCited": null,
+      "d_emb": null,
+      "actions": 12,
+      "goals": 24,
+      "top_plan": [
+        "Aopponent19",
+        "Aopponent20",
+        "Aopponent24",
+        "Aopponent6",
+        "Aopponent8",
+        "Aus11",
+        "Aus22",
+        "Aus23",
+        "Aus25",
+        "Aus3"
+      ]
+    },
+    {
+      "condition": "same-text",
+      "replicate": 3,
+      "level": null,
+      "factsReworded": null,
+      "factsCited": null,
+      "d_emb": null,
+      "actions": 12,
+      "goals": 22,
+      "top_plan": [
+        "Aopponent13",
+        "Aopponent21",
+        "Aopponent26",
+        "Aopponent28",
+        "Aus11",
+        "Aus2",
+        "Aus23",
+        "Aus5"
+      ]
+    },
+    {
+      "condition": "reworded",
+      "replicate": 1,
+      "level": "light",
+      "factsReworded": 83,
+      "factsCited": 86,
+      "d_emb": 0.03026742820280144,
+      "actions": 12,
+      "goals": 20,
+      "top_plan": [
+        "Aopponent10",
+        "Aopponent13",
+        "Aopponent15",
+        "Aopponent32",
+        "Aopponent33",
+        "Aopponent8",
+        "Aus2",
+        "Aus22",
+        "Aus31",
+        "Aus5"
+      ]
+    },
+    {
+      "condition": "reworded",
+      "replicate": 2,
+      "level": "moderate",
+      "factsReworded": 74,
+      "factsCited": 86,
+      "d_emb": 0.06252494696024302,
+      "actions": 12,
+      "goals": 24,
+      "top_plan": [
+        "Aopponent34",
+        "Aopponent36",
+        "Aopponent6",
+        "Aus11",
+        "Aus14",
+        "Aus2",
+        "Aus31",
+        "Aus37"
+      ]
+    },
+    {
+      "condition": "reworded",
+      "replicate": 3,
+      "level": "heavy",
+      "factsReworded": 59,
+      "factsCited": 86,
+      "d_emb": 0.08330136638576702,
+      "actions": 12,
+      "goals": 24,
+      "top_plan": [
+        "Aopponent10",
+        "Aopponent12",
+        "Aopponent21",
+        "Aopponent38",
+        "Aopponent39",
+        "Aopponent8",
+        "Aus11",
+        "Aus14",
+        "Aus35",
+        "Aus40",
+        "Aus41",
+        "Aus7"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,192 @@
+remaining at start: 142.69987
+== sim1 (spent so far $0.0)
+builds: 1 baseline + 3 same-text + 3 reworded; about 33 builder calls each (~231 total, fewer with cache hits) + one rewording call per cited fact and level
+Traceback (most recent call last):
+  File "/Users/vedantsandhu/Desktop/Fall2026/COMPSCI2822R/Perturbation-Robust-Negotiation-Advisor/scripts/compare_games.py", line 91, in <module>
+    main()
+    ~~~~^^
+  File "/Users/vedantsandhu/Desktop/Fall2026/COMPSCI2822R/Perturbation-Robust-Negotiation-Advisor/scripts/compare_games.py", line 65, in main
+    builds, records = compare.run(facts, {"us": args.us, "opp": args.opp}, {"id": card.stem, "text": card.read_text()}, cfg)
+                      ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/vedantsandhu/Desktop/Fall2026/COMPSCI2822R/Perturbation-Robust-Negotiation-Advisor/negotiator/game/compare.py", line 96, in run
+    accepted, records = reword_facts(cited, cfg, c["levels"], per_level)
+                        ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/vedantsandhu/Desktop/Fall2026/COMPSCI2822R/Perturbation-Robust-Negotiation-Advisor/negotiator/game/compare.py", line 49, in reword_facts
+    list(pool.map(lambda job: operators.reword("paraphrase_fact", job[0], job[1], 1, rcfg["llm"], job[2]),
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                  [(f["text"], level, rcfg["seed"] + i) for f in facts for level in levels for i in range(per_level)]))
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/miniconda3/lib/python3.14/concurrent/futures/_base.py", line 645, in result_iterator
+    yield _result_or_cancel(fs.pop())
+          ~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "/opt/miniconda3/lib/python3.14/concurrent/futures/_base.py", line 312, in _result_or_cancel
+    return fut.result(timeout)
+           ~~~~~~~~~~^^^^^^^^^
+  File "/opt/miniconda3/lib/python3.14/concurrent/futures/_base.py", line 454, in result
+    return self.__get_result()
+           ~~~~~~~~~~~~~~~~~^^
+  File "/opt/miniconda3/lib/python3.14/concurrent/futures/_base.py", line 396, in __get_result
+    raise self._exception
+  File "/opt/miniconda3/lib/python3.14/concurrent/futures/thread.py", line 86, in run
+    result = ctx.run(self.task)
+  File "/opt/miniconda3/lib/python3.14/concurrent/futures/thread.py", line 73, in run
+    return fn(*args, **kwargs)
+  File "/Users/vedantsandhu/Desktop/Fall2026/COMPSCI2822R/Perturbation-Robust-Negotiation-Advisor/negotiator/game/compare.py", line 49, in <lambda>
+    list(pool.map(lambda job: operators.reword("paraphrase_fact", job[0], job[1], 1, rcfg["llm"], job[2]),
+                              ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/vedantsandhu/Desktop/Fall2026/COMPSCI2822R/Perturbation-Robust-Negotiation-Advisor/negotiator/reword/operators.py", line 38, in reword
+    data, meta = llm.complete_json(
+                 ~~~~~~~~~~~~~~~~~^
+        prompt, _SCHEMA, model=llm_cfg["model"], base_url=llm_cfg["base_url"],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        effort=llm_cfg["effort"],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^
+        max_tokens=llm_cfg["max_tokens"], seed=seed,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/vedantsandhu/Desktop/Fall2026/COMPSCI2822R/Perturbation-Robust-Negotiation-Advisor/negotiator/llm.py", line 146, in complete_json
+    data, served = _complete(prompt, schema, model, effort, max_tokens, base_url,
+                   ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                             **({"system": system} if system else {}))
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/vedantsandhu/Desktop/Fall2026/COMPSCI2822R/Perturbation-Robust-Negotiation-Advisor/negotiator/llm.py", line 96, in _complete
+    raise RuntimeError("hit max_tokens; raise llm.max_tokens in the config")
+RuntimeError: hit max_tokens; raise llm.max_tokens in the config
+== sim2 (spent so far $1.06)
+builds: 1 baseline + 3 same-text + 3 reworded; about 33 builder calls each (~231 total, fewer with cache hits) + one rewording call per cited fact and level
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 13430.52it/s]
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]Loading weights: 100%|██████████| 202/202 [00:00<00:00, 7703.39it/s]
+rewordings: 343/366 accepted
+  baseline  #0: 12 actions, 25 goals, top plan ['Aopponent1', 'Aopponent3', 'Aopponent4', 'Aopponent7', 'Aus10', 'Aus11', 'Aus12', 'Aus6']
+  same-text #1: 12 actions, 28 goals, top plan ['Aopponent13', 'Aopponent17', 'Aopponent20', 'Aopponent3', 'Aus11', 'Aus12', 'Aus16']
+  same-text #2: 12 actions, 22 goals, top plan ['Aopponent19', 'Aopponent4', 'Aus12', 'Aus21']
+  same-text #3: 12 actions, 22 goals, top plan ['Aopponent13', 'Aopponent3', 'Aopponent4', 'Aus11', 'Aus12', 'Aus18', 'Aus28', 'Aus6']
+  reworded  #1: 12 actions, 22 goals, top plan ['Aopponent1', 'Aopponent25', 'Aopponent3', 'Aopponent31', 'Aopponent33', 'Aopponent4', 'Aus16', 'Aus24', 'Aus29', 'Aus32'] level light, 121/122 facts, d_emb 0.030
+  reworded  #2: 12 actions, 23 goals, top plan ['Aopponent1', 'Aopponent3', 'Aopponent31', 'Aopponent34', 'Aopponent35', 'Aopponent4', 'Aus12', 'Aus22', 'Aus6'] level moderate, 117/122 facts, d_emb 0.058
+  reworded  #3: 12 actions, 22 goals, top plan ['Aopponent31', 'Aopponent41', 'Aus11', 'Aus12', 'Aus24', 'Aus36'] level heavy, 105/122 facts, d_emb 0.084
+
+metric                                                   same-text   reworded
+action similarity to baseline (best-match cosine)            0.792      0.764
+goal similarity to baseline                                  0.850      0.811
+distinct actions across builds                                  23         26
+our values: mean |change| on matched goals (0-1)             0.047      0.078
+top plan = baseline's (share)                                0.000      0.000
+distinct top plans                                               3          3
+effective number of top plans (exp entropy)                  3.000      3.000
+mean pairwise Jaccard distance of top plans                  0.779      0.812
+top plan: cross-reading score U-bar (mean)                   0.426      0.384
+top plan: worst-case score (mean)                            0.223      0.221
+top plan crosses a line on some reading (share)              0.000      1.000
+solver plans rejected for crossing lines (per build)         0.000      0.000
+strategy space: distinct plans in pool                          12         10
+  ...after 1..K builds                                  [3, 8, 12] [4, 7, 10]
+best U-bar in pool                                           0.529      0.463
+good plans (U-bar >= alpha * best)                               5          0
+good plans no other condition found                              5          0
+
+best U-bar over all plans 0.529; good plans overall 5 (alpha 0.9); baseline top plan U-bar 0.466
+wrote runs/rewording-model-build-2026-12-08-sonnet/sim2
+== sim3 (spent so far $5.23)
+builds: 1 baseline + 3 same-text + 3 reworded; about 33 builder calls each (~231 total, fewer with cache hits) + one rewording call per cited fact and level
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 7420.97it/s]
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]Loading weights: 100%|██████████| 202/202 [00:00<00:00, 7193.43it/s]
+rewordings: 299/348 accepted
+  baseline  #0: 12 actions, 17 goals, top plan ['Aopponent10', 'Aopponent3', 'Aopponent5', 'Aopponent6', 'Aopponent7', 'Aopponent9', 'Aus1', 'Aus11', 'Aus2', 'Aus4', 'Aus8']
+  same-text #1: 12 actions, 18 goals, top plan ['Aopponent12', 'Aopponent14', 'Aopponent17', 'Aopponent18', 'Aopponent20', 'Aopponent21', 'Aus13', 'Aus15', 'Aus16', 'Aus19', 'Aus4']
+  same-text #2: 12 actions, 18 goals, top plan ['Aopponent17', 'Aopponent18', 'Aopponent23', 'Aopponent24', 'Aopponent6', 'Aus13', 'Aus15', 'Aus16', 'Aus19', 'Aus2', 'Aus8']
+  same-text #3: 12 actions, 20 goals, top plan ['Aopponent25', 'Aopponent26', 'Aopponent28', 'Aus1', 'Aus11', 'Aus19', 'Aus27', 'Aus29']
+  reworded  #1: 12 actions, 19 goals, top plan ['Aopponent12', 'Aopponent17', 'Aopponent24', 'Aopponent31', 'Aopponent32', 'Aopponent7', 'Aus11', 'Aus13', 'Aus2', 'Aus29', 'Aus4', 'Aus8'] level light, 111/116 facts, d_emb 0.031
+  reworded  #2: 12 actions, 16 goals, top plan ['Aopponent18', 'Aopponent21', 'Aopponent34', 'Aopponent35', 'Aopponent36', 'Aopponent7', 'Aus11', 'Aus22', 'Aus33', 'Aus37', 'Aus38'] level moderate, 101/116 facts, d_emb 0.063
+  reworded  #3: 12 actions, 17 goals, top plan ['Aopponent10', 'Aopponent18', 'Aopponent31', 'Aopponent40', 'Aus22', 'Aus27', 'Aus39', 'Aus4', 'Aus42', 'Aus8'] level heavy, 87/116 facts, d_emb 0.083
+
+metric                                                   same-text   reworded
+action similarity to baseline (best-match cosine)            0.728      0.765
+goal similarity to baseline                                  0.816      0.806
+distinct actions across builds                                  27         27
+our values: mean |change| on matched goals (0-1)             0.024      0.080
+top plan = baseline's (share)                                0.000      0.000
+distinct top plans                                               3          3
+effective number of top plans (exp entropy)                  3.000      3.000
+mean pairwise Jaccard distance of top plans                  0.838      0.881
+top plan: cross-reading score U-bar (mean)                   0.225      0.235
+top plan: worst-case score (mean)                            0.000      0.013
+top plan crosses a line on some reading (share)              1.000      0.667
+solver plans rejected for crossing lines (per build)         0.000      0.667
+strategy space: distinct plans in pool                           7          8
+  ...after 1..K builds                                   [3, 4, 7]  [2, 5, 8]
+best U-bar in pool                                           0.284      0.281
+good plans (U-bar >= alpha * best)                               2          1
+good plans no other condition found                              2          1
+
+best U-bar over all plans 0.284; good plans overall 3 (alpha 0.9); baseline top plan U-bar 0.172
+wrote runs/rewording-model-build-2026-12-08-sonnet/sim3
+== sim4 (spent so far $9.59)
+builds: 1 baseline + 3 same-text + 3 reworded; about 33 builder calls each (~231 total, fewer with cache hits) + one rewording call per cited fact and level
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 7541.33it/s]
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]Loading weights: 100%|██████████| 202/202 [00:00<00:00, 7895.27it/s]
+rewordings: 216/258 accepted
+  baseline  #0: 12 actions, 23 goals, top plan ['Aus5']
+  same-text #1: 12 actions, 23 goals, top plan ['Aopponent13', 'Aopponent17', 'Aus11', 'Aus14', 'Aus16', 'Aus2', 'Aus3', 'Aus7']
+  same-text #2: 12 actions, 24 goals, top plan ['Aopponent19', 'Aopponent20', 'Aopponent24', 'Aopponent6', 'Aopponent8', 'Aus11', 'Aus22', 'Aus23', 'Aus25', 'Aus3']
+  same-text #3: 12 actions, 22 goals, top plan ['Aopponent13', 'Aopponent21', 'Aopponent26', 'Aopponent28', 'Aus11', 'Aus2', 'Aus23', 'Aus5']
+  reworded  #1: 12 actions, 20 goals, top plan ['Aopponent10', 'Aopponent13', 'Aopponent15', 'Aopponent32', 'Aopponent33', 'Aopponent8', 'Aus2', 'Aus22', 'Aus31', 'Aus5'] level light, 83/86 facts, d_emb 0.030
+  reworded  #2: 12 actions, 24 goals, top plan ['Aopponent34', 'Aopponent36', 'Aopponent6', 'Aus11', 'Aus14', 'Aus2', 'Aus31', 'Aus37'] level moderate, 74/86 facts, d_emb 0.063
+  reworded  #3: 12 actions, 24 goals, top plan ['Aopponent10', 'Aopponent12', 'Aopponent21', 'Aopponent38', 'Aopponent39', 'Aopponent8', 'Aus11', 'Aus14', 'Aus35', 'Aus40', 'Aus41', 'Aus7'] level heavy, 59/86 facts, d_emb 0.083
+
+metric                                                   same-text   reworded
+action similarity to baseline (best-match cosine)            0.773      0.755
+goal similarity to baseline                                  0.830      0.818
+distinct actions across builds                                  24         28
+our values: mean |change| on matched goals (0-1)             0.073      0.096
+top plan = baseline's (share)                                0.000      0.000
+distinct top plans                                               3          3
+effective number of top plans (exp entropy)                  3.000      3.000
+mean pairwise Jaccard distance of top plans                  0.840      0.888
+top plan: cross-reading score U-bar (mean)                   0.418      0.434
+top plan: worst-case score (mean)                            0.184      0.249
+top plan crosses a line on some reading (share)              0.667      1.000
+solver plans rejected for crossing lines (per build)         0.000      0.000
+strategy space: distinct plans in pool                           8         10
+  ...after 1..K builds                                   [4, 5, 8] [2, 7, 10]
+best U-bar in pool                                           0.427      0.476
+good plans (U-bar >= alpha * best)                               0          5
+good plans no other condition found                              0          5
+
+best U-bar over all plans 0.476; good plans overall 6 (alpha 0.9); baseline top plan U-bar 0.377
+wrote runs/rewording-model-build-2026-12-08-sonnet/sim4
+== sim5 (spent so far $12.95)
+builds: 1 baseline + 3 same-text + 3 reworded; about 33 builder calls each (~231 total, fewer with cache hits) + one rewording call per cited fact and level
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 5893.00it/s]
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]Loading weights: 100%|██████████| 202/202 [00:00<00:00, 8210.82it/s]
+rewordings: 344/393 accepted
+  baseline  #0: 12 actions, 25 goals, top plan ['Aopponent10', 'Aopponent11', 'Aopponent4', 'Aopponent6', 'Aopponent9', 'Aus1', 'Aus2', 'Aus3', 'Aus7']
+  same-text #1: 12 actions, 23 goals, top plan ['Aopponent10', 'Aopponent11', 'Aopponent15', 'Aopponent16', 'Aopponent17', 'Aopponent18', 'Aus1', 'Aus13', 'Aus19', 'Aus2']
+  same-text #2: 12 actions, 20 goals, top plan ['Aopponent10', 'Aopponent18', 'Aopponent21', 'Aopponent24', 'Aopponent25', 'Aopponent26', 'Aus1', 'Aus13', 'Aus2', 'Aus23']
+  same-text #3: 12 actions, 22 goals, top plan ['Aopponent10', 'Aopponent11', 'Aopponent24', 'Aopponent28', 'Aopponent29', 'Aopponent30', 'Aus1', 'Aus2', 'Aus27', 'Aus5', 'Aus8']
+  reworded  #1: 12 actions, 22 goals, top plan ['Aopponent11', 'Aopponent24', 'Aopponent32', 'Aopponent33', 'Aopponent36', 'Aus1', 'Aus2', 'Aus3', 'Aus34', 'Aus35', 'Aus5'] level light, 128/131 facts, d_emb 0.029
+  reworded  #2: 12 actions, 26 goals, top plan ['Aopponent10', 'Aopponent32', 'Aopponent38', 'Aopponent39', 'Aopponent42', 'Aopponent44', 'Aus1', 'Aus3', 'Aus37', 'Aus40', 'Aus43'] level moderate, 113/131 facts, d_emb 0.054
+  reworded  #3: 12 actions, 24 goals, top plan ['Aopponent10', 'Aopponent18', 'Aopponent25', 'Aopponent42', 'Aopponent46', 'Aopponent48', 'Aus1', 'Aus3', 'Aus45', 'Aus47', 'Aus49', 'Aus50'] level heavy, 103/131 facts, d_emb 0.083
+
+metric                                                   same-text   reworded
+action similarity to baseline (best-match cosine)            0.751      0.744
+goal similarity to baseline                                  0.801      0.796
+distinct actions across builds                                  25         29
+our values: mean |change| on matched goals (0-1)             0.095      0.198
+top plan = baseline's (share)                                0.000      0.000
+distinct top plans                                               3          3
+effective number of top plans (exp entropy)                  3.000      3.000
+mean pairwise Jaccard distance of top plans                  0.732      0.845
+top plan: cross-reading score U-bar (mean)                   0.341      0.234
+top plan: worst-case score (mean)                            0.078      0.057
+top plan crosses a line on some reading (share)              0.667      1.000
+solver plans rejected for crossing lines (per build)         0.000      0.667
+strategy space: distinct plans in pool                           3          6
+  ...after 1..K builds                                   [1, 2, 3]  [2, 4, 6]
+best U-bar in pool                                           0.417      0.300
+good plans (U-bar >= alpha * best)                               1          0
+good plans no other condition found                              1          0
+
+best U-bar over all plans 0.417; good plans overall 1 (alpha 0.9); baseline top plan U-bar 0.333
+wrote runs/rewording-model-build-2026-12-08-sonnet/sim5
+remaining at end: 123.33015; spent 19.37

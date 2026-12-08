@@ -1,0 +1,510 @@
+{
+  "rewording": {
+    "goal": {
+      "per_package": {
+        "sim2": {
+          "within_original": 0.5091767430924911,
+          "original_vs_reworded": 0.6906983514300252,
+          "extra": 0.18152160833753417,
+          "p_one_sided": 0.02857142857142857,
+          "splits": 35
+        },
+        "sim3": {
+          "within_original": 0.6291602496981058,
+          "original_vs_reworded": 0.6490297689220103,
+          "extra": 0.019869519223904453,
+          "p_one_sided": 0.2857142857142857,
+          "splits": 35
+        },
+        "sim4": {
+          "within_original": 0.5518867649179311,
+          "original_vs_reworded": 0.550027017465259,
+          "extra": -0.0018597474526721447,
+          "p_one_sided": 0.45714285714285713,
+          "splits": 35
+        },
+        "sim5": {
+          "within_original": 0.6445913819335268,
+          "original_vs_reworded": 0.7191806394332021,
+          "extra": 0.07458925749967527,
+          "p_one_sided": 0.05714285714285714,
+          "splits": 35
+        }
+      },
+      "extra": 0.06853015940211044,
+      "p_one_sided": 0.01189704289879217,
+      "min_detectable": 0.048298313655042883,
+      "null_mean": -3.636463613919247e-18,
+      "splits": 1500625
+    },
+    "action": {
+      "per_package": {
+        "sim2": {
+          "within_original": 0.7340385276917786,
+          "original_vs_reworded": 0.781300398947458,
+          "extra": 0.04726187125567938,
+          "p_one_sided": 0.17142857142857143,
+          "splits": 35
+        },
+        "sim3": {
+          "within_original": 0.8416533758639022,
+          "original_vs_reworded": 0.8159886475566583,
+          "extra": -0.025664728307243867,
+          "p_one_sided": 0.7428571428571429,
+          "splits": 35
+        },
+        "sim4": {
+          "within_original": 0.7251461988304095,
+          "original_vs_reworded": 0.8007993468519784,
+          "extra": 0.07565314802156886,
+          "p_one_sided": 0.05714285714285714,
+          "splits": 35
+        },
+        "sim5": {
+          "within_original": 0.7440267335004179,
+          "original_vs_reworded": 0.836226930963773,
+          "extra": 0.09220019746335506,
+          "p_one_sided": 0.02857142857142857,
+          "splits": 35
+        }
+      },
+      "extra": 0.04736262210833986,
+      "p_one_sided": 0.018880799666805496,
+      "min_detectable": 0.03708495316509517,
+      "null_mean": 1.7424721483363056e-17,
+      "splits": 1500625
+    },
+    "top_plan": {
+      "per_package": {
+        "sim2": {
+          "within_original": 0.7505050505050505,
+          "original_vs_reworded": 0.8201809084162025,
+          "extra": 0.06967585791115205,
+          "p_one_sided": 0.11428571428571428,
+          "splits": 35
+        },
+        "sim3": {
+          "within_original": 0.8620110324831688,
+          "original_vs_reworded": 0.8500003071404,
+          "extra": -0.012010725342768813,
+          "p_one_sided": 0.6,
+          "splits": 35
+        },
+        "sim4": {
+          "within_original": 0.8990384615384616,
+          "original_vs_reworded": 0.8749507709066533,
+          "extra": -0.024087690631808267,
+          "p_one_sided": 0.6571428571428571,
+          "splits": 35
+        },
+        "sim5": {
+          "within_original": 0.7486519607843137,
+          "original_vs_reworded": 0.8379111586154929,
+          "extra": 0.0892591978311792,
+          "p_one_sided": 0.02857142857142857,
+          "splits": 35
+        }
+      },
+      "extra": 0.03070915994193854,
+      "p_one_sided": 0.11200533111203666,
+      "min_detectable": 0.04211520480580081,
+      "null_mean": 2.3637013490475103e-17,
+      "splits": 1500625
+    },
+    "regret": {
+      "per_package": {
+        "sim2": {
+          "within_original": 0.16734611407286928,
+          "original_vs_reworded": 0.33513580163248097,
+          "extra": 0.16778968755961168,
+          "p_one_sided": 0.05714285714285714,
+          "splits": 35
+        },
+        "sim3": {
+          "within_original": 0.5158575564220725,
+          "original_vs_reworded": 0.6239818960453601,
+          "extra": 0.1081243396232876,
+          "p_one_sided": 0.02857142857142857,
+          "splits": 35
+        },
+        "sim4": {
+          "within_original": 0.23370370370370372,
+          "original_vs_reworded": 0.3365569318966058,
+          "extra": 0.10285322819290207,
+          "p_one_sided": 0.11428571428571428,
+          "splits": 35
+        },
+        "sim5": {
+          "within_original": 0.6173983872725292,
+          "original_vs_reworded": 0.5858610101230238,
+          "extra": -0.03153737714950533,
+          "p_one_sided": 0.6285714285714286,
+          "splits": 35
+        }
+      },
+      "extra": 0.08680746955657401,
+      "p_one_sided": 0.020184256559766765,
+      "min_detectable": 0.07107009256591011,
+      "null_mean": 1.3939777186690445e-17,
+      "splits": 1500625
+    }
+  },
+  "settings": {
+    "system-prompt": {
+      "goal": {
+        "per_package": {
+          "sim2": {
+            "default": 0.5091767430924911,
+            "setting": 0.4597196342305037,
+            "difference": -0.04945710886198734
+          },
+          "sim5": {
+            "default": 0.6445913819335268,
+            "setting": 0.5407523997741389,
+            "difference": -0.10383898215938792
+          }
+        },
+        "difference": -0.07664804551068763,
+        "p_two_sided": 0.025306122448979593,
+        "splits": 4900
+      },
+      "action": {
+        "per_package": {
+          "sim2": {
+            "default": 0.7340385276917786,
+            "setting": 0.6612881263616558,
+            "difference": -0.07275040133012278
+          },
+          "sim5": {
+            "default": 0.7440267335004179,
+            "setting": 0.6052764161220043,
+            "difference": -0.1387503173784136
+          }
+        },
+        "difference": -0.10575035935426819,
+        "p_two_sided": 0.04897959183673469,
+        "splits": 4900
+      },
+      "top_plan": {
+        "per_package": {
+          "sim2": {
+            "default": 0.7505050505050505,
+            "setting": 0.8400673400673401,
+            "difference": 0.08956228956228962
+          },
+          "sim5": {
+            "default": 0.7486519607843137,
+            "setting": 0.8521825396825397,
+            "difference": 0.10353057889822592
+          }
+        },
+        "difference": 0.09654643423025777,
+        "p_two_sided": 0.17183673469387756,
+        "splits": 4900
+      },
+      "regret": {
+        "per_package": {
+          "sim2": {
+            "default": 0.16734611407286928,
+            "setting": 0.1428148674242424,
+            "difference": -0.02453124664862688
+          },
+          "sim5": {
+            "default": 0.6173983872725292,
+            "setting": 0.3478024290524291,
+            "difference": -0.2695959582201001
+          }
+        },
+        "difference": -0.14706360243436348,
+        "p_two_sided": 0.015510204081632653,
+        "splits": 4900
+      }
+    },
+    "system-prompt-v2": {
+      "goal": {
+        "per_package": {
+          "sim2": {
+            "default": 0.5091767430924911,
+            "setting": 0.5402057393930458,
+            "difference": 0.03102899630055478
+          },
+          "sim5": {
+            "default": 0.6445913819335268,
+            "setting": 0.5538136802810717,
+            "difference": -0.09077770165245513
+          }
+        },
+        "difference": -0.029874352675950178,
+        "p_two_sided": 0.3902040816326531,
+        "splits": 4900
+      },
+      "action": {
+        "per_package": {
+          "sim2": {
+            "default": 0.7340385276917786,
+            "setting": 0.5955194358445133,
+            "difference": -0.1385190918472653
+          },
+          "sim5": {
+            "default": 0.7440267335004179,
+            "setting": 0.5786881419234361,
+            "difference": -0.16533859157698183
+          }
+        },
+        "difference": -0.15192884171212356,
+        "p_two_sided": 0.002857142857142857,
+        "splits": 4900
+      },
+      "top_plan": {
+        "per_package": {
+          "sim2": {
+            "default": 0.7505050505050505,
+            "setting": 0.7575757575757577,
+            "difference": 0.007070707070707227
+          },
+          "sim5": {
+            "default": 0.7486519607843137,
+            "setting": 0.8731060606060607,
+            "difference": 0.12445409982174693
+          }
+        },
+        "difference": 0.06576240344622708,
+        "p_two_sided": 0.47020408163265304,
+        "splits": 4900
+      },
+      "regret": {
+        "per_package": {
+          "sim2": {
+            "default": 0.16734611407286928,
+            "setting": 0.3933665716999051,
+            "difference": 0.2260204576270358
+          },
+          "sim5": {
+            "default": 0.6173983872725292,
+            "setting": 0.23300391737891737,
+            "difference": -0.3843944698936118
+          }
+        },
+        "difference": -0.07918700613328801,
+        "p_two_sided": 0.4253061224489796,
+        "splits": 4900
+      }
+    },
+    "effort-low": {
+      "goal": {
+        "per_package": {
+          "sim2": {
+            "default": 0.5091767430924911,
+            "setting": 0.5757621146757224,
+            "difference": 0.0665853715832313
+          },
+          "sim5": {
+            "default": 0.6445913819335268,
+            "setting": 0.6425982233145421,
+            "difference": -0.0019931586189847472
+          }
+        },
+        "difference": 0.03229610648212328,
+        "p_two_sided": 0.5742857142857143,
+        "splits": 4900
+      },
+      "action": {
+        "per_package": {
+          "sim2": {
+            "default": 0.7340385276917786,
+            "setting": 0.7026123314823005,
+            "difference": -0.03142619620947806
+          },
+          "sim5": {
+            "default": 0.7440267335004179,
+            "setting": 0.8053998632946001,
+            "difference": 0.06137312979418219
+          }
+        },
+        "difference": 0.014973466792352064,
+        "p_two_sided": 0.7061224489795919,
+        "splits": 4900
+      },
+      "top_plan": {
+        "per_package": {
+          "sim2": {
+            "default": 0.7505050505050505,
+            "setting": 0.8660996410996411,
+            "difference": 0.11559459059459065
+          },
+          "sim5": {
+            "default": 0.7486519607843137,
+            "setting": 0.8156067251461988,
+            "difference": 0.06695476436188508
+          }
+        },
+        "difference": 0.09127467747823786,
+        "p_two_sided": 0.26081632653061226,
+        "splits": 4900
+      },
+      "regret": {
+        "per_package": {
+          "sim2": {
+            "default": 0.16734611407286928,
+            "setting": 0.12548536439665472,
+            "difference": -0.04186074967621456
+          },
+          "sim5": {
+            "default": 0.6173983872725292,
+            "setting": 0.6384499232086952,
+            "difference": 0.021051535936166044
+          }
+        },
+        "difference": -0.010404606870024258,
+        "p_two_sided": 0.8677551020408163,
+        "splits": 4900
+      }
+    },
+    "effort-high": {
+      "goal": {
+        "per_package": {
+          "sim2": {
+            "default": 0.5091767430924911,
+            "setting": 0.5198106426478637,
+            "difference": 0.010633899555372639
+          },
+          "sim5": {
+            "default": 0.6445913819335268,
+            "setting": 0.6167005328799683,
+            "difference": -0.027890849053558542
+          }
+        },
+        "difference": -0.008628474749092951,
+        "p_two_sided": 0.9110204081632653,
+        "splits": 4900
+      },
+      "action": {
+        "per_package": {
+          "sim2": {
+            "default": 0.7340385276917786,
+            "setting": 0.8073447507658035,
+            "difference": 0.0733062230740249
+          },
+          "sim5": {
+            "default": 0.7440267335004179,
+            "setting": 0.8056504898610163,
+            "difference": 0.06162375636059836
+          }
+        },
+        "difference": 0.06746498971731163,
+        "p_two_sided": 0.17918367346938777,
+        "splits": 4900
+      },
+      "top_plan": {
+        "per_package": {
+          "sim2": {
+            "default": 0.7505050505050505,
+            "setting": 0.7895909645909646,
+            "difference": 0.03908591408591411
+          },
+          "sim5": {
+            "default": 0.7486519607843137,
+            "setting": 0.8312578832702671,
+            "difference": 0.08260592248595333
+          }
+        },
+        "difference": 0.06084591828593372,
+        "p_two_sided": 0.3710204081632653,
+        "splits": 4900
+      },
+      "regret": {
+        "per_package": {
+          "sim2": {
+            "default": 0.16734611407286928,
+            "setting": 0.36751129122768905,
+            "difference": 0.20016517715481977
+          },
+          "sim5": {
+            "default": 0.6173983872725292,
+            "setting": 0.7268055555555556,
+            "difference": 0.10940716828302643
+          }
+        },
+        "difference": 0.1547861727189231,
+        "p_two_sided": 0.0836734693877551,
+        "splits": 4900
+      }
+    },
+    "action-vote-2": {
+      "goal": {
+        "per_package": {
+          "sim2": {
+            "default": 0.5091767430924911,
+            "setting": 0.5273061337994598,
+            "difference": 0.01812939070696873
+          },
+          "sim5": {
+            "default": 0.6445913819335268,
+            "setting": 0.6361174931287558,
+            "difference": -0.008473888804771068
+          }
+        },
+        "difference": 0.00482775095109883,
+        "p_two_sided": 0.9379591836734694,
+        "splits": 4900
+      },
+      "action": {
+        "per_package": {
+          "sim2": {
+            "default": 0.7340385276917786,
+            "setting": 0.7097351221190231,
+            "difference": -0.024303405572755454
+          },
+          "sim5": {
+            "default": 0.7440267335004179,
+            "setting": 0.713450292397661,
+            "difference": -0.030576441102756924
+          }
+        },
+        "difference": -0.02743992333775619,
+        "p_two_sided": 0.2693877551020408,
+        "splits": 4900
+      },
+      "top_plan": {
+        "per_package": {
+          "sim2": {
+            "default": 0.7505050505050505,
+            "setting": 0.7733134920634921,
+            "difference": 0.02280844155844164
+          },
+          "sim5": {
+            "default": 0.7486519607843137,
+            "setting": 0.7558415032679738,
+            "difference": 0.007189542483660105
+          }
+        },
+        "difference": 0.014998992021050872,
+        "p_two_sided": 0.82,
+        "splits": 4900
+      },
+      "regret": {
+        "per_package": {
+          "sim2": {
+            "default": 0.16734611407286928,
+            "setting": 0.39641577060931893,
+            "difference": 0.22906965653644965
+          },
+          "sim5": {
+            "default": 0.6173983872725292,
+            "setting": 0.46022661323195274,
+            "difference": -0.15717177404057642
+          }
+        },
+        "difference": 0.035948941247936614,
+        "p_two_sided": 0.6020408163265306,
+        "splits": 4900
+      }
+    }
+  },
+  "rewording_packages": [
+    "sim2",
+    "sim3",
+    "sim4",
+    "sim5"
+  ]
+}

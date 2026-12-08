@@ -1,0 +1,231 @@
+{
+  "alpha": 0.9,
+  "best_u_bar_overall": 0.4173143703511978,
+  "good_plans_overall": 1,
+  "conditions": {
+    "same-text": {
+      "builds": 3,
+      "action_similarity": 0.750633974870046,
+      "goal_similarity": 0.8012251853942871,
+      "action_clusters": 25,
+      "g_us_l1": 0.09482758620689655,
+      "top_plan_agreement": 0.0,
+      "distinct_top_plans": 3,
+      "effective_top_plans": 2.9999999999999996,
+      "top_plan_jaccard": 0.7320261437908497,
+      "top_plan_u_bar": 0.341277827219255,
+      "top_plan_worst": 0.07777777777777778,
+      "top_plans_crossing_lines": 0.6666666666666666,
+      "solver_plans_rejected": 0.0,
+      "distinct_plans": 3,
+      "accumulation": [
+        1,
+        2,
+        3
+      ],
+      "best_u_bar": 0.4173143703511978,
+      "good_plans": 1,
+      "novel_good_plans": 1
+    },
+    "reworded": {
+      "builds": 3,
+      "action_similarity": 0.743660589059194,
+      "goal_similarity": 0.7962828675905863,
+      "action_clusters": 29,
+      "g_us_l1": 0.19827586206896552,
+      "top_plan_agreement": 0.0,
+      "distinct_top_plans": 3,
+      "effective_top_plans": 2.9999999999999996,
+      "top_plan_jaccard": 0.8454469507101087,
+      "top_plan_u_bar": 0.2340230229361228,
+      "top_plan_worst": 0.05730994152046783,
+      "top_plans_crossing_lines": 1.0,
+      "solver_plans_rejected": 0.6666666666666666,
+      "distinct_plans": 6,
+      "accumulation": [
+        2,
+        4,
+        6
+      ],
+      "best_u_bar": 0.30040838725252156,
+      "good_plans": 0,
+      "novel_good_plans": 0
+    }
+  },
+  "baseline": {
+    "actions": 12,
+    "goals": 25,
+    "top_plan": [
+      "Aopponent10",
+      "Aopponent11",
+      "Aopponent4",
+      "Aopponent6",
+      "Aopponent9",
+      "Aus1",
+      "Aus2",
+      "Aus3",
+      "Aus7"
+    ],
+    "top_plan_u_bar": 0.33278639120045483
+  },
+  "readings": [
+    {
+      "condition": "baseline",
+      "replicate": 0,
+      "level": null,
+      "factsReworded": null,
+      "factsCited": null,
+      "d_emb": null,
+      "actions": 12,
+      "goals": 25,
+      "top_plan": [
+        "Aopponent10",
+        "Aopponent11",
+        "Aopponent4",
+        "Aopponent6",
+        "Aopponent9",
+        "Aus1",
+        "Aus2",
+        "Aus3",
+        "Aus7"
+      ]
+    },
+    {
+      "condition": "same-text",
+      "replicate": 1,
+      "level": null,
+      "factsReworded": null,
+      "factsCited": null,
+      "d_emb": null,
+      "actions": 12,
+      "goals": 23,
+      "top_plan": [
+        "Aopponent10",
+        "Aopponent11",
+        "Aopponent15",
+        "Aopponent16",
+        "Aopponent17",
+        "Aopponent18",
+        "Aus1",
+        "Aus13",
+        "Aus19",
+        "Aus2"
+      ]
+    },
+    {
+      "condition": "same-text",
+      "replicate": 2,
+      "level": null,
+      "factsReworded": null,
+      "factsCited": null,
+      "d_emb": null,
+      "actions": 12,
+      "goals": 20,
+      "top_plan": [
+        "Aopponent10",
+        "Aopponent18",
+        "Aopponent21",
+        "Aopponent24",
+        "Aopponent25",
+        "Aopponent26",
+        "Aus1",
+        "Aus13",
+        "Aus2",
+        "Aus23"
+      ]
+    },
+    {
+      "condition": "same-text",
+      "replicate": 3,
+      "level": null,
+      "factsReworded": null,
+      "factsCited": null,
+      "d_emb": null,
+      "actions": 12,
+      "goals": 22,
+      "top_plan": [
+        "Aopponent10",
+        "Aopponent11",
+        "Aopponent24",
+        "Aopponent28",
+        "Aopponent29",
+        "Aopponent30",
+        "Aus1",
+        "Aus2",
+        "Aus27",
+        "Aus5",
+        "Aus8"
+      ]
+    },
+    {
+      "condition": "reworded",
+      "replicate": 1,
+      "level": "light",
+      "factsReworded": 128,
+      "factsCited": 131,
+      "d_emb": 0.029102183878421783,
+      "actions": 12,
+      "goals": 22,
+      "top_plan": [
+        "Aopponent11",
+        "Aopponent24",
+        "Aopponent32",
+        "Aopponent33",
+        "Aopponent36",
+        "Aus1",
+        "Aus2",
+        "Aus3",
+        "Aus34",
+        "Aus35",
+        "Aus5"
+      ]
+    },
+    {
+      "condition": "reworded",
+      "replicate": 2,
+      "level": "moderate",
+      "factsReworded": 113,
+      "factsCited": 131,
+      "d_emb": 0.053588496372763035,
+      "actions": 12,
+      "goals": 26,
+      "top_plan": [
+        "Aopponent10",
+        "Aopponent32",
+        "Aopponent38",
+        "Aopponent39",
+        "Aopponent42",
+        "Aopponent44",
+        "Aus1",
+        "Aus3",
+        "Aus37",
+        "Aus40",
+        "Aus43"
+      ]
+    },
+    {
+      "condition": "reworded",
+      "replicate": 3,
+      "level": "heavy",
+      "factsReworded": 103,
+      "factsCited": 131,
+      "d_emb": 0.08270621646955176,
+      "actions": 12,
+      "goals": 24,
+      "top_plan": [
+        "Aopponent10",
+        "Aopponent18",
+        "Aopponent25",
+        "Aopponent42",
+        "Aopponent46",
+        "Aopponent48",
+        "Aus1",
+        "Aus3",
+        "Aus45",
+        "Aus47",
+        "Aus49",
+        "Aus50"
+      ]
+    }
+  ]
+}
