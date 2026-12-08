@@ -10,3 +10,15 @@ __pycache__/
 .pytest_cache/
 build/cache/
 runs/
+.DS_Store
+~$*
+*.zip
+
+# LaTeX build files
+report/*.aux
+report/*.log
+report/*.out
+report/*.bbl
+report/*.blg
+report/*.fls
+report/*.fdb_latexmk

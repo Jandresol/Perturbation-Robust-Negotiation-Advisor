@@ -601,7 +601,7 @@ study, separately from the validation numbers.
 
 ```
 Final Build/
-├── README.md                  ← this plan
+├── PROJECT_PLAN.md            ← this plan (was README.md)
 ├── PLAN_A_REWORDING.md        ← compact working copy of Plan A
 ├── PLAN_B_COUNTERFACTUAL.md   ← the follow-on plan (§15)
 ├── PLAN_COMPARISON.md         ← effort and burden-of-proof comparison

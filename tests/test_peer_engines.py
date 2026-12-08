@@ -213,7 +213,7 @@ class PeerEngineTests(unittest.TestCase):
 
 class OrderInvarianceProbes(unittest.TestCase):
     """Fact order carries no meaning, so it must not change the game or the plan.
-    These fail today (teammate builder/solver; see BUILDER_ORDER_SPEC.md). Remove
+    These fail today (teammate builder/solver; see docs/BUILDER_ORDER_SPEC.md). Remove
     expectedFailure once the fix lands."""
     TEXT='A workshop can be provided next week. A review session can be provided on Friday. Team A can supply two trainers. Team B can supply a venue.'
 

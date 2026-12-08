@@ -1,7 +1,7 @@
 # CLAUDE.md — Perturbation (Rewording) Engine
 
 Instructions for building the **perturbation engine** of Plan A. The source
-of truth is `README.md` §3.2, §4, §6 and `PLAN_A_REWORDING.md` §1.2, §5. If
+of truth is `docs/PROJECT_PLAN.md` §3.2, §4, §6 and `docs/PLAN_A_REWORDING.md` §1.2, §5. If
 this file and those disagree, the plans win; flag the conflict and don't
 quietly pick one. The general behavioural rules in `../CLAUDE.md` also apply.
 
@@ -21,7 +21,7 @@ dropping facts, no reframing that fails entailment, and no counterfactual
 shifts of any kind (BATNA, goal values, turns). Those belong to Plan B. If a task
 seems to need one, stop and ask.
 
-## 2. Operators (README §3.2)
+## 2. Operators (PROJECT_PLAN §3.2)
 
 | Operator | Unit | Changes |
 |---|---|---|
@@ -59,7 +59,7 @@ sample judged meaning-preserving).
   filtered for meaning. Keep it in a separate code path, labelled as
   control output, so it can never mix into the accepted rewordings.
 
-## 5. Where the code goes (README §11)
+## 5. Where the code goes (PROJECT_PLAN §11)
 
 ```
 negotiator/reword/
@@ -74,7 +74,7 @@ scripts/reword.py                # CLI: --facts runs/<id>/facts.json --k 16
 tests/test_reword_*.py
 ```
 
-[ASSUMPTION] The README's layout is rooted at `Final Build/`. In this repo,
+[ASSUMPTION] The plan's layout is rooted at `Final Build/`. In this repo,
 code goes at the repo root.
 
 ## 6. Engineering rules for this engine
@@ -85,7 +85,7 @@ code goes at the repo root.
   S1–S5.
 - **Seeds and config:** `K`, `τ`, the NLI threshold, the encoder name and
   the model all come from `configs/default.yaml`. Don't hard-code them.
-  These are **frozen** before the live test (README §10), so make freezing
+  These are **frozen** before the live test (PROJECT_PLAN §10), so make freezing
   easy.
 - **Output records** (one per rewording): `id`, `source_id`/`fact_id`,
   `operator`, `level`, `text`, `d_emb`, `cos`, `nli_fwd`, `nli_bwd`,
