@@ -34,7 +34,7 @@ game:
   - 0
   - -5
   - -10
-  system_prompt: game_system.md
+  system_prompt: game_system_v1.md
 human_sample_rate: 0.05
 llm:
   base_url: https://apis.huit.harvard.edu/ais-bedrock-llm/v2

@@ -1,0 +1,28 @@
+remaining at start: 154.37042
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 6666.45it/s]
+builds               4
+action_similarity    0.842
+goal_similarity      0.855
+goal_jaccard         0.37
+action_jaccard       0.402
+red_line_jaccard     0.5
+g_us_l1              0.14
+top_plan_jaccard     0.241
+top_plan_regret      0.393
+goals_per_build      [17, 18, 17, 15]
+wrote /Users/vedantsandhu/Desktop/Fall2026/COMPSCI2822R/Perturbation-Robust-Negotiation-Advisor/runs/robustness-2026-12-04-sonnet/system-prompt-v2/sim2
+system-prompt-v2 sim2: regret 0.393, action_jaccard 0.402, spent 3.96
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 6749.20it/s]
+builds               4
+action_similarity    0.829
+goal_similarity      0.848
+goal_jaccard         0.449
+action_jaccard       0.43
+red_line_jaccard     1.0
+g_us_l1              0.075
+top_plan_jaccard     0.101
+top_plan_regret      0.29
+goals_per_build      [18, 15, 19, 17]
+wrote /Users/vedantsandhu/Desktop/Fall2026/COMPSCI2822R/Perturbation-Robust-Negotiation-Advisor/runs/robustness-2026-12-04-sonnet/system-prompt-v2/sim5
+system-prompt-v2 sim5: regret 0.290, action_jaccard 0.430, spent 7.53
+remaining at end: 142.88189; spent 11.49

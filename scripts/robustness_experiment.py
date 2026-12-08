@@ -34,7 +34,8 @@ CONDITIONS = {
     "baseline": {},
     "effort-low": {"effort": "low"},
     "effort-high": {"effort": "high"},
-    "system-prompt": {"system_prompt": "game_system.md"},   # rigour instructions + graded worked examples
+    "system-prompt": {"system_prompt": "game_system_v1.md"},   # rigour instructions + graded worked examples
+    "system-prompt-v2": {"system_prompt": "game_system.md"},   # v1 with the red-line example rewritten
     "action-vote-2": {"action_min_runs": 2},                 # an action must appear in 2 of 3 runs
 }
 
@@ -46,12 +47,14 @@ def main():
     ap.add_argument("--cap", type=float, default=70.0, help="stop once this many dollars are spent")
     ap.add_argument("--conditions", nargs="+", default=list(CONDITIONS))
     args = ap.parse_args()
+    args.out.mkdir(parents=True, exist_ok=True)
 
     base = yaml.safe_load((ROOT / "configs/default.yaml").read_text())
     base["game"]["model"] = "us.anthropic.claude-sonnet-5-5"
     start = llm.gateway_remaining()
     print(f"remaining at start: {start}", flush=True)
-    summary = {}
+    old = args.out / "summary.json"
+    summary = json.loads(old.read_text()) if old.exists() else {}
     for name in args.conditions:
         cfg = yaml.safe_load(yaml.safe_dump(base))
         cfg["game"].update(CONDITIONS[name])

@@ -19,6 +19,7 @@ Facts:
 [f5] (shared) The Association has offered to fund repairs to the leaking north canal.
 [f6] (shared) The mayor said the drought is the worst in forty years.
 [f7] (role card) Any agreement must include metering of farm wells.
+[f8] (role card) If the Association sells reservoir water on to buyers outside the valley, the Utility cannot continue the arrangement.
 
 Example 1 (easy): an action, owner and label.
 - f1 + f2 give an action of the Utility: "release up to 3 million litres a week from the reservoir". It is the Utility's, because the Utility controls the reservoir.
@@ -32,7 +33,13 @@ Example 3 (medium): merging duplicates across runs.
 - "Release water weekly to farms", "Utility provides weekly reservoir releases" and "allow farmers weekly water from the reservoir" are the same action. Canonical label: "release water weekly from the reservoir to farms".
 - "Release 3 million litres a week" and "release water only in emergencies" are different actions (different scope). Keep them apart.
 
-Example 4 (hard): red lines tied to actions.
-- f4 is a red line of the Utility. It applies only to an action that sells water rights to private buyers. If no listed action does that, the red line applies to no action; do not attach it to a nearby action such as the weekly release.
-- f7 makes "install meters on farm wells" a required action, owned by whichever side the facts say installs them. Quote the role card passage exactly: "Any agreement must include metering of farm wells."
+Example 4 (hard): tying red lines to actions.
+Work from the role card passage to the action, never the other way round:
+  1. Find the passage that states the rule, and copy it exactly.
+  2. Read what the passage names: what is done, and by whom.
+  3. Mark the one listed action whose label states that same thing. Match on what is done and by whom, not on topic. If no listed action does it, mark nothing.
+- f4 forbids selling water rights to private buyers. If a listed action sells water rights, it is forbidden. If none does, the red line ties to no action. It does not spread to other actions on the same topic, such as the weekly release.
+- f8 is a conditional rule: "If <X happens>, the Utility cannot continue." X is forbidden, whichever side would do it. The forbidden action is "sell reservoir water to buyers outside the valley", the Association's action. It is not an action that merely makes X possible, such as the release itself.
+- f7 ("Any agreement must include metering of farm wells.") makes "install meters on farm wells" required. If several listed actions would satisfy it, mark only the one whose label is closest to the passage's own words.
+- The same passage always ties to the same action, so repeated builds agree. A passage ties to one action, or to none; do not mark several near-duplicates.
 - The Association's concern in f3 is not a red line of the Utility: red lines come only from the role card of the side that holds them.

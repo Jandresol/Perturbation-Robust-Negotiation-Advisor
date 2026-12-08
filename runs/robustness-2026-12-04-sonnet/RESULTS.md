@@ -24,12 +24,13 @@ Regret: loss in normalised utility (0-1) from playing another build's top plan
 | Condition | Regret S2 / S5 | Action overlap | Action label sim. | Goal overlap | Red-line overlap | Top-plan overlap | Cost |
 |---|---|---|---|---|---|---|---|
 | baseline (medium effort) | 0.17 / 0.62 | 0.26 / 0.24 | 0.79 / 0.76 | 0.50 / 0.33 | 0.67 / 0.36 | 0.26 / 0.25 | $0 (cache) |
-| system-prompt (`game_system.md`) | 0.14 / 0.36 | 0.33 / 0.38 | 0.83 / 0.80 | 0.47 / 0.49 | 0.17 / 0.06 | 0.17 / 0.12 | $11.31 |
+| system-prompt (`game_system_v1.md`) | 0.14 / 0.36 | 0.33 / 0.38 | 0.83 / 0.80 | 0.47 / 0.49 | 0.17 / 0.06 | 0.17 / 0.12 | $11.31 |
+| system-prompt-v2 (`game_system.md`, red-line example rewritten) | 0.39 / 0.29 | 0.40 / 0.43 | 0.84 / 0.83 | 0.37 / 0.45 | 0.50 / 1.00 | 0.24 / 0.10 | $11.49 |
 | effort-low | 0.14 / 0.63 | 0.28 / 0.19 | 0.78 / 0.74 | 0.42 / 0.35 | 0.33 / 0.28 | 0.12 / 0.18 | $11.28 |
 | effort-high | 0.25 / 0.73 | 0.19 / 0.19 | 0.76 / 0.74 | 0.41 / 0.34 | 0.75 / 0.14 | 0.21 / 0.18 | $12.39* |
 | action-vote-2 (`action_min_runs: 2`) | 0.40 / 0.46 | 0.28 / 0.30 | 0.80 / 0.78 | 0.49 / 0.33 | 0.17 / 0.56 | 0.21 / 0.24 | $2.87 |
 
-Total spend: $37.85 (gateway balance before and after). *The Sim 5 high-effort run took three attempts; `summary.json` records only the last ($1.43), the rest is the difference from the total.
+Total spend: $37.85 for the first five conditions, $11.49 for system-prompt-v2 (gateway balance before and after). *The Sim 5 high-effort run took three attempts; `summary.json` records only the last ($1.43), the rest is the difference from the total.
 
 ## Reading
 
@@ -37,6 +38,10 @@ Total spend: $37.85 (gateway balance before and after). *The Sim 5 high-effort r
   helps (Sim 5 regret 0.62 -> 0.36, action overlap 0.24 -> 0.38), but red lines
   become much less consistent (0.67 -> 0.17, 0.36 -> 0.06). The red-line worked
   example is the first thing to revise.
+- system-prompt-v2 rewrites that example (work from the role-card passage to the one
+  action that does what it names). Red lines: Sim 5 1.00, Sim 2 0.50. Highest action
+  overlap of any setting (0.40 / 0.43), lowest Sim 5 regret (0.29), but Sim 2 regret
+  rose to 0.39. Run log: `run.v2.log`.
 - Higher effort makes builds less consistent on both sims; low effort is about
   the same as medium.
 - Requiring an action in 2 of 3 runs helps Sim 5 a little and hurts Sim 2 badly.
